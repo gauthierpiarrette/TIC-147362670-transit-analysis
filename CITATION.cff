@@ -1,10 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite the versioned repository record for these materials."
+message: "Please cite the versioned Zenodo record for these materials."
 type: dataset
 title: "A 9.25-day transit-like signal in TESS photometry of TIC 147362670: vetting summary, data and code"
 authors:
   - family-names: Piarrette
     given-names: Gauthier
 version: "1.0"
+doi: "10.5281/zenodo.24835316"
+date-released: "2026-12-04"
+repository-code: "https://github.com/gauthierpiarrette/TIC-147362670-transit-analysis"
 abstract: "Preliminary transit-signal vetting report and supporting code/data. The signal is unvalidated and the host assignment remains unresolved."
 license: CC-BY-4.0

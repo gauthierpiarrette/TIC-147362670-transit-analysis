@@ -2,6 +2,8 @@
 
 **[Read the four-page report (PDF, about 680 KB)](report/Piarrette_TIC147362670_report_v1.0.pdf)**
 
+[Zenodo report and code/data archive](https://doi.org/10.5281/zenodo.24835316) · [ExoFOP TIC page](https://exofop.ipac.caltech.edu/tess/target.php?id=147362670#files)
+
 Gauthier Piarrette · Version 1.0 · Prepared 4 December 2026
 
 A preliminary report, supporting measurements and analysis code for a **9.25-day transit-like signal** in the bright K dwarf TIC 147362670 (Tmag 9.45). The dip appears in four QLP sectors and recurs in the author's photometry of two sectors not used in the search, with a combined depth of **529 ± 92 ppm** across five additional events. This target was selected for detailed reporting after that recovery.
@@ -47,7 +49,9 @@ The complete working files total about **26 MB**, or **19 MB compressed**. The r
 
 ## Citation, credits and contact
 
-Cite Gauthier Piarrette (2026), *A 9.25-day transit-like signal in TESS photometry of TIC 147362670: vetting summary, data and code*, version 1.0. [CITATION.cff](CITATION.cff) provides citation metadata. No DOI has been assigned to this release; cite the exact repository revision until a versioned deposit is available.
+Cite Gauthier Piarrette (2026), *A 9.25-day transit-like signal in TESS photometry of TIC 147362670: vetting summary, data and code*, version 1.0, [doi:10.5281/zenodo.24835316](https://doi.org/10.5281/zenodo.24835316). [CITATION.cff](CITATION.cff) provides citation metadata.
+
+The immutable Zenodo v1.0 archive matches repository commit [34b3e00](https://github.com/gauthierpiarrette/TIC-147362670-transit-analysis/tree/34b3e00f294a6543c68b512e2f7b086a89152860). Subsequent citation-link updates do not change its report, code or scientific results.
 
 Original code is [MIT-licensed](LICENSE). Original report, figures, documentation and derived results are CC BY 4.0; third-party observations retain their own terms, including Gaia's non-commercial license. See [data terms](DATA_LICENSE.txt) and [references and acknowledgments](REFERENCES.md).
 
