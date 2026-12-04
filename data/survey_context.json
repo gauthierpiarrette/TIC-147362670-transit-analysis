@@ -47,5 +47,22 @@
       "file_time_local": "2026-12-02 17:06:45"
     }
   ],
-  "prepared": "2026-12-03, from the three source files above; the counts were read from the two text files and recounted from the candidate list."
+  "prepared": "2026-12-03, from the three source files above; the counts were read from the two text files and recounted from the candidate list.",
+  "unused_sector_followup": {
+    "scope": "The common fixed-ephemeris image test applied to this target and nine other project signals on 2-3 December 2026. Other identifiers and measurements remain outside this target-specific release.",
+    "rule": "seen: new depth >=3 sigma above zero and within 2 sigma of old depth; contradicted: new depth <2 sigma above zero and >3 sigma below old depth; inconclusive otherwise",
+    "this_target": {
+      "reading": "seen",
+      "selected_for_detailed_report_after_result": true
+    },
+    "other_signals": {
+      "tested": 9,
+      "seen": 3,
+      "contradicted": 2,
+      "inconclusive": 4,
+      "known_detection_controls_among_seen": 1
+    },
+    "verification": "Recounted directly from the nine saved result JSON files on 4 December 2026, checked against the two batch prediction records and the later single-target prediction. The underlying other-target files are not distributed.",
+    "limitation": "These are aggregate outcomes of selected signals, not independent trials or a survey-level false-alarm calibration."
+  }
 }

@@ -46,3 +46,10 @@ For sectors 109–110, the prediction file's recorded time is 12:16:19 CET on 2 
 On 4 December 2026, all 15 retained fields in each of the four QLP inputs were compared with newly downloaded MAST v01 products and matched exactly. [The archive manifest](data/archive/archive_manifest.json) records the product URIs, versions, newly downloaded FITS hashes, parsed-field names and verification date. Those FITS hashes describe the verification downloads; the separate NPZ hashes identify the original cached arrays distributed here.
 
 This target-specific release is separate from the author's earlier [two-target record](https://doi.org/10.5281/zenodo.24666130), which concerns TIC 116156680 and TIC 197831112. It makes no claim of discovery priority over unpublished or unindexed work.
+
+
+## Report revision before deposit, 4 December 2026
+
+The report clarifies the search's 2.5% period-ratio grouping, untested grouped peaks, image-injection sensitivity, host-density prior, reuse of the same Gaia epochs, recovery selection and alternative timing. Aggregate outcomes for nine other recovery tests were recounted from their result files and added to data/survey_context.json; no other target is identified. The report now links to this repository and gives an explicit code/text assistance statement. The Colorado address remains the author's chosen contact, without an affiliation claim. No DOI is asserted before assignment.
+
+The requested-checks script's historical phrase "about 18:10 CET" conflicts with its recorded run time: the result ended at 18:13:19 CET after 876.9 seconds, implying a start around 17:58:42 CET. The approximate docstring time is not reliable evidence of when the rules were fixed. The reported ordering remains a self-recorded claim, as stated in the report.

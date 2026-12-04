@@ -1,6 +1,6 @@
 # Unresolved questions: TIC 147362670
 
-Gauthier Piarrette. Version 1.0, 3 December 2026.
+Gauthier Piarrette. Version 1.0, prepared 4 December 2026 from analyses dated 2-3 December.
 
 ## In brief
 
@@ -117,7 +117,7 @@ LEO-Vetter 1.2.0 passes the original QLP light curve (MES 12.06) and the uniform
 
 **What is known.** No statistical validation is claimed, and this record gives no probability that the signal is a planet. The radius of about 2.0 Earth radii assumes that the dip occurs on the target, that the target's light is undiluted, and that the TESS Input Catalog radius of 0.93 ± 0.06 Rsun applies.
 
-The signal comes from a search of 16,557 bright K and M dwarfs. In that search 180 signals passed the light-curve tests, 126 of them survived a second look and matched nothing in the catalogs checked, and 6 of the 115 that went through the project's stress test passed it (`data/survey_context.json`). This star was then chosen for detailed vetting after further checks, including the one in sectors 109 and 110. The selection criteria were developed after inspecting data.
+The signal comes from a search of 16,557 bright K and M dwarfs. In that search 180 signals passed the light-curve tests, 126 of them survived a second look and matched nothing in the catalogs checked, and 6 of the 115 that went through the project's stress test passed it (`data/survey_context.json`). This star was then chosen for detailed vetting after further checks, including the one in sectors 109 and 110. The same recovery rule was applied on 2-3 December to nine other signals: three seen (one a known detection used as a control), two contradicted and four inconclusive. These aggregate results were recounted from the saved result files and recorded in data/survey_context.json. The selection criteria were developed after inspecting data.
 
 The outputs of a TRICERATOPS run were withheld from the packaged fit records, for the reasons given in [PROVENANCE.md](PROVENANCE.md) under "Withheld probability fields".
 

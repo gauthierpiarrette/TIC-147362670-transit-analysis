@@ -20,6 +20,7 @@ The supported offline workflow completed in an isolated copy with network connec
 | Archived LEO plots | Four plots relabeled; saved core metrics and every available decision flag rechecked during regeneration |
 | Saved control counts | Recounted all 400 outcomes, including the event-rule dependence; controls were not regenerated |
 | Public PDF | Four pages rendered and visually inspected for clipping, legibility, pagination and caption placement |
+| Pre-deposit report revision | Periodogram peak regions recounted from saved arrays; injection-calibration limits and reuse of Gaia epochs made explicit; nine other recovery outcomes recounted from local results; alternative UTC timing recomputed |
 | Distribution | Final manifest verifies every distributed file; Python and JSON files parse; archive extracted for verification |
 
 Ordinary saved numerical values use relative tolerance 2e-6 and absolute tolerance 1e-7. The periodogram arrays use relative tolerance 2e-5 and absolute tolerance 1e-5. LEO's core nonlinear-fit metrics use relative tolerance 2e-4; all individual available test flags and aggregate flags must agree exactly. Actual core metric differences were much smaller than the allowed tolerance.
@@ -27,5 +28,7 @@ Ordinary saved numerical values use relative tolerance 2e-6 and absolute toleran
 Environment: Python 3.13.14, NumPy 2.5.5, SciPy 1.18.1, Astropy 8.0.3, Matplotlib 3.11.2, pandas 3.1.1, batman 2.5.3, emcee 3.1.6, pytest 9.2.0 and LEO-Vetter 1.2.0. LEO was installed separately for this check, with lmfit 1.3.4, asteval 1.0.8, dill 0.4.0 and brokenaxes 0.6.2 (for the summary plots). This validates the current packaged workflow, not the exact unrecorded original cloud environment.
 
 Not rerun for this release: the complete survey, the 400 scrambled searches, the full original image extraction, original cloud posterior sampling, pixel-level injection calibration, or complete Gaia epoch/RVS analyses. Full Gaia epoch data and original cloud chains are not included. Saved summary values for those parts were checked against the report, not independently remeasured from the complete observations.
+
+The 4 December report revision changes interpretation, captions and documentation, not the underlying saved scientific results or search code. The aggregate outcomes of the nine other recovery tests are documented in data/survey_context.json; their individual target records are not included. validation_results.json distinguishes the revised PDF hash from the earlier polish checkpoint.
 
 The public report explicitly retains the source-assignment ambiguity, competing timing solution, failed/corrected input history and conditional control statistics. Reproducing those results does not remove these limitations or establish discovery priority, official candidate status or planetary nature.

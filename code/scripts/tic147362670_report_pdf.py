@@ -25,15 +25,20 @@ FIGS = [
     ("fig1_new_sectors.png", DIR / "fig1_new_sectors.png",
      "Figure 1. TESScut photometry at the ephemeris recorded before sectors 109-110 were opened: P = 9.25306495 d, "
      "T0 = 2217.876709 BTJD (distinct from the page-1 fit). Left, searched sectors; right, unused sectors. "
-     "Grey points are individual measurements; dark points are bins. Shading shows the predicted 3.60-hour duration. "
+     "Gray points are individual measurements; dark points are 0.6-hour means with standard-error bars. Shading shows "
+     "the predicted 3.60-hour duration. Points outside the plotted flux range are not shown. "
      "Both depths use the central 70% of a 3.33-hour search window: 505 ± 61 ppm in searched-sector images "
-     "(dashed line), 529 ± 92 ppm in new sectors."),
+     "(dashed line), 529 ± 92 ppm in new sectors. Plotted fluxes are from the 3 December re-extraction; depths are from "
+     "the 2 December test. The low post-transit baseline remains unexplained. Depths use a linear baseline fitted on both sides."),
     ("fig2_periodograms_scrambles_secondary.png", DIR / "fig2_periodograms_scrambles_secondary.png",
      "Figure 2. (a-c) BLS periodograms over 0.5-30 days for searched-sector QLP, QLP plus TESScut 109-110, and uniform "
      "TESScut photometry of all six sectors. Qualifying peaks require at least three events and largest single-event "
      "S/N no more than 0.8 times combined S/N. (d) Qualifying maxima from 42 of 400 scrambled curves. The other 358 "
      "have none and are omitted. The dashed line in (c) is the 99th percentile of those 42 finite values. Additional "
-     "raw peaks at 24.91 and 28.79 days exceed this line but fail the event rules. (e) Secondary scan outside the "
+     "peak regions above the line lie near 14.40, 15.80, 23.32, 24.91 and 28.79 days. The last two fail the event rules. "
+     "The 14.40-day peak is grouped with 28.79 days; 15.80 and 23.32 days are grouped with the signal within the "
+     "code's 2.5% tolerance of ratios 5/3 and 5/2, so those grouped peaks were not checked separately. Grouping is a "
+     "search convention, not a physical identification of aliases. (e) Secondary scan outside the "
      "primary region at six durations, including boxes that fail the event rules. Its dashed line is the 99th "
      "percentile of the 284 qualifying secondary maxima shown in (f). The other 116 curves have no qualifying box "
      "and are omitted. Red lines in (d,f) mark the real qualifying results. All 400 curves remain in the exceedance "
@@ -44,10 +49,12 @@ FIGS = [
      "Blue marks the same three measurements discussed in the text (two overlap in panel a). Light shading shows T14; "
      "darker shading shows its central 70%, used for the fixed-ephemeris depth comparison. The main six-sector fit (a), "
      "original fit, 2.2-pixel fit and longer-duration 1.5-pixel mode place these three points in the core. The short "
-     "1.5-pixel solution (b) has no saved core measurement, although one lies inside its full T14. The dashed line is "
+     "1.5-pixel solution (b) has no saved core measurement, although one lies inside its full T14. The four long-duration "
+     "comparisons reuse one set of measurements. The dashed line is "
      "an assumed 1.34% G-band eclipse. Errors retain the original factor-of-2 scaling. Low epochs outside this subset "
      "remain in the underlying 150-epoch analysis. This fixed-timing comparison is not a fresh full-data exclusion "
-     "test or a complete variability plot."),
+     "test or a complete variability plot. The archived all-epoch plot is retained in the supplement as "
+     "original_gaia_all_epochs.png; its historic 27.1-arcsec separation label uses a different coordinate epoch."),
 ]
 
 
@@ -157,7 +164,7 @@ def main():
              + '<div class="pagebreak"></div>' + sources + figs[2]
              + '<div class="pagebreak"></div><div class="notes">' + notes + '</div>')
     page = ("<!doctype html><html><head><meta charset='utf-8'>"
-            "<title>TIC 147362670: transit-like signal and vetting summary</title>"
+            "<title>A 9.25-day transit-like signal in TESS photometry of TIC 147362670: vetting summary, data and code</title>"
             f"<style>{css}</style></head><body>{pages}</body></html>")
     (report_dir / "report.html").write_text(page)
     prof = scratch / "chrome-pdf-profile"
@@ -170,9 +177,9 @@ def main():
         raise RuntimeError(f"Expected four pages; got {len(reader.pages)}. Inspect {pdf} before delivery.")
     writer = PdfWriter()
     writer.clone_document_from_reader(reader)
-    writer.add_metadata({"/Title": "TIC 147362670: a 9.25-day transit-like signal and vetting summary",
+    writer.add_metadata({"/Title": "A 9.25-day transit-like signal in TESS photometry of TIC 147362670: vetting summary, data and code",
                          "/Author": "Gauthier Piarrette",
-                         "/Subject": "Candidate vetting summary with conditional source constraints and timing limitations"})
+                         "/Subject": "Preliminary transit-signal vetting summary with source and timing limitations"})
     final = report_dir / FINAL_NAME
     with final.open("wb") as stream:
         writer.write(stream)

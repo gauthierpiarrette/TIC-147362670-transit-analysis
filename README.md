@@ -1,10 +1,10 @@
 # TIC 147362670 — transit-signal vetting
 
-**[Read the four-page report (PDF, 670 KB)](report/Piarrette_TIC147362670_report_v1.0.pdf)**
+**[Read the four-page report (PDF, about 680 KB)](report/Piarrette_TIC147362670_report_v1.0.pdf)**
 
 Gauthier Piarrette · Version 1.0 · Prepared 4 December 2026
 
-A preliminary report, supporting measurements and analysis code for a **9.25-day transit-like signal** in the bright K dwarf TIC 147362670 (Tmag 9.45). The dip appears in four QLP sectors and recurs in two sectors not used in the search, with a combined depth of **529 ± 92 ppm** across five additional events.
+A preliminary report, supporting measurements and analysis code for a **9.25-day transit-like signal** in the bright K dwarf TIC 147362670 (Tmag 9.45). The dip appears in four QLP sectors and recurs in the author's photometry of two sectors not used in the search, with a combined depth of **529 ± 92 ppm** across five additional events. This target was selected for detailed reporting after that recovery.
 
 **The signal is unvalidated.** Its source star and planetary nature remain unresolved. The report presents the evidence and limitations for expert assessment; it has not been peer reviewed. Catalog status was checked on 2 December 2026, when no TOI or CTOI entry was found.
 
@@ -51,6 +51,6 @@ Cite Gauthier Piarrette (2026), *A 9.25-day transit-like signal in TESS photomet
 
 Original code is [MIT-licensed](LICENSE). Original report, figures, documentation and derived results are CC BY 4.0; third-party observations retain their own terms, including Gaia's non-commercial license. See [data terms](DATA_LICENSE.txt) and [references and acknowledgments](REFERENCES.md).
 
-Claude (Anthropic) assisted with coding and analysis. Codex (OpenAI) assisted with review, timing analysis, figures and release preparation. Gauthier Piarrette is responsible for the content.
+Claude (Anthropic) and Codex (OpenAI) were used to write and revise analysis code and report text, and to assist with analysis and review. Gauthier Piarrette is responsible for the content.
 
 Contact: [gauthier.piarrette@colorado.edu](mailto:gauthier.piarrette@colorado.edu).

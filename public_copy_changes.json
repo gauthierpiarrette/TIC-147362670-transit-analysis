@@ -6,12 +6,18 @@
       "status": "public_copy_changed",
       "original_packaging_categories": [
         "handling"
+      ],
+      "release_polish_categories": [
+        "review_supported_caption_and_claim_clarifications"
       ]
     },
     {
       "path": "report/report.md",
       "status": "public_copy_changed",
-      "original_packaging_categories": []
+      "original_packaging_categories": [],
+      "release_polish_categories": [
+        "review_supported_caption_and_claim_clarifications"
+      ]
     },
     {
       "path": "report/fig1_new_sectors.png",
@@ -136,7 +142,10 @@
     {
       "path": "code/scripts/tic147362670_report_pdf.py",
       "status": "public_copy_changed",
-      "original_packaging_categories": []
+      "original_packaging_categories": [],
+      "release_polish_categories": [
+        "review_supported_caption_and_claim_clarifications"
+      ]
     },
     {
       "path": "code/scripts/tic147362670_timing_diagnostics.py",

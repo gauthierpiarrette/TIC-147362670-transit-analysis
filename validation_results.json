@@ -216,5 +216,35 @@
       "brokenaxes": "0.6.2"
     },
     "report_pdf_sha256": "08ecd7f59c5f60d7c4b6946f6882857e9202d9225f8a9e8b096e2aa9e94492a6"
+  },
+  "report_revision_2026_12_04": {
+    "scope": "Pre-deposit report, caption and documentation corrections; saved scientific results and analysis algorithms unchanged.",
+    "report_pdf_sha256": "432a46178846728d58a5e181891b58bbe9dac3ca70d26d7ab0cef1a2d9ebc3c7",
+    "report_pdf_bytes": 679293,
+    "report_pdf_pages": 4,
+    "all_pages_visually_inspected": true,
+    "repository_links_verified": [
+      "https://github.com/gauthierpiarrette/TIC-147362670-transit-analysis",
+      "https://github.com/gauthierpiarrette/TIC-147362670-transit-analysis"
+    ],
+    "periodogram_peak_regions_above_threshold_days": [
+      14.4,
+      15.8,
+      23.32,
+      24.91,
+      28.79
+    ],
+    "peak_region_note": "Recounted from saved plot arrays; the 24.91-day region contains a close split peak. Grouped peaks were not independently event-tested.",
+    "other_recovery_outcomes_recounted": {
+      "seen": 3,
+      "known_detection_controls_within_seen": 1,
+      "contradicted": 2,
+      "inconclusive": 4
+    },
+    "other_recovery_scope": "Counts checked against nine local target result files; only aggregates are distributed.",
+    "alternative_2026_12_27_midpoint_utc": "2026-12-27T00:53:09.250",
+    "alternative_time_method": "Converted from the saved short-duration ephemeris using Astropy and the target direction; rounded to 00:53 UTC in the report.",
+    "earlier_polish_hash_note": "release_polish.report_pdf_sha256 records the earlier checkpoint, not this revised PDF.",
+    "new_scientific_fits_or_control_runs": false
   }
 }
