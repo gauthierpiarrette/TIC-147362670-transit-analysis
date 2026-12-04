@@ -36,9 +36,11 @@ of data/results/validation/tic147362670_bin_audit_2026-12-03/.
 https://archive.stsci.edu/hlsp/qlp
 https://doi.org/10.17909/t9-r086-e880
 
-TESS-SPOC light curves (a MAST high-level science product). No light-curve
-file is included; only depths measured from them and the identifiers and
-hashes of the files read.
+TESS-SPOC light curves (a MAST high-level science product). Original
+light-curve FITS files for sectors 6, 7 and 33 are included as
+  data/archive/spoc6.fits, spoc7.fits and spoc33.fits
+Their product identifiers and hashes are in data/archive/archive_manifest.json.
+Derived depths are retained in the analysis result files.
 https://archive.stsci.edu/hlsp/tess-spoc
 https://doi.org/10.17909/t9-wpz1-8s54
 

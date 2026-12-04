@@ -14,7 +14,7 @@ JSON files are analysis summaries, with keys named for their quantities. Photome
 
 The main retained photometry is validation/tic147362670_timing_2026-12-03/photometry/sector*.csv. Each row gives btjd, exposure_days and sky-subtracted aperture sums flux_r1p5, flux_r1p8 and flux_r2p2 at radii of 1.5, 1.8 and 2.2 TESS pixels. These are unnormalized extracted sums, not the final detrended light curves. Missing or excluded frames are absent, not filled with zero. Calibration and sector-selection details are in extraction.json and the analysis scripts.
 
-The bin-audit run*.csv files are the prepared normalized flux inputs to LEO-Vetter: t in BTJD, f relative flux, e estimated per-point error and sector. The original and corrected mixed inputs are both retained. Their failed/passed outcomes are both reported.
+The bin-audit run*.csv files are the prepared normalized flux inputs to LEO-Vetter: t in BTJD, f relative flux, e estimated per-point error and sector. The original and corrected mixed inputs are both retained. Their failed/passed outcomes are both reported. The four archived LEO summary plots use the same prepared flux in both overview rows, labeled "Detrended input" and "Same input (repeated)". Raw flux was not supplied for those plots. The labels were corrected for release without altering the saved metrics or decisions.
 
 Timing NPZ files hold posterior/optimization draws for the explicitly described approximate timing model. Parameter names, pivot epoch and transformations are in timing_refit.json and the scripts. Use the supplied routines rather than interpreting columns as independent ephemeris errors. The original cloud physical-transit posterior chains are not present.
 

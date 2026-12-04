@@ -34,6 +34,7 @@ from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
+import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
@@ -61,6 +62,26 @@ def to_py(v):
     return v
 
 
+def plot_prepared_summary(tlc, star, path):
+    """Label the repeated prepared input honestly when no raw flux was supplied."""
+    plots.plot_summary(tlc, star, save_fig=False)
+    figure = plt.gcf()
+    replacements = {"Raw": "Detrended input", "Detrended": "Same input (repeated)"}
+    counts = dict.fromkeys(replacements, 0)
+    for axis in figure.axes:
+        for label in axis.texts:
+            original = label.get_text()
+            if original in replacements:
+                label.set_text(replacements[original])
+                counts[original] += 1
+    try:
+        if any(count != 1 for count in counts.values()):
+            raise RuntimeError(f"Unexpected LEO-Vetter plot labels: {counts}")
+        figure.savefig(path, bbox_inches="tight", dpi=150)
+    finally:
+        plt.close(figure)
+
+
 def vet(label, t, f, e, sec, st, P, T0, dur_h):
     o = np.argsort(t)
     t, f, e, sec = t[o], f[o], e[o], sec[o]
@@ -79,7 +100,7 @@ def vet(label, t, f, e, sec, st, P, T0, dur_h):
     assert fp == any(x["failed"] for x in tests if x["case"] == "FP")
     png = OUT.parent / f"{OUT.name}_{label}.png"
     with contextlib.redirect_stdout(io.StringIO()):
-        plots.plot_summary(tlc, st, save_fig=True, save_file=str(png))
+        plot_prepared_summary(tlc, st, png)
     per_transit = [dict(epoch=int(ep), SES=to_py(s), chases=to_py(c), rubble=to_py(r), redchi2=to_py(x))
                    for ep, s, c, r, x in zip(tlc.tran_epochs, tlc.SES, tlc.chases, tlc.rubble, tlc.redchi2)]
     return dict(sectors=sorted(set(int(s) for s in sec)), n_points=int(len(t)), failed_FA=fa, failed_FP=fp,

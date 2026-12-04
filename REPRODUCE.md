@@ -52,7 +52,7 @@ VALIDATION.md gives the actual release checks and their outcome. A passing run e
 | Scrambled controls | All 400 saved primary/secondary outcomes | No new 400-realization run in release validation |
 | Wider survey | Aggregate counts and this target's entry | Other stars and full survey are outside the release |
 
-Original observations came from MAST/TESS and ESA/Gaia. Archive URIs and hashes for the recovered inputs are in data/archive/archive_manifest.json. ANALYSIS_MAP.md connects the report to scripts and result files. PROVENANCE.md describes public-copy edits, withheld fields and historical hash limits.
+Original observations came from MAST/TESS and ESA/Gaia. Archive URIs, product versions, hashes and the fresh QLP field comparisons are in [data/archive/archive_manifest.json](data/archive/archive_manifest.json). ANALYSIS_MAP.md connects the report to scripts and result files. PROVENANCE.md describes public-copy edits, withheld fields and historical hash limits.
 
 ## Software and full reruns
 

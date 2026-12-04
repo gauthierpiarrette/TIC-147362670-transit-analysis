@@ -159,5 +159,62 @@
     "leo-vetter": "1.2.0"
   },
   "elapsed_seconds": 73.0,
-  "release_prepared": "2026-12-04"
+  "release_prepared": "2026-12-04",
+  "release_polish": {
+    "date": "2026-12-04",
+    "scope": "Documentation, archive provenance and LEO plot labeling; saved scientific results and report PDF unchanged.",
+    "qlp_archive_verification": {
+      "sectors": [
+        6,
+        7,
+        33,
+        87
+      ],
+      "retained_fields_per_sector": 15,
+      "comparison": "Exact equality after parsing fresh MAST v01 downloads",
+      "details": "data/archive/archive_manifest.json"
+    },
+    "leo_plot_regeneration": {
+      "A": {
+        "core_metrics_reproduced": {
+          "N_transit": 9.0,
+          "MES": 12.056403673876495,
+          "CHI": 15.937969658291427
+        },
+        "all_saved_flags_match": true,
+        "overview_labels_corrected": true
+      },
+      "B": {
+        "core_metrics_reproduced": {
+          "N_transit": 14.0,
+          "MES": 1.6375611697916417,
+          "CHI": 4.39702678070841
+        },
+        "all_saved_flags_match": true,
+        "overview_labels_corrected": true
+      },
+      "B2": {
+        "core_metrics_reproduced": {
+          "N_transit": 14.0,
+          "MES": 11.283477872906115,
+          "CHI": 12.240847132988382
+        },
+        "all_saved_flags_match": true,
+        "overview_labels_corrected": true
+      },
+      "C": {
+        "core_metrics_reproduced": {
+          "N_transit": 15.0,
+          "MES": 9.823267319487046,
+          "CHI": 10.064063122689484
+        },
+        "all_saved_flags_match": true,
+        "overview_labels_corrected": true
+      }
+    },
+    "plotting_dependency": {
+      "brokenaxes": "0.6.2"
+    },
+    "report_pdf_sha256": "08ecd7f59c5f60d7c4b6946f6882857e9202d9225f8a9e8b096e2aa9e94492a6"
+  }
 }

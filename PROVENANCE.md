@@ -16,9 +16,10 @@ MANIFEST.sha256 authenticates every distributed file except itself. The manifest
 - The PDF renderer supports an explicit report directory and Chrome path. tools/ supplies safe verification and reproduction entry points. The underlying newstars package is unchanged.
 - Unsupported automated TRICERATOPS outputs were replaced by "withheld, see PROVENANCE.md" in eight fit/candidate records. Those calculations did not include neighboring-star scenarios and are not usable as validation. The photometric fit parameters were retained. No planet probability is supplied by this release.
 - Original checksums for changed or redacted files are withheld, including references in other changed files. Publishing such a checksum can allow recovery of a removed short name by guessing it. These fields contain an explicit withholding marker, not a purported hash of the public copy. Current hashes are in MANIFEST.sha256. This does not turn a redacted prediction into an independently timestamped registration.
+- Four archived LEO-Vetter summary plots were regenerated with accurate labels. Their two overview rows both contain the same detrended input, because raw flux was not supplied to these runs. This corrects the former "Raw" label without changing the saved metrics or decisions.
 - The data/archive files were recovered from a cache or re-downloaded and matched the historical input hashes exactly. No light-curve values were altered during packaging.
 
-public_copy_changes.json lists the original-packaging change categories using only public relative paths. Its entries are descriptive; MANIFEST.sha256 supplies the final hashes.
+[public_copy_changes.json](public_copy_changes.json) lists the original-packaging and later release-polish change categories using only public relative paths. Its entries are descriptive; MANIFEST.sha256 supplies the final hashes.
 
 ## What the historical records establish
 
@@ -33,3 +34,15 @@ The archived numerical outcomes are preserved even where their software labels a
 ## What cannot be reproduced from the release alone
 
 The complete Gaia epoch photometry and radial velocities, original cloud-fit chains and cloud package listing, full image cutouts, and full survey data are unavailable here. The 12-epoch Gaia timing comparison and the saved photometry computations can be rerun. See REPRODUCE.md and VALIDATION.md for exact boundaries. A complete independent scientific validation would require more than reproducing the saved calculations.
+
+## Withheld probability fields
+
+Eight fit, stress-test and candidate records omit unsupported TRICERATOPS false-positive probabilities, scenario shares, classification labels and a value equal to one minus the false-positive probability. The run did not consider neighboring stars, while the nearby variable star is a central unresolved question. One minus a model's false-positive probability is not, by itself, the probability that this signal is a planet. The omitted fields carry an explicit marker, and the report uses none of them.
+
+## Recovery timing and input identifiers
+
+For sectors 109–110, the prediction file's recorded time is 12:16:19 CET on 2 December 2026. The 36-second recovery run ended at 12:17:50 CET. The script was edited 18 minutes later. The project log describes that edit as adding an argument, but the earlier script was not retained, so that explanation cannot be independently checked from this release. These are local records, not third-party timestamps.
+
+On 4 December 2026, all 15 retained fields in each of the four QLP inputs were compared with newly downloaded MAST v01 products and matched exactly. [The archive manifest](data/archive/archive_manifest.json) records the product URIs, versions, newly downloaded FITS hashes, parsed-field names and verification date. Those FITS hashes describe the verification downloads; the separate NPZ hashes identify the original cached arrays distributed here.
+
+This target-specific release is separate from the author's earlier [two-target record](https://doi.org/10.5281/zenodo.24666130), which concerns TIC 116156680 and TIC 197831112. It makes no claim of discovery priority over unpublished or unindexed work.

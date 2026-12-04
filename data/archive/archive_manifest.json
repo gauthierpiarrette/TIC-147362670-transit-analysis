@@ -5,25 +5,125 @@
       "path": "qlp33.npz",
       "sha256": "6ba17b36cce2994af50540a5b5e7dd30fe65532c276873dd11bbaff9db255b17",
       "source": "Saved QLP arrays used for figure reproduction",
-      "byte_identical_to_saved_input": true
+      "byte_identical_to_saved_input": true,
+      "uri": "mast:HLSP/qlp/s0033/0000/0001/4736/2670/hlsp_qlp_tess_ffi_s0033-0000000147362670_tess_v01_llc.fits",
+      "product_version": "v01",
+      "verification": {
+        "verified_utc": "2026-12-04",
+        "source_fits_sha256": "3d32ffacdea3c6852ffa2e40dfc2e058d94aff2c809551e811dab71b3ad7d9b0",
+        "parsed_fields_verified": [
+          "sector",
+          "t",
+          "f",
+          "fs",
+          "fl",
+          "fraw",
+          "q",
+          "x",
+          "y",
+          "cad",
+          "tessmag",
+          "radius",
+          "teff",
+          "ra",
+          "dec"
+        ],
+        "result": "Every retained parsed field exactly matches the verification download; the distributed NPZ bytes are unchanged.",
+        "parser": "code/src/newstars/lightcurve.py:parse_qlp"
+      }
     },
     {
       "path": "qlp6.npz",
       "sha256": "fd9698e5de4f28a7eb2dbcaeeea5a1367ca23ba735b975215ea46727648d7647",
       "source": "Saved QLP arrays used for figure reproduction",
-      "byte_identical_to_saved_input": true
+      "byte_identical_to_saved_input": true,
+      "uri": "mast:HLSP/qlp/s0006/0000/0001/4736/2670/hlsp_qlp_tess_ffi_s0006-0000000147362670_tess_v01_llc.fits",
+      "product_version": "v01",
+      "verification": {
+        "verified_utc": "2026-12-04",
+        "source_fits_sha256": "27a010e5bfe90f4f85645a3a49f47990451d51baf67ca74f45c4ac817bd14a1e",
+        "parsed_fields_verified": [
+          "sector",
+          "t",
+          "f",
+          "fs",
+          "fl",
+          "fraw",
+          "q",
+          "x",
+          "y",
+          "cad",
+          "tessmag",
+          "radius",
+          "teff",
+          "ra",
+          "dec"
+        ],
+        "result": "Every retained parsed field exactly matches the verification download; the distributed NPZ bytes are unchanged.",
+        "parser": "code/src/newstars/lightcurve.py:parse_qlp"
+      }
     },
     {
       "path": "qlp7.npz",
       "sha256": "3a1a88c2fd518e39028052425dc7a91b11d3bf49a2fc8ceef4f18a8266c6955b",
       "source": "Saved QLP arrays used for figure reproduction",
-      "byte_identical_to_saved_input": true
+      "byte_identical_to_saved_input": true,
+      "uri": "mast:HLSP/qlp/s0007/0000/0001/4736/2670/hlsp_qlp_tess_ffi_s0007-0000000147362670_tess_v01_llc.fits",
+      "product_version": "v01",
+      "verification": {
+        "verified_utc": "2026-12-04",
+        "source_fits_sha256": "a960b03540b0e94899628b0526a9d0e13278583202e091a484807d109405aaf4",
+        "parsed_fields_verified": [
+          "sector",
+          "t",
+          "f",
+          "fs",
+          "fl",
+          "fraw",
+          "q",
+          "x",
+          "y",
+          "cad",
+          "tessmag",
+          "radius",
+          "teff",
+          "ra",
+          "dec"
+        ],
+        "result": "Every retained parsed field exactly matches the verification download; the distributed NPZ bytes are unchanged.",
+        "parser": "code/src/newstars/lightcurve.py:parse_qlp"
+      }
     },
     {
       "path": "qlp87.npz",
       "sha256": "92a28cda9ce2f1a5e02a73535b1997eba04ebac2ba110bc1e403d050003b2370",
       "source": "Saved QLP arrays used for figure reproduction",
-      "byte_identical_to_saved_input": true
+      "byte_identical_to_saved_input": true,
+      "uri": "mast:HLSP/qlp/s0087/0000/0001/4736/2670/hlsp_qlp_tess_ffi_s0087-0000000147362670_tess_v01_llc.fits",
+      "product_version": "v01",
+      "verification": {
+        "verified_utc": "2026-12-04",
+        "source_fits_sha256": "2ff36fa8840ee890f3248c38d1d9913c3b6fc1c829f401bf2f0ebf077eca7aeb",
+        "parsed_fields_verified": [
+          "sector",
+          "t",
+          "f",
+          "fs",
+          "fl",
+          "fraw",
+          "q",
+          "x",
+          "y",
+          "cad",
+          "tessmag",
+          "radius",
+          "teff",
+          "ra",
+          "dec"
+        ],
+        "result": "Every retained parsed field exactly matches the verification download; the distributed NPZ bytes are unchanged.",
+        "parser": "code/src/newstars/lightcurve.py:parse_qlp"
+      }
     },
     {
       "path": "spoc6.fits",

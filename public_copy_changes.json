@@ -239,6 +239,9 @@
       "status": "public_copy_changed",
       "original_packaging_categories": [
         "name"
+      ],
+      "release_polish_categories": [
+        "corrected_prepared_flux_plot_labels"
       ]
     },
     {
@@ -350,13 +353,19 @@
     },
     {
       "path": "data/results/validation/tic147362670_leo_vetter_2026-12-02_A.png",
-      "status": "identical_to_original",
-      "original_packaging_categories": []
+      "status": "public_copy_changed",
+      "original_packaging_categories": [],
+      "release_polish_categories": [
+        "corrected_prepared_flux_plot_labels"
+      ]
     },
     {
       "path": "data/results/validation/tic147362670_leo_vetter_2026-12-02_B.png",
-      "status": "identical_to_original",
-      "original_packaging_categories": []
+      "status": "public_copy_changed",
+      "original_packaging_categories": [],
+      "release_polish_categories": [
+        "corrected_prepared_flux_plot_labels"
+      ]
     },
     {
       "path": "data/results/validation/tic147362670_leo_vetter_more_2026-12-02.json",
@@ -365,13 +374,19 @@
     },
     {
       "path": "data/results/validation/tic147362670_leo_vetter_more_2026-12-02_B2.png",
-      "status": "identical_to_original",
-      "original_packaging_categories": []
+      "status": "public_copy_changed",
+      "original_packaging_categories": [],
+      "release_polish_categories": [
+        "corrected_prepared_flux_plot_labels"
+      ]
     },
     {
       "path": "data/results/validation/tic147362670_leo_vetter_more_2026-12-02_C.png",
-      "status": "identical_to_original",
-      "original_packaging_categories": []
+      "status": "public_copy_changed",
+      "original_packaging_categories": [],
+      "release_polish_categories": [
+        "corrected_prepared_flux_plot_labels"
+      ]
     },
     {
       "path": "data/results/validation/tic147362670_ztf_neighbour_2026-12-02.json",

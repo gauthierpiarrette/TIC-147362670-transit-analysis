@@ -1,6 +1,6 @@
 # References and data sources
 
-The report's measurements are preliminary. Citing software describes the tools used, not independent endorsement of this candidate. README.md contains the data-provider acknowledgments and DATA_LICENSE.txt distinguishes original material from third-party data.
+The report's measurements are preliminary. Citing software describes the tools used, not independent endorsement of this candidate. Data-provider acknowledgments appear below. [DATA_LICENSE.txt](DATA_LICENSE.txt) distinguishes original material from third-party data.
 
 ## Observations and catalogs
 
@@ -28,3 +28,21 @@ The report's measurements are preliminary. Citing software describes the tools u
 - TRICERATOPS: Giacalone et al. (2021), AJ 161, [24](https://doi.org/10.3847/1538-3881/abc6af). The archived pipeline invoked this software, but its unsupported on-target-only probability outputs are withheld and no validation probability is used in the report.
 
 Exact package versions for the reproduced subset are in VALIDATION.md and validation_results.json. Original code is MIT-licensed. Third-party dependencies are not vendored.
+
+## Data-provider acknowledgments
+
+This paper includes data collected with the TESS mission, obtained from the MAST data archive at the Space Telescope Science Institute (STScI). Funding for US Institutions for the TESS mission is provided by the NASA Explorer Program. STScI is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS5-26555.
+
+We acknowledge the use of TESS High Level Science Products (HLSP) produced by the Quick-Look Pipeline (QLP) at the TESS Science Office at MIT, which are publicly available from the Mikulski Archive for Space Telescopes (MAST). Funding for the TESS mission is provided by NASA's Science Mission directorate.
+
+Resources supporting the production of the SPOC data products were provided by the NASA High-End Computing Program through the NASA Advanced Supercomputing Division at Ames Research Center.
+
+This work has made use of data from the European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC, https://www.cosmos.esa.int/web/gaia/dpac/consortium). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the Gaia Multilateral Agreement.
+
+This research has made use of the Exoplanet Follow-up Observation Program (ExoFOP; DOI: 10.26134/ExoFOP5) website, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program.
+
+This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program.
+
+This research has made use of the SIMBAD database, operated at CDS, Strasbourg, France. This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France (DOI: 10.26093/cds/vizier). The original description of the VizieR service is Ochsenbein, Bauer & Marcout (2000), A&AS, 143, 23.
+
+Based on observations obtained with the Samuel Oschin Telescope 48-inch and the 60-inch Telescope at the Palomar Observatory as part of the Zwicky Transient Facility project. ZTF is supported by the National Science Foundation under Grants No. AST-1440341 and AST-2034437 and a collaboration including current partners Caltech, IPAC, the Oskar Klein Center at Stockholm University, the University of Maryland, University of California, Berkeley, the University of Wisconsin at Milwaukee, University of Warwick, Ruhr University, Cornell University, Northwestern University and Drexel University. Operations are conducted by COO, IPAC, and UW.

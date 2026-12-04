@@ -119,7 +119,7 @@ LEO-Vetter 1.2.0 passes the original QLP light curve (MES 12.06) and the uniform
 
 The signal comes from a search of 16,557 bright K and M dwarfs. In that search 180 signals passed the light-curve tests, 126 of them survived a second look and matched nothing in the catalogs checked, and 6 of the 115 that went through the project's stress test passed it (`data/survey_context.json`). This star was then chosen for detailed vetting after further checks, including the one in sectors 109 and 110. The selection criteria were developed after inspecting data.
 
-The outputs of a TRICERATOPS run were withheld from the packaged fit records, for the reasons given in the README under "Withheld fields".
+The outputs of a TRICERATOPS run were withheld from the packaged fit records, for the reasons given in [PROVENANCE.md](PROVENANCE.md) under "Withheld probability fields".
 
 The transit shape does not tell the two candidate hosts apart. The fit without the density prior gives a stellar density of 0.68 (+0.48/-0.54) solar, which agrees with the catalog density of the target within 0.4 sigma but barely constrains it, and its chains hold only about 23 autocorrelation times after burn-in. The G = 13.8 neighbor has a Gaia DR3 parallax of 0.48 mas and a color BP-RP of 0.64. By these catalog values it is a distant star, more luminous than a dwarf of that color and so probably of lower density, for which an event of about 4 hours at this period would be unremarkable. This last statement is an inference from catalog values, not a result in the record.
 
