@@ -1,0 +1,13 @@
+{
+  "n_plotted_epochs": 12,
+  "n_epochs_in_original_analysis": 150,
+  "error_scale": 1.9954998312683279,
+  "n_inside_original": 5,
+  "original_three_epochs_reproduced": true,
+  "selection": "All 12 previously archived epochs within one original T14 of transit center. Same points in both panels.",
+  "source": "tic147362670_gaia_robustness_2026-12-02.json neighbour.epochs_near_transit",
+  "main_core_count": 3,
+  "short_core_count": 0,
+  "comparison_source": "tic147362670_consistency_gaia_timing_saved_epochs_2026-12-03.json",
+  "limitation": "Public epoch re-download failed. This figure shows the same archived subset under fixed main and short-duration models, not all 150 epochs. Original normalization and error scale retained."
+}

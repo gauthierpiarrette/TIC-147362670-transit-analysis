@@ -1,0 +1,334 @@
+[
+ {
+  "tic": 147362670,
+  "ra": 104.687114813472,
+  "dec": -15.9885627762437,
+  "tmag": 9.4499,
+  "teff": 5219.0,
+  "rad": 0.932026,
+  "mass": 0.89,
+  "dist": 84.7914,
+  "sectors": [
+   6,
+   7,
+   33,
+   87
+  ],
+  "download_failures": 0,
+  "n_points": 7606,
+  "baseline_days": 2220.1,
+  "obs_days": 76.6,
+  "noise_ppm": 366.0,
+  "pmin": 0.5,
+  "pmax": 30.0,
+  "n_coarse": 3698,
+  "n_periods": 195843,
+  "snr_floor": 3.195677978698958,
+  "snr_scatter": 0.818051261718129,
+  "period": 9.25304253,
+  "t0": 1477.62898695,
+  "duration": 0.13879243,
+  "depth": 0.00038786,
+  "bls_snr": 11.14077386,
+  "sde": 9.13743371,
+  "coarse_period": 9.25312286,
+  "depth_ppm": 387.86050587,
+  "q": 0.01499965,
+  "sec_sigma": 2.33211024,
+  "sec_depth_ppm": 106.71947136,
+  "sec_phase": 0.8576779,
+  "pos_sigma": 2.4112217,
+  "snr": 8.47580525,
+  "snr_white": 11.67322315,
+  "red_noise_ratio": 1.3772406,
+  "n_transits": 8,
+  "max_event_frac": 0.24311782,
+  "snr_without_best": 7.38972423,
+  "concentration_z": -0.15515991,
+  "frac_dips": 1.0,
+  "depth_chi2": 1.34050126,
+  "n_edge": 1,
+  "edge_frac": 0.125,
+  "snr_without_edge": 7.95159445,
+  "odd_even_sigma": 0.68470795,
+  "odd_depth_ppm": 357.84255534,
+  "even_depth_ppm": 422.31042313,
+  "depth_small_ppm": 359.44517868,
+  "depth_large_ppm": 411.79096647,
+  "aperture_ratio": 1.14562941,
+  "aperture_sigma": 0.80885775,
+  "centroid_sigma": 2.3778334,
+  "centroid_shift_mpix": 0.31818424,
+  "source_dist_arcsec": 17.22750576,
+  "sine_vs_box": 0.02075152,
+  "rp_rjup": 0.1786172,
+  "rp_rearth": 2.00258315,
+  "dur_hours": 3.3310184,
+  "teq_k": 844.30976819,
+  "rp_max_rjup": 1.4,
+  "dur_ratio": 0.90012683,
+  "disposition": "PC",
+  "flags": [],
+  "other_periods": [
+   1.07436
+  ],
+  "detrend_window_days": 1.0,
+  "depth_masked_ppm": 396.88534515,
+  "rp_rjup_masked": 0.18068331,
+  "rp_rearth_masked": 2.02574749,
+  "phase_amp_ppm": 60.68704508,
+  "phase_amp2_ppm": 59.10238975,
+  "phase_control_ppm": 95.5903578,
+  "binary_reasons": [],
+  "unconfirmed_reasons": [],
+  "seconds": 4.9,
+  "neighbours": [
+   {
+    "tic": 147362669,
+    "sep_arcsec": 27.1,
+    "tmag": 13.5,
+    "depth_ppm": 12648.0,
+    "sigma": 8.6,
+    "flux_drop_ratio": 0.78
+   },
+   {
+    "tic": 147309025,
+    "sep_arcsec": 139.8,
+    "tmag": 10.73,
+    "depth_ppm": 6.0,
+    "sigma": 0.1,
+    "flux_drop_ratio": 0.0
+   },
+   {
+    "tic": 147362543,
+    "sep_arcsec": 147.4,
+    "tmag": 11.91,
+    "depth_ppm": 73.0,
+    "sigma": 0.4,
+    "flux_drop_ratio": 0.02
+   },
+   {
+    "tic": 147309065,
+    "sep_arcsec": 152.9,
+    "tmag": 13.23,
+    "depth_ppm": 868.0,
+    "sigma": 2.3,
+    "flux_drop_ratio": 0.07
+   },
+   {
+    "tic": 147362492,
+    "sep_arcsec": 156.9,
+    "tmag": 11.38,
+    "depth_ppm": -174.0,
+    "sigma": -1.0,
+    "flux_drop_ratio": -0.08
+   },
+   {
+    "tic": 147309180,
+    "sep_arcsec": 164.4,
+    "tmag": 9.43,
+    "depth_ppm": 0.0,
+    "sigma": 0.0,
+    "flux_drop_ratio": 0.0
+   },
+   {
+    "tic": 147362611,
+    "sep_arcsec": 177.4,
+    "tmag": 11.47,
+    "depth_ppm": -76.0,
+    "sigma": -0.6,
+    "flux_drop_ratio": -0.03
+   }
+  ],
+  "novelty": {
+   "errors": [],
+   "notes": [],
+   "catalog_matches": [],
+   "vsx": [
+    {
+     "name": "Gaia DR3 2947767382465539072",
+     "type": "DSCT|GDOR|SXPHE",
+     "sep_arcsec": 117.2,
+     "period": null,
+     "max_mag": "14.40 G"
+    },
+    {
+     "name": "Gaia DR3 2947768408958513152",
+     "type": "E",
+     "sep_arcsec": 124.8,
+     "period": 1.88456,
+     "max_mag": "18.08 G"
+    },
+    {
+     "name": "Gaia DR3 2947774456272638976",
+     "type": "ROT",
+     "sep_arcsec": 141.9,
+     "period": null,
+     "max_mag": "14.96 G"
+    },
+    {
+     "name": "Gaia DR3 2947774529290917632",
+     "type": "ROT",
+     "sep_arcsec": 144.9,
+     "period": null,
+     "max_mag": "15.39 G"
+    },
+    {
+     "name": "Gaia DR3 2947767760422518272",
+     "type": "ROT",
+     "sep_arcsec": 156.0,
+     "period": 0.50669,
+     "max_mag": "16.86 G"
+    },
+    {
+     "name": "Gaia DR3 2947773429779292416",
+     "type": "ROT",
+     "sep_arcsec": 171.2,
+     "period": 3.25824,
+     "max_mag": "15.67 G"
+    },
+    {
+     "name": "ASASSN-V J065856.55-160015.7",
+     "type": "ROT",
+     "sep_arcsec": 177.4,
+     "period": 8.3474,
+     "max_mag": "12.59 g"
+    },
+    {
+     "name": "Gaia DR3 2947767004508274816",
+     "type": "E",
+     "sep_arcsec": 180.0,
+     "period": 1.34255,
+     "max_mag": "15.90 G"
+    }
+   ],
+   "simbad": [
+    {
+     "name": "TYC 5963-765-1",
+     "otype": "PM*",
+     "sep_arcsec": 0.0
+    },
+    {
+     "name": "Gaia DR3 2947768408958513152",
+     "otype": "EB*",
+     "sep_arcsec": 124.8
+    },
+    {
+     "name": "TYC 5963-1273-1",
+     "otype": "*",
+     "sep_arcsec": 147.4
+    },
+    {
+     "name": "Gaia DR3 2947767760422518272",
+     "otype": "*",
+     "sep_arcsec": 156.0
+    },
+    {
+     "name": "TYC 5963-849-1",
+     "otype": "*",
+     "sep_arcsec": 156.9
+    },
+    {
+     "name": "TYC 5963-994-1",
+     "otype": "*",
+     "sep_arcsec": 164.4
+    },
+    {
+     "name": "Gaia DR3 2947773429779292416",
+     "otype": "*",
+     "sep_arcsec": 171.2
+    },
+    {
+     "name": "ATO J104.6777-16.0377",
+     "otype": "EB*",
+     "sep_arcsec": 180.0
+    }
+   ],
+   "simbad_target": {
+    "name": "TYC 5963-765-1",
+    "otype": "PM*",
+    "sep_arcsec": 0.0
+   },
+   "gaia": {
+    "gaia_found": true,
+    "gaia_id": "2947768344538038912",
+    "ruwe": 1.0482545,
+    "non_single_star": 0,
+    "gaia_variable": "NOT_AVAILABLE",
+    "rv_error_kms": 0.13942543,
+    "rv_amplitude_kms": 1.9380889,
+    "rv_epochs": 41,
+    "gaia_eb_on_target": false,
+    "n_neighbours": 239,
+    "n_threats": 20,
+    "threats": [
+     {
+      "sep_arcsec": 27.1,
+      "dmag": 4.01,
+      "needed_depth_pct": 1.9,
+      "gaia_eb_period": null
+     },
+     {
+      "sep_arcsec": 64.9,
+      "dmag": 4.23,
+      "needed_depth_pct": 11.9,
+      "gaia_eb_period": null
+     },
+     {
+      "sep_arcsec": 37.4,
+      "dmag": 5.76,
+      "needed_depth_pct": 12.1,
+      "gaia_eb_period": null
+     },
+     {
+      "sep_arcsec": 28.6,
+      "dmag": 6.14,
+      "needed_depth_pct": 13.9,
+      "gaia_eb_period": null
+     },
+     {
+      "sep_arcsec": 46.7,
+      "dmag": 6.38,
+      "needed_depth_pct": 29.6,
+      "gaia_eb_period": null
+     },
+     {
+      "sep_arcsec": 42.9,
+      "dmag": 6.59,
+      "needed_depth_pct": 31.0,
+      "gaia_eb_period": null
+     }
+    ]
+   },
+   "known_reasons": [],
+   "is_new": true
+  },
+  "twins": [],
+  "cautions": [
+   "20 neighbouring star(s) could produce this dip if eclipsing; the easiest, 27.1\" away, would need a 1.9% eclipse",
+   "neighbour TIC 147362669 (27\" away) shows the same dip at 0.78x this star's flux drop, as expected if this star is the source"
+  ],
+  "status": "new",
+  "tier": "B",
+  "sheet": "results/bright_km100/sheets/TIC147362670.png",
+  "stress": {
+   "verdict": "SURVIVES",
+   "nature": null,
+   "reasons": [],
+   "cautions": [],
+   "passed": [
+    "alternate dips match (492 vs 513 ppm, 0.3 sigma apart)",
+    "every predicted transit on good data is there (3 seen individually, none missing)",
+    "the missing light is centred on the target (8 sigma in the images, measured 7.5\" +/- 6.6\" from it); every other Gaia star bright enough to cause the dip fits worse",
+    "the companion measures under 0.19 Jupiter radii (95% confidence), smaller than any star or brown dwarf, so it needs no mass test",
+    "no second dip half an orbit later (12 +/- 41 ppm)",
+    "the dip's shape is compatible with this star's density (0.76 solar from the dip, 1.10 from catalogues, 0.4 sigma apart)",
+    "withheld, see PROVENANCE.md"
+   ],
+   "fpp": "withheld, see PROVENANCE.md",
+   "period": 9.2530248326036,
+   "report": "stress/TIC147362670.md",
+   "figure": "stress/TIC147362670.png"
+  }
+ }
+]

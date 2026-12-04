@@ -1,0 +1,1068 @@
+{
+  "tic": 147362670,
+  "selection": "Post hoc audit of a known failure; no blind-test claim.",
+  "script_sha256": "withheld; see PROVENANCE.md",
+  "input_hashes": {
+    "<scratch>/leo147/runC.csv": "0bb86eb58d780b1125722de9e91067c6890214f241766f15d203f8a4c22e87e8",
+    "<scratch>/leo147/runB2_new.csv": "87d6a418dab1dcfb9179dcc9ad6dc5d99ff6ed7dc946cb422217f8138b17b17c",
+    "<scratch>/leo147/runA.csv": "9132fa9ba5ea353589db6c596250ffb8b23dfeb670be590af12862d4d5be16e3",
+    "<scratch>/leo147/runB_new.csv": "b9dc0bdf10e4a6eeaf5701304823a826e5c424d9445a4252c18af24dcc8e01d0"
+  },
+  "protected_hashes": {
+    "src/newstars/lightcurve.py": "1fdcf90af626dbb5a3a7557b423e6124ab0e0b1fa5150c556aad429cee06fde9",
+    "scripts/tic147362670_leo_inputs.py": "withheld; see PROVENANCE.md",
+    "scripts/tic147362670_requested_checks.py": "withheld; see PROVENANCE.md",
+    "results/validation/tic147362670_leo_vetter_2026-12-02.json": "withheld; see PROVENANCE.md",
+    "results/validation/tic147362670_leo_vetter_more_2026-12-02.json": "withheld; see PROVENANCE.md",
+    "reports/tic147362670/fig1_new_sectors.png": "2c97eaf5b2577e62dc2abf36a61734e84088e80c3cde7c9058244c409a12c513",
+    "reports/tic147362670/Piarrette_TIC147362670_report_v1.0.pdf": "fcadccc5e4ff3c5665bfd3af9f5070449e47ef0e5dfa565658bd25a9c4455453",
+    "reports/tic147362670/report.md": "7617bb4ecfc753e51b02f21956fcf03de9880f5ef0cb4b4652dd7251c580629e",
+    "reports/tic147362670/transit_windows.csv": "ccb944fed719c19dd50e56b1b3a08eeb404879f3fc223846aa1cee891381b322",
+    "reports/tic147362670/fig2_periodograms_scrambles_secondary.png": "308ce5ace0146f81b2e8188b920cdb0c9b19e69b12c223071857d491d2c5e64a",
+    "reports/tic147362670/fig3_gaia_neighbour.png": "e7359b6e62525d2b758ff74d8aac3bbf89e04f25ed14028843d258461bb4b0bf",
+    "reports/tic147362670/report.html": "545b21126386824b8cb67b31fb64c7fb06e814b3b50cf3f4d126e0ebe8e5a1c3",
+    "reports/tic147362670/observing_plan.txt": "541f8e757469648d5c0fce2b61dc0e6dc456d8266effcaad23175e40adc7653d",
+    "reports/tic147362670/report.pdf": "fcadccc5e4ff3c5665bfd3af9f5070449e47ef0e5dfa565658bd25a9c4455453"
+  },
+  "ephemeris": {
+    "tic": 147362670,
+    "period": 9.253074611190891,
+    "t0": 2217.877134310138,
+    "duration_hours": 3.618511524769819,
+    "search_duration": 0.13879243,
+    "mask": [
+      9.253074611190891,
+      2217.877134310138,
+      0.333101832
+    ],
+    "ra": 104.687114813472,
+    "dec": -15.9885627762437,
+    "qlp_sectors": [
+      6,
+      7,
+      33,
+      87
+    ],
+    "qlp_download_failures": 0,
+    "tesscut_sectors": [
+      109,
+      110
+    ],
+    "n_runA": 7605,
+    "n_runB_new": 6495,
+    "star": {
+      "rad": 0.932026,
+      "e_rad": 0.0567085,
+      "mass": 0.89,
+      "e_mass": 0.115956,
+      "Teff": 5219,
+      "e_Teff": null
+    },
+    "ephemeris_source": "results/converged_bright_cloud/seed7/TIC147362670.json fit_prior medians"
+  },
+  "sectors": {
+    "109": {
+      "source_sha256": "60ce2401afd6bc8538a56343b9f6a63123f8f425f92bd0e8a236f24c4cccc361",
+      "header": {
+        "SECTOR": 109,
+        "CAMERA": 3,
+        "CCD": 4,
+        "DATA_REL": 147,
+        "FFI_TYPE": "SPOC",
+        "DATE": "2026-11-05"
+      },
+      "total_frames": 11270,
+      "good_frames": 11173,
+      "cadence_column_unique": [
+        0
+      ],
+      "cadence_seconds": 200.01417094026692,
+      "target_xy": [
+        7.645818078068746,
+        7.572424561456987
+      ],
+      "sequential": {
+        "sector": 109,
+        "n": 3584,
+        "std_ppm": 441.81965929158633,
+        "mad_ppm": 435.93035132070474,
+        "outliers": []
+      },
+      "time_based": {
+        "sector": 109,
+        "n": 3591,
+        "std_ppm": 444.7189474172506,
+        "mad_ppm": 416.3608698305727,
+        "outliers": []
+      }
+    },
+    "110": {
+      "source_sha256": "9d47c6b1ea46dc6b7462439ee9e525d643d2ef945da10fce580ca13070614b23",
+      "header": {
+        "SECTOR": 110,
+        "CAMERA": 2,
+        "CCD": 2,
+        "DATA_REL": 148,
+        "FFI_TYPE": "SPOC",
+        "DATE": "2026-12-01"
+      },
+      "total_frames": 10602,
+      "good_frames": 9114,
+      "cadence_column_unique": [
+        0
+      ],
+      "cadence_seconds": 200.01356288557872,
+      "target_xy": [
+        7.7222659734562935,
+        7.638654199750992
+      ],
+      "sequential": {
+        "sector": 110,
+        "n": 2911,
+        "std_ppm": 7201.427672357238,
+        "mad_ppm": 464.55120168650166,
+        "outliers": [
+          {
+            "t": 4360.267009873095,
+            "f": 0.8012092874637302,
+            "e": 0.00046559130222532567,
+            "sector": 110
+          },
+          {
+            "t": 4360.277041358162,
+            "f": 0.6671364145934171,
+            "e": 0.00046559130222532567,
+            "sector": 110
+          }
+        ],
+        "anomaly_bins": [
+          {
+            "key": 1815,
+            "times": [
+              4360.26315160959,
+              4360.265466567646,
+              4360.272411442049
+            ],
+            "mean_time": 4360.267009873095,
+            "relative_raw_flux": [
+              1.0049431570748342,
+              0.9870137863510475,
+              0.4224377567396339
+            ],
+            "survives_prepare": true
+          },
+          {
+            "key": 1816,
+            "times": [
+              4360.274726400106,
+              4360.277041358162,
+              4360.279356316218
+            ],
+            "mean_time": 4360.277041358162,
+            "relative_raw_flux": [
+              0.3278282475545405,
+              0.6727373582199953,
+              1.0098087731603644
+            ],
+            "survives_prepare": true
+          }
+        ]
+      },
+      "time_based": {
+        "sector": 110,
+        "n": 2956,
+        "std_ppm": 517.620410054176,
+        "mad_ppm": 474.1396315286172,
+        "outliers": [],
+        "anomaly_bins": [
+          {
+            "key": 2127,
+            "times": [
+              4360.272411442049,
+              4360.274726400106,
+              4360.277041358162
+            ],
+            "mean_time": 4360.2747264001055,
+            "relative_raw_flux": [
+              0.4224377567396339,
+              0.3278282475545405,
+              0.6727373582199953
+            ],
+            "survives_prepare": false
+          }
+        ]
+      }
+    }
+  },
+  "checks": {
+    "s109_sequential_reproduces_saved": true,
+    "s109_time_based_reproduces_saved": true,
+    "s110_sequential_reproduces_saved": true,
+    "s110_time_based_reproduces_saved": true,
+    "B2_only_deletes_two_rows": true,
+    "existing_report_and_analysis_files_unchanged": true
+  },
+  "local_frames": [
+    {
+      "row": 6188,
+      "time": 4360.240002028328,
+      "quality": 0,
+      "ffi_file": "tess2026319173904-s0110-2-2-0312-s_ffi",
+      "sky": 548.3662109375,
+      "relative_aperture_flux": 1.0011035900059138,
+      "registration": {
+        "dx_pixels": 0.002809188148573852,
+        "dy_pixels": 0.0016072259721933325,
+        "amplitude": 1.0019233399855698,
+        "rms_relative_peak": 0.00037772122592796066,
+        "fixed_position_rms_relative_peak": 0.00048557701979954325,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0015976183785036,
+        "1.8": 1.0011885018227855,
+        "2.2": 1.000988853572813,
+        "3.0": 1.0012423114404458,
+        "4.0": 1.001448157157522,
+        "5.0": 1.0022440439447318
+      }
+    },
+    {
+      "row": 6189,
+      "time": 4360.242316986616,
+      "quality": 0,
+      "ffi_file": "tess2026319174224-s0110-2-2-0312-s_ffi",
+      "sky": 548.4021606445312,
+      "relative_aperture_flux": 1.0013391886597163,
+      "registration": {
+        "dx_pixels": 0.0027468353938521787,
+        "dy_pixels": 0.004966090651403401,
+        "amplitude": 1.0035516039865287,
+        "rms_relative_peak": 0.0004381023071566068,
+        "fixed_position_rms_relative_peak": 0.000674552754531744,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0018180225111195,
+        "1.8": 1.0014241204596448,
+        "2.2": 1.0015485840483107,
+        "3.0": 1.0009966616771437,
+        "4.0": 1.000364060567047,
+        "5.0": 0.9997426054650727
+      }
+    },
+    {
+      "row": 6190,
+      "time": 4360.244631944673,
+      "quality": 40,
+      "ffi_file": "tess2026319174544-s0110-2-2-0312-s_ffi",
+      "sky": 546.9739379882812,
+      "relative_aperture_flux": 0.9998359168914092,
+      "registration": {
+        "dx_pixels": 0.0003600548963422643,
+        "dy_pixels": 0.001020672022644259,
+        "amplitude": 1.0000630957526642,
+        "rms_relative_peak": 0.0003504929489851363,
+        "fixed_position_rms_relative_peak": 0.0003634325547173564,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0000379165745275,
+        "1.8": 0.9999207211865135,
+        "2.2": 1.0000139436415885,
+        "3.0": 1.0000761256044357,
+        "4.0": 0.9998905002709434,
+        "5.0": 1.000765307159668
+      }
+    },
+    {
+      "row": 6191,
+      "time": 4360.246946902729,
+      "quality": 32,
+      "ffi_file": "tess2026319174904-s0110-2-2-0312-s_ffi",
+      "sky": 544.0884399414062,
+      "relative_aperture_flux": 1.0011266946688486,
+      "registration": {
+        "dx_pixels": -0.00104418659995069,
+        "dy_pixels": -0.004556768495272376,
+        "amplitude": 1.0016437209931406,
+        "rms_relative_peak": 0.00044810595397295073,
+        "fixed_position_rms_relative_peak": 0.0006113543531921018,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0006593832742063,
+        "1.8": 1.0012116084454166,
+        "2.2": 1.0015615163809468,
+        "3.0": 1.002642554472597,
+        "4.0": 1.0035943838864962,
+        "5.0": 1.0061337156366421
+      }
+    },
+    {
+      "row": 6192,
+      "time": 4360.249261860787,
+      "quality": 32,
+      "ffi_file": "tess2026319175224-s0110-2-2-0312-s_ffi",
+      "sky": 545.5272216796875,
+      "relative_aperture_flux": 1.000039368149924,
+      "registration": {
+        "dx_pixels": 0.0007408053105491773,
+        "dy_pixels": 0.0029067358708351667,
+        "amplitude": 1.0012815004000362,
+        "rms_relative_peak": 0.000332331103784164,
+        "fixed_position_rms_relative_peak": 0.0004248663258642863,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0000973648482747,
+        "1.8": 1.0001241897014004,
+        "2.2": 1.0000605259631532,
+        "3.0": 0.9995926649562924,
+        "4.0": 0.9989967957791362,
+        "5.0": 0.9976942608932782
+      }
+    },
+    {
+      "row": 6193,
+      "time": 4360.251576819075,
+      "quality": 0,
+      "ffi_file": "tess2026319175544-s0110-2-2-0312-s_ffi",
+      "sky": 544.2216796875,
+      "relative_aperture_flux": 0.9997742820715065,
+      "registration": {
+        "dx_pixels": -6.6186221498376334e-12,
+        "dy_pixels": -0.0012489981858626014,
+        "amplitude": 1.0004415819861034,
+        "rms_relative_peak": 0.0003376481893641122,
+        "fixed_position_rms_relative_peak": 0.00035815913778246153,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0002013756294734,
+        "1.8": 0.9998590811388557,
+        "2.2": 1.000018307527481,
+        "3.0": 0.9995309982815708,
+        "4.0": 0.9994915895030719,
+        "5.0": 0.9989215340306696
+      }
+    },
+    {
+      "row": 6194,
+      "time": 4360.253891777132,
+      "quality": 0,
+      "ffi_file": "tess2026319175904-s0110-2-2-0312-s_ffi",
+      "sky": 542.31689453125,
+      "relative_aperture_flux": 1.0002617895834784,
+      "registration": {
+        "dx_pixels": -0.0001398024071639664,
+        "dy_pixels": -0.0031841193723990227,
+        "amplitude": 1.0009615973593717,
+        "rms_relative_peak": 0.00037955011149026747,
+        "fixed_position_rms_relative_peak": 0.0004717900425915085,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.9997833875248368,
+        "1.8": 1.0003466300003432,
+        "2.2": 1.0002672083484054,
+        "3.0": 1.0009332328125742,
+        "4.0": 1.0012784572138917,
+        "5.0": 1.0011516397060667
+      }
+    },
+    {
+      "row": 6195,
+      "time": 4360.256206735188,
+      "quality": 0,
+      "ffi_file": "tess2026319180224-s0110-2-2-0312-s_ffi",
+      "sky": 542.3200073242188,
+      "relative_aperture_flux": 0.9999862008546658,
+      "registration": {
+        "dx_pixels": 0.0012689125784349114,
+        "dy_pixels": 0.0015122694343649883,
+        "amplitude": 1.0007974213626285,
+        "rms_relative_peak": 0.0003190667619274457,
+        "fixed_position_rms_relative_peak": 0.00036691937707699815,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0002054867691745,
+        "1.8": 1.0000710178965873,
+        "2.2": 1.0001402370917298,
+        "3.0": 0.9998905248903796,
+        "4.0": 0.9991625454022593,
+        "5.0": 0.9987662087341568
+      }
+    },
+    {
+      "row": 6196,
+      "time": 4360.258521693245,
+      "quality": 0,
+      "ffi_file": "tess2026319180544-s0110-2-2-0312-s_ffi",
+      "sky": 541.0309448242188,
+      "relative_aperture_flux": 0.9991730148258561,
+      "registration": {
+        "dx_pixels": -0.0013601844601100186,
+        "dy_pixels": -0.005735905491657585,
+        "amplitude": 1.0018272273458289,
+        "rms_relative_peak": 0.0005793756085475194,
+        "fixed_position_rms_relative_peak": 0.0007816326682776592,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.9991200265210991,
+        "1.8": 0.9992577628947923,
+        "2.2": 0.9997272260768268,
+        "3.0": 0.9999250458654773,
+        "4.0": 0.9993666270908873,
+        "5.0": 0.9987962214870947
+      }
+    },
+    {
+      "row": 6197,
+      "time": 4360.260836651301,
+      "quality": 0,
+      "ffi_file": "tess2026319180904-s0110-2-2-0312-s_ffi",
+      "sky": 539.5303344726562,
+      "relative_aperture_flux": 1.0019661300240557,
+      "registration": {
+        "dx_pixels": -0.0016561676528793032,
+        "dy_pixels": -0.0010598335549977247,
+        "amplitude": 1.0025560749282112,
+        "rms_relative_peak": 0.0003468605505304918,
+        "fixed_position_rms_relative_peak": 0.0003915319554580494,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0016660542847315,
+        "1.8": 1.00205111500003,
+        "2.2": 1.0020815830222911,
+        "3.0": 1.0021732935352934,
+        "4.0": 1.0019202744640454,
+        "5.0": 1.0027867754934754
+      }
+    },
+    {
+      "row": 6198,
+      "time": 4360.26315160959,
+      "quality": 0,
+      "ffi_file": "tess2026319181224-s0110-2-2-0312-s_ffi",
+      "sky": 538.6835327148438,
+      "relative_aperture_flux": 1.0008137349579935,
+      "registration": {
+        "dx_pixels": 0.0003927705993569232,
+        "dy_pixels": 0.0030533462162937626,
+        "amplitude": 1.001731869775633,
+        "rms_relative_peak": 0.0003782058876256514,
+        "fixed_position_rms_relative_peak": 0.0004644289575405107,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.00089309682664,
+        "1.8": 1.0008986221898784,
+        "2.2": 1.001073806225225,
+        "3.0": 1.001290728042704,
+        "4.0": 1.0010652115098568,
+        "5.0": 1.0012937632730508
+      }
+    },
+    {
+      "row": 6199,
+      "time": 4360.265466567646,
+      "quality": 0,
+      "ffi_file": "tess2026319181544-s0110-2-2-0312-s_ffi",
+      "sky": 539.2595825195312,
+      "relative_aperture_flux": 0.9829580379932517,
+      "registration": {
+        "dx_pixels": 0.001010402099197696,
+        "dy_pixels": 0.038117672579479484,
+        "amplitude": 0.9862799151589148,
+        "rms_relative_peak": 0.0013688306783347659,
+        "fixed_position_rms_relative_peak": 0.0035436637187581752,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.9787904231453556,
+        "1.8": 0.9830414107368398,
+        "2.2": 0.9834179019628866,
+        "3.0": 0.9889604065178064,
+        "4.0": 0.9896298625414437,
+        "5.0": 0.9889692501648045
+      }
+    },
+    {
+      "row": 6200,
+      "time": 4360.272411442049,
+      "quality": 0,
+      "ffi_file": "tess2026319182544-s0110-2-2-0312-s_ffi",
+      "sky": 531.4033203125,
+      "relative_aperture_flux": 0.4207019134699043,
+      "registration": {
+        "dx_pixels": -1.8579182299193526,
+        "dy_pixels": 0.6252853794224762,
+        "amplitude": 1.106046370625754,
+        "rms_relative_peak": 0.023818212329035315,
+        "fixed_position_rms_relative_peak": 0.11431478572416208,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.12728954978445708,
+        "1.8": 0.420737596654133,
+        "2.2": 0.5860160127202954,
+        "3.0": 0.7486880365726327,
+        "4.0": 0.8927621734939649,
+        "5.0": 0.9359617232405795
+      },
+      "target_only_registration": {
+        "dx_pixels": -1.853704361551106,
+        "dy_pixels": 0.623195895082866,
+        "amplitude": 1.1185195487946764,
+        "rms_relative_peak": 0.0325341996308807,
+        "fixed_position_rms_relative_peak": 0.15461401282598908,
+        "fit_hits_bound": false
+      },
+      "off_target_registration": {
+        "dx_pixels": 0.2792927448950678,
+        "dy_pixels": 0.31080146360938254,
+        "amplitude": 0.20000000000000004,
+        "rms_relative_peak": 0.01365604713546191,
+        "fixed_position_rms_relative_peak": 0.013746078725581005,
+        "fit_hits_bound": true
+      }
+    },
+    {
+      "row": 6201,
+      "time": 4360.274726400106,
+      "quality": 0,
+      "ffi_file": "tess2026319182904-s0110-2-2-0312-s_ffi",
+      "sky": 536.3923950195312,
+      "relative_aperture_flux": 0.326481165178342,
+      "registration": {
+        "dx_pixels": -2.0413387186768572,
+        "dy_pixels": 0.3870311630154168,
+        "amplitude": 1.0463585440677172,
+        "rms_relative_peak": 0.017907364687966446,
+        "fixed_position_rms_relative_peak": 0.11143941182712556,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.08059367328882332,
+        "1.8": 0.32650885672713525,
+        "2.2": 0.47607294934679534,
+        "3.0": 0.7022096574568885,
+        "4.0": 0.8622724335345953,
+        "5.0": 0.9147079265582823
+      },
+      "target_only_registration": {
+        "dx_pixels": -2.04229958688164,
+        "dy_pixels": 0.38742197973168485,
+        "amplitude": 1.050992008149598,
+        "rms_relative_peak": 0.024588697813747864,
+        "fixed_position_rms_relative_peak": 0.1500970431068833,
+        "fit_hits_bound": false
+      },
+      "off_target_registration": {
+        "dx_pixels": 0.3880639637878279,
+        "dy_pixels": 0.12398787374482573,
+        "amplitude": 0.20000000000000043,
+        "rms_relative_peak": 0.012913803576648737,
+        "fixed_position_rms_relative_peak": 0.013020193250814563,
+        "fit_hits_bound": true
+      }
+    },
+    {
+      "row": 6202,
+      "time": 4360.277041358162,
+      "quality": 0,
+      "ffi_file": "tess2026319183224-s0110-2-2-0312-s_ffi",
+      "sky": 541.195556640625,
+      "relative_aperture_flux": 0.6699730063197896,
+      "registration": {
+        "dx_pixels": -0.4475540680649641,
+        "dy_pixels": -0.12071008751682888,
+        "amplitude": 0.7198541926841939,
+        "rms_relative_peak": 0.042176565401537434,
+        "fixed_position_rms_relative_peak": 0.05162936257251997,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.5614706191994641,
+        "1.8": 0.6700298322325019,
+        "2.2": 0.7414440072764826,
+        "3.0": 0.8600903400708115,
+        "4.0": 0.9220329258571055,
+        "5.0": 0.9429611866763075
+      },
+      "target_only_registration": {
+        "dx_pixels": -0.4476940581869353,
+        "dy_pixels": -0.10916813636836761,
+        "amplitude": 0.6925526229788889,
+        "rms_relative_peak": 0.0572964813678321,
+        "fixed_position_rms_relative_peak": 0.069244981572508,
+        "fit_hits_bound": false
+      },
+      "off_target_registration": {
+        "dx_pixels": 0.11521874191095093,
+        "dy_pixels": -0.15867076322235157,
+        "amplitude": 0.624056348812337,
+        "rms_relative_peak": 0.005705314480409342,
+        "fixed_position_rms_relative_peak": 0.006817488720466128,
+        "fit_hits_bound": false
+      }
+    },
+    {
+      "row": 6203,
+      "time": 4360.279356316218,
+      "quality": 0,
+      "ffi_file": "tess2026319183544-s0110-2-2-0312-s_ffi",
+      "sky": 533.412841796875,
+      "relative_aperture_flux": 1.0056593576911295,
+      "registration": {
+        "dx_pixels": 0.08815153674572652,
+        "dy_pixels": -0.05044759852633712,
+        "amplitude": 1.045947449440748,
+        "rms_relative_peak": 0.008549372217237793,
+        "fixed_position_rms_relative_peak": 0.012792532054509555,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0091030147233184,
+        "1.8": 1.0057446559200722,
+        "2.2": 1.002829257637862,
+        "3.0": 1.0016424082955842,
+        "4.0": 0.9979007390016882,
+        "5.0": 0.9951651524046923
+      }
+    },
+    {
+      "row": 6204,
+      "time": 4360.281671274275,
+      "quality": 0,
+      "ffi_file": "tess2026319183904-s0110-2-2-0312-s_ffi",
+      "sky": 531.2067260742188,
+      "relative_aperture_flux": 1.0023701419033622,
+      "registration": {
+        "dx_pixels": 0.01337660897692554,
+        "dy_pixels": -0.009348444049634584,
+        "amplitude": 1.0096271485515391,
+        "rms_relative_peak": 0.001522781724619692,
+        "fixed_position_rms_relative_peak": 0.002131985924788006,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0031534021364452,
+        "1.8": 1.0024551611469017,
+        "2.2": 1.0014935818033466,
+        "3.0": 1.0007884166989167,
+        "4.0": 1.0000320843696613,
+        "5.0": 0.9992449583638775
+      }
+    },
+    {
+      "row": 6205,
+      "time": 4360.283986232564,
+      "quality": 0,
+      "ffi_file": "tess2026319184224-s0110-2-2-0312-s_ffi",
+      "sky": 530.2720336914062,
+      "relative_aperture_flux": 0.9998464808583619,
+      "registration": {
+        "dx_pixels": 0.0014963284018886438,
+        "dy_pixels": -0.007912009545667223,
+        "amplitude": 1.0031971575838303,
+        "rms_relative_peak": 0.0007067481687052805,
+        "fixed_position_rms_relative_peak": 0.0009978779395266217,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.9991215502056681,
+        "1.8": 0.9999312860494831,
+        "2.2": 0.9997584942914006,
+        "3.0": 0.9997887764972069,
+        "4.0": 0.9992873828119824,
+        "5.0": 0.9980488961007637
+      }
+    },
+    {
+      "row": 6206,
+      "time": 4360.28630119062,
+      "quality": 40,
+      "ffi_file": "tess2026319184544-s0110-2-2-0312-s_ffi",
+      "sky": 528.6717529296875,
+      "relative_aperture_flux": 1.000602569492544,
+      "registration": {
+        "dx_pixels": 0.00040783519404858926,
+        "dy_pixels": 0.0010858970241791003,
+        "amplitude": 1.0005920819046716,
+        "rms_relative_peak": 0.00031799265020103924,
+        "fixed_position_rms_relative_peak": 0.00033433693484518165,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0002886118372378,
+        "1.8": 1.0006874388137517,
+        "2.2": 1.0002352542260242,
+        "3.0": 0.9999587916764411,
+        "4.0": 0.999636873917374,
+        "5.0": 0.9997864295835274
+      }
+    },
+    {
+      "row": 6207,
+      "time": 4360.288616148677,
+      "quality": 32,
+      "ffi_file": "tess2026319184904-s0110-2-2-0312-s_ffi",
+      "sky": 526.0435180664062,
+      "relative_aperture_flux": 1.000534400079485,
+      "registration": {
+        "dx_pixels": -0.001081123144378173,
+        "dy_pixels": -0.0032098523775103737,
+        "amplitude": 1.00106648863003,
+        "rms_relative_peak": 0.00042868810364654294,
+        "fixed_position_rms_relative_peak": 0.0005250256922850875,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.9999819123896329,
+        "1.8": 1.0006192636186848,
+        "2.2": 1.0008121161941599,
+        "3.0": 1.0009319641355832,
+        "4.0": 1.0025751089608228,
+        "5.0": 1.0048347953407946
+      }
+    },
+    {
+      "row": 6208,
+      "time": 4360.290931106733,
+      "quality": 32,
+      "ffi_file": "tess2026319185224-s0110-2-2-0312-s_ffi",
+      "sky": 526.2020263671875,
+      "relative_aperture_flux": 0.9995373490526135,
+      "registration": {
+        "dx_pixels": -0.002447064243355003,
+        "dy_pixels": -0.0013863337043961467,
+        "amplitude": 1.0013697153281382,
+        "rms_relative_peak": 0.0003888663603238336,
+        "fixed_position_rms_relative_peak": 0.0004675527554822959,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.9994404812593521,
+        "1.8": 0.9996221280237275,
+        "2.2": 0.9995391172108629,
+        "3.0": 0.999171456717827,
+        "4.0": 0.9993069535857146,
+        "5.0": 0.999477867926877
+      }
+    },
+    {
+      "row": 6209,
+      "time": 4360.29324606479,
+      "quality": 0,
+      "ffi_file": "tess2026319185544-s0110-2-2-0312-s_ffi",
+      "sky": 525.0892944335938,
+      "relative_aperture_flux": 1.0009713710685104,
+      "registration": {
+        "dx_pixels": -0.0008923378083376287,
+        "dy_pixels": -0.0012519063561596301,
+        "amplitude": 1.0016525200830497,
+        "rms_relative_peak": 0.0003903395059253136,
+        "fixed_position_rms_relative_peak": 0.000414717633332436,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0006015113469369,
+        "1.8": 1.0010562716708082,
+        "2.2": 1.000752393607277,
+        "3.0": 1.0003805756799062,
+        "4.0": 1.0006136577150608,
+        "5.0": 1.001180584973948
+      }
+    },
+    {
+      "row": 6210,
+      "time": 4360.295561022846,
+      "quality": 0,
+      "ffi_file": "tess2026319185904-s0110-2-2-0312-s_ffi",
+      "sky": 523.781005859375,
+      "relative_aperture_flux": 0.9993739024682889,
+      "registration": {
+        "dx_pixels": -0.0032020788807061874,
+        "dy_pixels": -0.0046594533513113386,
+        "amplitude": 1.0014288141023333,
+        "rms_relative_peak": 0.0005112654362765786,
+        "fixed_position_rms_relative_peak": 0.0007252017875271354,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.9981343605907033,
+        "1.8": 0.999458667576156,
+        "2.2": 0.9995080164226042,
+        "3.0": 1.0000241846224818,
+        "4.0": 1.000470484992827,
+        "5.0": 1.0005775965064843
+      }
+    },
+    {
+      "row": 6211,
+      "time": 4360.297875981136,
+      "quality": 0,
+      "ffi_file": "tess2026319190224-s0110-2-2-0312-s_ffi",
+      "sky": 523.3777465820312,
+      "relative_aperture_flux": 1.0005811408155216,
+      "registration": {
+        "dx_pixels": -0.0009705916172149163,
+        "dy_pixels": -0.005899376499251897,
+        "amplitude": 1.0026992875104241,
+        "rms_relative_peak": 0.0004835650481798341,
+        "fixed_position_rms_relative_peak": 0.00071762301238988,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.9997643414677246,
+        "1.8": 1.0006660083191872,
+        "2.2": 1.0001382927861342,
+        "3.0": 1.000342335910957,
+        "4.0": 0.9997517523931242,
+        "5.0": 0.9987435638675887
+      }
+    },
+    {
+      "row": 6212,
+      "time": 4360.300190939192,
+      "quality": 0,
+      "ffi_file": "tess2026319190544-s0110-2-2-0312-s_ffi",
+      "sky": 521.5379028320312,
+      "relative_aperture_flux": 0.9995934186649394,
+      "registration": {
+        "dx_pixels": -0.0015904044668054302,
+        "dy_pixels": 7.838430665045174e-09,
+        "amplitude": 1.0000157217106167,
+        "rms_relative_peak": 0.0003221796627981763,
+        "fixed_position_rms_relative_peak": 0.00035364476307624896,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.9995884296266815,
+        "1.8": 0.9996782023917778,
+        "2.2": 0.9998625605479885,
+        "3.0": 1.0002294149350495,
+        "4.0": 1.0003565058066302,
+        "5.0": 1.0007126358544562
+      }
+    },
+    {
+      "row": 6213,
+      "time": 4360.302505897248,
+      "quality": 0,
+      "ffi_file": "tess2026319190904-s0110-2-2-0312-s_ffi",
+      "sky": 519.9579467773438,
+      "relative_aperture_flux": 1.0013739055107582,
+      "registration": {
+        "dx_pixels": -0.0020226352899043515,
+        "dy_pixels": -0.0018070844577287482,
+        "amplitude": 1.0023587367687101,
+        "rms_relative_peak": 0.0004411001117953729,
+        "fixed_position_rms_relative_peak": 0.0005068458034328426,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0011595239569855,
+        "1.8": 1.001458840255308,
+        "2.2": 1.0016494827070321,
+        "3.0": 1.0013909024289613,
+        "4.0": 1.0024298779456304,
+        "5.0": 1.0036567372458092
+      }
+    },
+    {
+      "row": 6214,
+      "time": 4360.3048208553055,
+      "quality": 0,
+      "ffi_file": "tess2026319191224-s0110-2-2-0312-s_ffi",
+      "sky": 520.3367919921875,
+      "relative_aperture_flux": 0.9999190417048919,
+      "registration": {
+        "dx_pixels": -0.0038223895464323415,
+        "dy_pixels": -0.001686163773257807,
+        "amplitude": 1.0025755161747134,
+        "rms_relative_peak": 0.00037253832091578435,
+        "fixed_position_rms_relative_peak": 0.0005363357597650625,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 0.9993865695076445,
+        "1.8": 1.0000038530504942,
+        "2.2": 1.0000389144663715,
+        "3.0": 0.9994665749138197,
+        "4.0": 0.9996047397894512,
+        "5.0": 0.9991418104430108
+      }
+    },
+    {
+      "row": 6215,
+      "time": 4360.307135813362,
+      "quality": 0,
+      "ffi_file": "tess2026319191544-s0110-2-2-0312-s_ffi",
+      "sky": 518.60595703125,
+      "relative_aperture_flux": 0.9997627370396294,
+      "registration": {
+        "dx_pixels": -0.0004895371214619839,
+        "dy_pixels": 0.0001877574981912301,
+        "amplitude": 1.000903630183978,
+        "rms_relative_peak": 0.0004130717712166044,
+        "fixed_position_rms_relative_peak": 0.0004157606986519678,
+        "fit_hits_bound": false
+      },
+      "aperture_growth": {
+        "1.5": 1.0000333420100265,
+        "1.8": 0.9998475351277496,
+        "2.2": 0.9997143720564994,
+        "3.0": 0.9997673311203303,
+        "4.0": 0.9998931799353612,
+        "5.0": 0.99999383023497
+      }
+    }
+  ],
+  "registration_caveat": "Approximate translation of the local reference image, no calibrated astrometric errors; smearing/edge losses are not modeled. Off-target fits are not reliable when they hit bounds and are not used to quantify a field-wide shift. These fits are image-quality diagnostics, not a localization test of the 9.25-day signal.",
+  "deleted_bins": [
+    {
+      "t": 4360.267009873095,
+      "f": 0.8012092874637302,
+      "e": 0.00046559130222532567,
+      "sector": 110
+    },
+    {
+      "t": 4360.277041358162,
+      "f": 0.6671364145934171,
+      "e": 0.00046559130222532567,
+      "sector": 110
+    }
+  ],
+  "deleted_bins_nearest_transit_distance_days": [
+    4.3234342333298885,
+    4.313402748262914
+  ],
+  "ten_mad_scan_all_archived_inputs": {
+    "runA.csv": [
+      {
+        "sector": 6,
+        "n": 746,
+        "std_ppm": 228.12170109747186,
+        "mad_ppm": 218.31483679187787,
+        "outliers": []
+      },
+      {
+        "sector": 7,
+        "n": 965,
+        "std_ppm": 236.8822564710037,
+        "mad_ppm": 227.42109990329644,
+        "outliers": []
+      },
+      {
+        "sector": 33,
+        "n": 3062,
+        "std_ppm": 373.13037019210134,
+        "mad_ppm": 372.8731216250003,
+        "outliers": []
+      },
+      {
+        "sector": 87,
+        "n": 2832,
+        "std_ppm": 413.6995676091898,
+        "mad_ppm": 400.19995068581386,
+        "outliers": []
+      }
+    ],
+    "runB_new.csv": [
+      {
+        "sector": 109,
+        "n": 3584,
+        "std_ppm": 441.81965929158633,
+        "mad_ppm": 435.93035132070474,
+        "outliers": []
+      },
+      {
+        "sector": 110,
+        "n": 2911,
+        "std_ppm": 7201.427672357238,
+        "mad_ppm": 464.55120168650166,
+        "outliers": [
+          {
+            "t": 4360.267009873095,
+            "f": 0.8012092874637302,
+            "e": 0.00046559130222532567,
+            "sector": 110
+          },
+          {
+            "t": 4360.277041358162,
+            "f": 0.6671364145934171,
+            "e": 0.00046559130222532567,
+            "sector": 110
+          }
+        ]
+      }
+    ],
+    "runB2_new.csv": [
+      {
+        "sector": 109,
+        "n": 3584,
+        "std_ppm": 441.81965929158633,
+        "mad_ppm": 435.93035132070474,
+        "outliers": []
+      },
+      {
+        "sector": 110,
+        "n": 2909,
+        "std_ppm": 504.3859233567088,
+        "mad_ppm": 463.8053492755813,
+        "outliers": []
+      }
+    ],
+    "runC.csv": [
+      {
+        "sector": 6,
+        "n": 884,
+        "std_ppm": 358.93486787024756,
+        "mad_ppm": 306.0674233806131,
+        "outliers": []
+      },
+      {
+        "sector": 7,
+        "n": 987,
+        "std_ppm": 297.44277381152256,
+        "mad_ppm": 295.4109714171664,
+        "outliers": []
+      },
+      {
+        "sector": 33,
+        "n": 3195,
+        "std_ppm": 434.3307834503805,
+        "mad_ppm": 415.5388820989149,
+        "outliers": []
+      },
+      {
+        "sector": 87,
+        "n": 3612,
+        "std_ppm": 581.4285463881027,
+        "mad_ppm": 514.5526533756062,
+        "outliers": []
+      },
+      {
+        "sector": 109,
+        "n": 3591,
+        "std_ppm": 444.7189474172506,
+        "mad_ppm": 416.3608698305727,
+        "outliers": []
+      },
+      {
+        "sector": 110,
+        "n": 2956,
+        "std_ppm": 517.620410054176,
+        "mad_ppm": 474.1396315286172,
+        "outliers": []
+      }
+    ]
+  },
+  "corrected_mixed_recipe": "Archived original QLP plus freshly reproduced, time-cadence TESScut 109/110. Existing prepare() defaults and original transit mask. No extra glitch_rule()."
+}

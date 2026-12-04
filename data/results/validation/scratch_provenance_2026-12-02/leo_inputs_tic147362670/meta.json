@@ -1,0 +1,36 @@
+{
+ "tic": 147362670,
+ "period": 9.253074611190891,
+ "t0": 2217.877134310138,
+ "duration_hours": 3.618511524769819,
+ "search_duration": 0.13879243,
+ "mask": [
+  9.253074611190891,
+  2217.877134310138,
+  0.333101832
+ ],
+ "ra": 104.687114813472,
+ "dec": -15.9885627762437,
+ "qlp_sectors": [
+  6,
+  7,
+  33,
+  87
+ ],
+ "qlp_download_failures": 0,
+ "tesscut_sectors": [
+  109,
+  110
+ ],
+ "n_runA": 7605,
+ "n_runB_new": 6495,
+ "star": {
+  "rad": 0.932026,
+  "e_rad": 0.0567085,
+  "mass": 0.89,
+  "e_mass": 0.115956,
+  "Teff": 5219,
+  "e_Teff": null
+ },
+ "ephemeris_source": "results/converged_bright_cloud/seed7/TIC147362670.json fit_prior medians"
+}

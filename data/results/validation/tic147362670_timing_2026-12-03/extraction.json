@@ -1,0 +1,145 @@
+{
+  "tic": 147362670,
+  "created_utc": "2026-12-03T10:44:14.221329+00:00",
+  "script_sha256": "04558b719b9fdbf7680bd1c59720edce8162daefb273baa4360e2e7b53d70c78",
+  "sectors": [
+    {
+      "sector": 6,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut",
+      "query": {
+        "ra": 104.687114813472,
+        "dec": -15.9885627762437,
+        "x": 15,
+        "y": 15,
+        "units": "px",
+        "sector": 6
+      },
+      "source_sha256": "d555c362e4deee51bff60e611520495ede590947d0d887bc4efd335d245c5734",
+      "photometry_sha256": "046f89471e34fa0334d603f91dcc999cc6057987794647ab185eafed891568bc",
+      "total_frames": 993,
+      "retained_frames": 980,
+      "exposure_seconds": 1800.0,
+      "target_xy": [
+        7.19072776221063,
+        7.686214494011374
+      ],
+      "camera": 2,
+      "ccd": 3
+    },
+    {
+      "sector": 7,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut",
+      "query": {
+        "ra": 104.687114813472,
+        "dec": -15.9885627762437,
+        "x": 15,
+        "y": 15,
+        "units": "px",
+        "sector": 7
+      },
+      "source_sha256": "d10c4460bf25c213c4b9dfeb6e1c1259a85e6b8194c2514f25c81465fe6e13bb",
+      "photometry_sha256": "39813811209638f586d3bae9a5dc2473e2f63dc22a10c5bc9334bc39a6a44dc7",
+      "total_frames": 1093,
+      "retained_frames": 1086,
+      "exposure_seconds": 1800.0,
+      "target_xy": [
+        7.7294913436339385,
+        7.355819504333155
+      ],
+      "camera": 2,
+      "ccd": 4
+    },
+    {
+      "sector": 33,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut",
+      "query": {
+        "ra": 104.687114813472,
+        "dec": -15.9885627762437,
+        "x": 15,
+        "y": 15,
+        "units": "px",
+        "sector": 33
+      },
+      "source_sha256": "9947e32eeb6bf01d46234245c52e43ad4b1df76705118d91f42b40858b454b94",
+      "photometry_sha256": "698392956e2a0bc6b41784df9f6fe47278b2fd5f5538316cede8ac0e80d56a18",
+      "total_frames": 3495,
+      "retained_frames": 3485,
+      "exposure_seconds": 600.0,
+      "target_xy": [
+        7.45042597384502,
+        7.88301517970525
+      ],
+      "camera": 2,
+      "ccd": 3
+    },
+    {
+      "sector": 87,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut",
+      "query": {
+        "ra": 104.687114813472,
+        "dec": -15.9885627762437,
+        "x": 15,
+        "y": 15,
+        "units": "px",
+        "sector": 87
+      },
+      "source_sha256": "93ed41a3c991e87385410912efe7913ed63c86d7e916641708d77b9182a5abb9",
+      "photometry_sha256": "ff6397bb9cf2f3bf9591b125546913cb5be1a17235feb912469c45abf5de76f9",
+      "total_frames": 11350,
+      "retained_frames": 11168,
+      "exposure_seconds": 199.99999999999872,
+      "target_xy": [
+        7.710564589149879,
+        7.1865341953683295
+      ],
+      "camera": 2,
+      "ccd": 3
+    },
+    {
+      "sector": 109,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut",
+      "query": {
+        "ra": 104.687114813472,
+        "dec": -15.9885627762437,
+        "x": 15,
+        "y": 15,
+        "units": "px",
+        "sector": 109
+      },
+      "source_sha256": "60ce2401afd6bc8538a56343b9f6a63123f8f425f92bd0e8a236f24c4cccc361",
+      "photometry_sha256": "691a8fa75cdbf2cea374de161d35d9f7efb37e39035395ead8a8ceab34fc3f6e",
+      "total_frames": 11270,
+      "retained_frames": 11173,
+      "exposure_seconds": 199.99999999999872,
+      "target_xy": [
+        7.645818078068746,
+        7.572424561456987
+      ],
+      "camera": 3,
+      "ccd": 4
+    },
+    {
+      "sector": 110,
+      "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut",
+      "query": {
+        "ra": 104.687114813472,
+        "dec": -15.9885627762437,
+        "x": 15,
+        "y": 15,
+        "units": "px",
+        "sector": 110
+      },
+      "source_sha256": "9d47c6b1ea46dc6b7462439ee9e525d643d2ef945da10fce580ca13070614b23",
+      "photometry_sha256": "eef037087a120bff989c84533f069881acec6b6dab298f42f56b45da58e2e7cd",
+      "total_frames": 10602,
+      "retained_frames": 9114,
+      "exposure_seconds": 200.000000016,
+      "target_xy": [
+        7.7222659734562935,
+        7.638654199750992
+      ],
+      "camera": 2,
+      "ccd": 2
+    }
+  ]
+}

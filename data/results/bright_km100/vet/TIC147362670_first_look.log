@@ -1,0 +1,14 @@
+TIC 147362670: P 9.253025 d, T0 2217.87549, T14 3.60 h (record results/bright_km100/stress/TIC147362670.json); QLP sectors [6, 7, 33, 87]; searched [6, 7, 33, 87]
+QLP                S6           387 +/-   73  rms1h   161  n=7
+QLP                S7           509 +/-   69  rms1h   163  n=19
+QLP                S33          291 +/-   64  rms1h   162  n=43
+QLP                S87          384 +/-   74  rms1h   186  n=53
+TESS-SPOC (1800 s) S6           380 +/-   55  rms1h   154  n=7
+TESS-SPOC (1800 s) S7           466 +/-   44  rms1h   151  n=20
+TESS-SPOC (600 s)  S33          299 +/-   56  rms1h   171  n=45
+qlp_all                              399 +/-   38
+qlp_searched_sectors_by_sector       389 +/-   35
+odd/even: 409 / 389 ppm, 0.3 sigma apart; phase 0.5: 17 +/- 38 ppm; deepest elsewhere 2.7 sigma among ~58 positions
+variability-period screen: {'QLP S6': 13.0, 'QLP S7': 10.19, 'QLP S33': 13.0, 'QLP S87': 13.0, 'TESS-SPOC (1800 s) S6 SAP': 11.43, 'TESS-SPOC (1800 s) S6 PDCSAP': 0.56, 'TESS-SPOC (1800 s) S7 SAP': 10.11, 'TESS-SPOC (1800 s) S7 PDCSAP': 5.38, 'TESS-SPOC (600 s) S33 SAP': 13.0, 'TESS-SPOC (600 s) S33 PDCSAP': 8.93}
+circular-orbit duration screen: {'mass': 0.89, 'mass_err': 0.115956, 'radius': 0.932026, 'radius_err': 0.0567085, 'a_over_rstar': 19.106139434567694, 't14_central_hours': 3.774018251056291, 't14_central_hours_16_84': [3.5016324556215404, 4.059655773129885], 't14_fit_free_hours': 3.6998614539329666, 'implied_b': 0.20131065662883035, 'circular_geometry_compatible_at_median': True, 'physical_draw_fraction': 1.0}
+-> results/bright_km100/vet/TIC147362670_first_look_2026-12-02.json results/bright_km100/vet/TIC147362670_first_look_2026-12-02.png (0.7 min)

@@ -1,0 +1,102 @@
+{
+  "note": "Alternative minus transit-like local mode; approximate-model diagnostic, not model odds.",
+  "delta_log_likelihood": 10.583814675394404,
+  "events": [
+    {
+      "sector": 6,
+      "epoch": -81,
+      "alternative_depth_ppm": 3264.087245592335,
+      "log_likelihood_difference": 7.4262989697802695
+    },
+    {
+      "sector": 6,
+      "epoch": -79,
+      "alternative_depth_ppm": 928.4315912851284,
+      "log_likelihood_difference": -3.3078470473057635
+    },
+    {
+      "sector": 7,
+      "epoch": -78,
+      "alternative_depth_ppm": 1206.7828222659818,
+      "log_likelihood_difference": -8.52163449818466
+    },
+    {
+      "sector": 7,
+      "epoch": -77,
+      "alternative_depth_ppm": 465.37520068044535,
+      "log_likelihood_difference": -4.610882141067595
+    },
+    {
+      "sector": 7,
+      "epoch": -76,
+      "alternative_depth_ppm": 1425.7463443312975,
+      "log_likelihood_difference": -10.62389397369035
+    },
+    {
+      "sector": 33,
+      "epoch": -1,
+      "alternative_depth_ppm": 846.4258306253155,
+      "log_likelihood_difference": -5.079518552246981
+    },
+    {
+      "sector": 33,
+      "epoch": 0,
+      "alternative_depth_ppm": 655.9101727704449,
+      "log_likelihood_difference": -3.371906663793922
+    },
+    {
+      "sector": 33,
+      "epoch": 1,
+      "alternative_depth_ppm": 1084.4357431514213,
+      "log_likelihood_difference": 0.045407835377645256
+    },
+    {
+      "sector": 87,
+      "epoch": 157,
+      "alternative_depth_ppm": 296.59647550534277,
+      "log_likelihood_difference": -1.4596566210086905
+    },
+    {
+      "sector": 87,
+      "epoch": 158,
+      "alternative_depth_ppm": 898.2772318179108,
+      "log_likelihood_difference": -1.8709126798085833
+    },
+    {
+      "sector": 87,
+      "epoch": 159,
+      "alternative_depth_ppm": 1606.7280495532718,
+      "log_likelihood_difference": 1.7282488754298697
+    },
+    {
+      "sector": 109,
+      "epoch": 228,
+      "alternative_depth_ppm": 992.4647706749228,
+      "log_likelihood_difference": -2.0199382365009626
+    },
+    {
+      "sector": 109,
+      "epoch": 229,
+      "alternative_depth_ppm": 4248.2146249939515,
+      "log_likelihood_difference": 57.89287079490532
+    },
+    {
+      "sector": 110,
+      "epoch": 230,
+      "alternative_depth_ppm": 2192.973462804003,
+      "log_likelihood_difference": -10.08233644742657
+    },
+    {
+      "sector": 110,
+      "epoch": 231,
+      "alternative_depth_ppm": 944.838225078987,
+      "log_likelihood_difference": -3.2152163447220516
+    },
+    {
+      "sector": 110,
+      "epoch": 232,
+      "alternative_depth_ppm": -0.0,
+      "log_likelihood_difference": -2.3452685943425706
+    }
+  ]
+}

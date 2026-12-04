@@ -1,0 +1,228 @@
+{
+  "label": "Post-fit exploratory diagnostics; no data removed or primary result replaced.",
+  "modes": {
+    "flux_r1p5": [
+      {
+        "theta": [
+          -24.654011817893505,
+          -4.395543438353198,
+          4.167275422311813,
+          0.23314546095463842
+        ],
+        "log_probability": -2106.234343324361
+      },
+      {
+        "theta": [
+          -56.99733497537161,
+          -23.121832459608644,
+          1.2038095401604023,
+          0.49989900000000004
+        ],
+        "log_probability": -2095.6505286489664
+      }
+    ],
+    "flux_r1p8": [
+      {
+        "theta": [
+          -23.488151224915025,
+          -3.895885156440394,
+          4.182034256387167,
+          0.21466769315393602
+        ],
+        "log_probability": -2022.3664115514362
+      },
+      {
+        "theta": [
+          -30.46384220445769,
+          -10.32019498579102,
+          4.7732553731617875,
+          0.49989900000000004
+        ],
+        "log_probability": -2030.2195878761654
+      }
+    ],
+    "flux_r2p2": [
+      {
+        "theta": [
+          -24.043282974625374,
+          -4.397941680377235,
+          4.221308816306018,
+          0.22313488312703003
+        ],
+        "log_probability": -2030.4991988691193
+      },
+      {
+        "theta": [
+          -28.779396743710915,
+          -11.335786806700357,
+          4.75157918032201,
+          0.49989900000000004
+        ],
+        "log_probability": -2034.7218118451112
+      }
+    ]
+  },
+  "bootstrap_boundaries": {
+    "block30": {
+      "n": 200,
+      "duration_at_upper_bound": 7,
+      "ingress_at_upper_bound": 24,
+      "parameter_quantiles": {
+        "p2p5": [
+          -44.005743935796964,
+          -11.657730273945269,
+          3.725855995357635,
+          0.05126533755650563
+        ],
+        "p16": [
+          -34.49141949944926,
+          -7.896738129638794,
+          4.029642303310753,
+          0.16743162511313198
+        ],
+        "median": [
+          -28.251453243004264,
+          -5.112559680575938,
+          4.4915243909984035,
+          0.24645529213101247
+        ],
+        "p84": [
+          -22.758026269478332,
+          -3.1711802074183435,
+          5.309245992215137,
+          0.3471606732559253
+        ],
+        "p97p5": [
+          -17.983973357602252,
+          -1.598764461266852,
+          6.999999,
+          0.49989900000000004
+        ]
+      }
+    },
+    "block90": {
+      "n": 200,
+      "duration_at_upper_bound": 1,
+      "ingress_at_upper_bound": 32,
+      "parameter_quantiles": {
+        "p2p5": [
+          -47.65061339056282,
+          -10.954712946490723,
+          3.7898193401917095,
+          0.11365434458353095
+        ],
+        "p16": [
+          -33.351638812549695,
+          -7.133102477259649,
+          4.1507883797524485,
+          0.19118448082712744
+        ],
+        "median": [
+          -26.85306809121097,
+          -4.9625464161411665,
+          4.490026532237176,
+          0.24837627283703625
+        ],
+        "p84": [
+          -21.502408089985046,
+          -2.66356927450979,
+          5.213866630404425,
+          0.4142312762261176
+        ],
+        "p97p5": [
+          -16.41692100183945,
+          -0.9346909580981995,
+          6.6125413729853735,
+          0.49989900000000004
+        ]
+      }
+    }
+  },
+  "event_log_probability_differences": [
+    {
+      "sector": 6,
+      "epoch": -81,
+      "difference": 7.4262989697802695
+    },
+    {
+      "sector": 6,
+      "epoch": -79,
+      "difference": -3.3078470473057635
+    },
+    {
+      "sector": 7,
+      "epoch": -78,
+      "difference": -8.52163449818466
+    },
+    {
+      "sector": 7,
+      "epoch": -77,
+      "difference": -4.610882141067595
+    },
+    {
+      "sector": 7,
+      "epoch": -76,
+      "difference": -10.62389397369035
+    },
+    {
+      "sector": 33,
+      "epoch": -1,
+      "difference": -5.079518552246981
+    },
+    {
+      "sector": 33,
+      "epoch": 0,
+      "difference": -3.371906663793922
+    },
+    {
+      "sector": 33,
+      "epoch": 1,
+      "difference": 0.045407835377645256
+    },
+    {
+      "sector": 87,
+      "epoch": 157,
+      "difference": -1.4596566210086905
+    },
+    {
+      "sector": 87,
+      "epoch": 158,
+      "difference": -1.8709126798085833
+    },
+    {
+      "sector": 87,
+      "epoch": 159,
+      "difference": 1.7282488754298697
+    },
+    {
+      "sector": 109,
+      "epoch": 228,
+      "difference": -2.0199382365009626
+    },
+    {
+      "sector": 109,
+      "epoch": 229,
+      "difference": 57.89287079490532
+    },
+    {
+      "sector": 110,
+      "epoch": 230,
+      "difference": -10.08233644742657
+    },
+    {
+      "sector": 110,
+      "epoch": 231,
+      "difference": -3.2152163447220516
+    },
+    {
+      "sector": 110,
+      "epoch": 232,
+      "difference": -2.3452685943425706
+    }
+  ],
+  "december27_shift_from_original_minutes": -28.779199025739217,
+  "ready_for_precise_scheduling": false,
+  "reason": "Small-aperture alternative is about one hour earlier; duration bootstrap is boundary-limited. Formal primary posterior alone understates processing/noise sensitivity.",
+  "scope": "No new detection test, host assignment, radius fit or planet probability. Older Gaia tests retain their original ephemeris.",
+  "script_sha256": "57d61589d4b7b4ebc05f91d6c0b9fe5736fd14bbb910ba6917dc07e6112e3efd"
+}

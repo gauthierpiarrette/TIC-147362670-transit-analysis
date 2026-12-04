@@ -1,0 +1,816 @@
+{
+  "all_events": {
+    "flux_r1p5": {
+      "best": {
+        "theta": [
+          -56.99733497537161,
+          -23.121832459608644,
+          1.2038095401604023,
+          0.49989900000000004
+        ],
+        "log_probability": -2095.6505286489664,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -24.65401180724756,
+          -4.395543438353198,
+          4.167275422311813,
+          0.2331456099978663
+        ],
+        "log_probability": -2106.234343324315,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -56.99733497537161,
+          -23.121877052245022,
+          1.2038086574448468,
+          0.49989900000000004
+        ],
+        "log_probability": -2095.650528649381,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 16
+    },
+    "flux_r1p8": {
+      "best": {
+        "theta": [
+          -23.488151224915025,
+          -3.895885156440394,
+          4.182034087967698,
+          0.21466760894420184
+        ],
+        "log_probability": -2022.3664115514398,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -23.48831031213058,
+          -3.8958428521674517,
+          4.182027644296377,
+          0.21466664171460342
+        ],
+        "log_probability": -2022.3664115551683,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -30.464435975487657,
+          -10.32036113046403,
+          4.773248944790082,
+          0.49989900000000004
+        ],
+        "log_probability": -2030.219587870872,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 16
+    },
+    "flux_r2p2": {
+      "best": {
+        "theta": [
+          -24.0433310969306,
+          -4.398000387770217,
+          4.221309574279668,
+          0.22313567620854938
+        ],
+        "log_probability": -2030.4991988687134,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -24.0433310969306,
+          -4.398000387770217,
+          4.221309574279668,
+          0.22313567620854938
+        ],
+        "log_probability": -2030.4991988687134,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -28.778434960426175,
+          -11.336022368835808,
+          4.751546966002873,
+          0.49989900000000004
+        ],
+        "log_probability": -2034.7218118403048,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 16
+    }
+  },
+  "without_epoch_229": {
+    "flux_r1p5": {
+      "best": {
+        "theta": [
+          -24.573299716766776,
+          -4.231609512317518,
+          4.508082986115429,
+          0.2518366948399062
+        ],
+        "log_probability": -1783.6906912546467,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -24.572792008415615,
+          -4.2315406872273025,
+          4.508085287207921,
+          0.2518376626624844
+        ],
+        "log_probability": -1783.6906912570387,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -63.60595651206401,
+          -16.66218598551425,
+          6.999999,
+          0.49989900000000004
+        ],
+        "log_probability": -1784.1152595698093,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    "flux_r1p8": {
+      "best": {
+        "theta": [
+          -21.005199004414376,
+          -3.3230878967744193,
+          4.551169140824847,
+          0.2470891555571068
+        ],
+        "log_probability": -1780.511148824115,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -21.005246572754167,
+          -3.3230504103254637,
+          4.551183979678203,
+          0.24709103984352362
+        ],
+        "log_probability": -1780.5111488268597,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -49.09779459522294,
+          -17.58726758097844,
+          6.999999,
+          0.49989900000000004
+        ],
+        "log_probability": -1786.6852929285446,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    "flux_r2p2": {
+      "best": {
+        "theta": [
+          -23.317236601071123,
+          -5.6769318427928255,
+          4.776572354204972,
+          0.3227362742336686
+        ],
+        "log_probability": -1799.0598212019045,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -23.317236601071123,
+          -5.6769318427928255,
+          4.776572354204972,
+          0.3227362742336686
+        ],
+        "log_probability": -1799.0598212019045,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -48.901403239447085,
+          -19.524912043939185,
+          6.999999,
+          0.49989900000000004
+        ],
+        "log_probability": -1800.4182999170112,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    }
+  },
+  "leave_one_out_1p5": [
+    {
+      "dropped_epoch": -81,
+      "best": {
+        "theta": [
+          -56.09629877421426,
+          -23.749227580468304,
+          1.2284240664117796,
+          0.49989900000000004
+        ],
+        "log_probability": -2079.0978923582866,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -24.5008793521539,
+          -4.5213690150528905,
+          4.159280177927471,
+          0.23291261874561342
+        ],
+        "log_probability": -2082.3183306702053,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -56.09629877421426,
+          -23.749227580468304,
+          1.2284240664117796,
+          0.49989900000000004
+        ],
+        "log_probability": -2079.0978923582866,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": -79,
+      "best": {
+        "theta": [
+          -57.44404820611161,
+          -22.925607602747977,
+          1.1742674047840613,
+          0.49989900000000004
+        ],
+        "log_probability": -2061.1453064033926,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -24.570158442901658,
+          -4.877073366098979,
+          4.19325773962702,
+          0.23690476638890237
+        ],
+        "log_probability": -2075.02729520423,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -57.44406815530227,
+          -22.92562532996389,
+          1.1742655931031614,
+          0.49989900000000004
+        ],
+        "log_probability": -2061.14530640344,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": -78,
+      "best": {
+        "theta": [
+          -57.4559193829271,
+          -23.084543842078983,
+          1.151000410094832,
+          0.49989900000000004
+        ],
+        "log_probability": -2061.397181315919,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -24.169120883684535,
+          -4.831124787893876,
+          4.160220779814843,
+          0.23224439132266506
+        ],
+        "log_probability": -2080.5442813039804,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -57.4559193829271,
+          -23.084543842078983,
+          1.151000410094832,
+          0.49989900000000004
+        ],
+        "log_probability": -2061.397181315919,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": -77,
+      "best": {
+        "theta": [
+          -56.314682300263875,
+          -23.82082228064155,
+          1.1955347736328705,
+          0.49989900000000004
+        ],
+        "log_probability": -2063.7437796096415,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -23.968141504073827,
+          -4.398522345984305,
+          4.104988783052246,
+          0.22678311010090357
+        ],
+        "log_probability": -2078.979958731317,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -56.314797358066116,
+          -23.820731480388194,
+          1.1955357075377024,
+          0.49989900000000004
+        ],
+        "log_probability": -2063.743779611541,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": -76,
+      "best": {
+        "theta": [
+          -57.80418397123849,
+          -22.727244738887567,
+          1.155830926394103,
+          0.49989900000000004
+        ],
+        "log_probability": -2054.082875230463,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -24.36136808049645,
+          -5.175754920775671,
+          4.183862557665198,
+          0.23840715129256154
+        ],
+        "log_probability": -2075.2500326490554,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -57.80418397123849,
+          -22.727244738887567,
+          1.155830926394103,
+          0.49989900000000004
+        ],
+        "log_probability": -2054.082875230463,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": -1,
+      "best": {
+        "theta": [
+          -59.34431518148127,
+          -21.818177919564967,
+          1.0877820969381746,
+          0.49989900000000004
+        ],
+        "log_probability": -2028.43196139117,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -23.87973224771364,
+          -3.5765708850646507,
+          4.106286560527972,
+          0.21802844891568368
+        ],
+        "log_probability": -2044.4801027529152,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -59.34429569348602,
+          -21.818161351229197,
+          1.087780933617349,
+          0.49989900000000004
+        ],
+        "log_probability": -2028.4319613916916,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": 0,
+      "best": {
+        "theta": [
+          -56.750647775085085,
+          -23.479201756216774,
+          1.1837359573601323,
+          0.49989900000000004
+        ],
+        "log_probability": -2009.899259234274,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -25.401613051212685,
+          -4.218690611753882,
+          4.195832045068273,
+          0.23789482390182143
+        ],
+        "log_probability": -2023.8582539040826,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -56.750647775085085,
+          -23.479201756216774,
+          1.1837359573601323,
+          0.49989900000000004
+        ],
+        "log_probability": -2009.899259234274,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": 1,
+      "best": {
+        "theta": [
+          -57.04561439781813,
+          -23.247280852574168,
+          1.179821445121799,
+          0.49989900000000004
+        ],
+        "log_probability": -2025.8200940659651,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -25.327662817952536,
+          -3.558080831331369,
+          4.155730807538056,
+          0.22840716139287343
+        ],
+        "log_probability": -2036.1896518510557,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -57.045934483507935,
+          -23.24710771394471,
+          1.1798179224577947,
+          0.49989900000000004
+        ],
+        "log_probability": -2025.8200940667032,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": 157,
+      "best": {
+        "theta": [
+          -56.82416468621332,
+          -23.128074301717362,
+          1.216425899891367,
+          0.49989900000000004
+        ],
+        "log_probability": -1859.0719661380942,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -30.4426129187129,
+          -5.889479321512819,
+          4.358291192398206,
+          0.2799821689539946
+        ],
+        "log_probability": -1870.3296940475213,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -56.82413488749955,
+          -23.12807576419087,
+          1.216426080577139,
+          0.49989900000000004
+        ],
+        "log_probability": -1859.0719661381906,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": 158,
+      "best": {
+        "theta": [
+          -55.41164829799755,
+          -24.545141188692895,
+          1.066434712197662,
+          0.49989900000000004
+        ],
+        "log_probability": -1865.2101236692874,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -21.162575233443363,
+          -3.3797355814323593,
+          3.939061170104079,
+          0.19668174953287496
+        ],
+        "log_probability": -1877.7399835666486,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -55.41164829799755,
+          -24.545141188692895,
+          1.066434712197662,
+          0.49989900000000004
+        ],
+        "log_probability": -1865.2101236692874,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": 159,
+      "best": {
+        "theta": [
+          -57.0059681292614,
+          -23.050297109042667,
+          1.2259870876911136,
+          0.49989900000000004
+        ],
+        "log_probability": -1899.5169550028484,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -24.65663992048447,
+          -4.375753569724836,
+          4.1565842489375795,
+          0.23241698317562523
+        ],
+        "log_probability": -1908.3887094689821,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -57.00608322876652,
+          -23.050269011014382,
+          1.2259873216433164,
+          0.49989900000000004
+        ],
+        "log_probability": -1899.5169550046653,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": 228,
+      "best": {
+        "theta": [
+          -56.915721989107574,
+          -23.19698113509281,
+          1.2431660665738553,
+          0.49989900000000004
+        ],
+        "log_probability": -1873.4234867942585,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -30.564557502455738,
+          -6.327542766759163,
+          4.365690296451651,
+          0.2819325720539549
+        ],
+        "log_probability": -1885.0796818902177,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -56.91563050624114,
+          -23.19695145195929,
+          1.243169809754105,
+          0.49989900000000004
+        ],
+        "log_probability": -1873.4234867951543,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": 229,
+      "best": {
+        "theta": [
+          -24.573299716766776,
+          -4.231609512317518,
+          4.508082986115429,
+          0.2518366948399062
+        ],
+        "log_probability": -1783.6906912546467,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -24.572792008415615,
+          -4.2315406872273025,
+          4.508085287207921,
+          0.2518376626624844
+        ],
+        "log_probability": -1783.6906912570387,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -63.60595651206401,
+          -16.66218598551425,
+          6.999999,
+          0.49989900000000004
+        ],
+        "log_probability": -1784.1152595698093,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": 230,
+      "best": {
+        "theta": [
+          -55.980216523947625,
+          -22.78071522497595,
+          1.234476863244066,
+          0.49989900000000004
+        ],
+        "log_probability": -1893.038057371733,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -21.225152592938528,
+          -3.338248972178304,
+          3.9122753379012165,
+          0.19962905825443578
+        ],
+        "log_probability": -1913.4120359016981,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -55.98012323642273,
+          -22.78072076117386,
+          1.234477096914002,
+          0.49989900000000004
+        ],
+        "log_probability": -1893.038057372633,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": 231,
+      "best": {
+        "theta": [
+          -57.52199320551531,
+          -23.29953126662644,
+          1.188006865578866,
+          0.49989900000000004
+        ],
+        "log_probability": -1872.4608090866634,
+        "success": true,
+        "start": "multistart"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -22.80842805674577,
+          -3.7622680328044695,
+          4.051441674775643,
+          0.212071078828015
+        ],
+        "log_probability": -1886.2128077461844,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -57.52207423617384,
+          -23.29951193991821,
+          1.188005469190072,
+          0.49989900000000004
+        ],
+        "log_probability": -1872.4608090873,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    },
+    {
+      "dropped_epoch": 232,
+      "best": {
+        "theta": [
+          -56.997334061706134,
+          -23.1218311715239,
+          1.203809878718051,
+          0.49989900000000004
+        ],
+        "log_probability": -1955.2508380943032,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "from_transit_like_start": {
+        "theta": [
+          -21.99508919415906,
+          -3.4359279833446483,
+          4.056719962333832,
+          0.20759472923473862
+        ],
+        "log_probability": -1968.0199007547305,
+        "success": true,
+        "start": "transit-like 1.5-px mode"
+      },
+      "from_competing_start": {
+        "theta": [
+          -56.997334061706134,
+          -23.1218311715239,
+          1.203809878718051,
+          0.49989900000000004
+        ],
+        "log_probability": -1955.2508380943032,
+        "success": true,
+        "start": "competing 1.5-px mode"
+      },
+      "n_events": 15
+    }
+  ]
+}

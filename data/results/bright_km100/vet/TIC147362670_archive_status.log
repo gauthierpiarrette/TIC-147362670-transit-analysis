@@ -1,0 +1,9 @@
+TIC 147362670 = Gaia DR3 2947768344538038912 (TIC Gaia ID), RA 104.68731 Dec -15.98900
+exofop: ok (30 s)
+nasa_exoplanet_archive: ok (5 s)
+simbad: ok (1 s)
+gaia_dr3: ok (48 s)
+vizier: ok (1 s)
+mast: ok (188 s)
+Archive status: complete | failed services: []
+-> results/bright_km100/vet/TIC147362670_archive_status_2026-12-02.json

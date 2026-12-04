@@ -1,0 +1,183 @@
+{
+ "tic": 147362670,
+ "neighbour_gaia_dr3": 2947768237159283072,
+ "position": {
+  "ra": 104.6792914282,
+  "dec": -15.9886931317,
+  "epoch": 2017.5
+ },
+ "created_utc": "2026-12-02T18:22:44Z",
+ "script": "scripts/tic147362670_ztf_neighbour.py",
+ "script_sha256": "ebad9fa1b08851dbd14bc30c79085a9316a904a624c2f5fd29ba3a2922d419c2",
+ "service": {
+  "tap_query": "SELECT oid, ra, dec, field, ccdid, qid, filtercode, ngoodobs FROM ztf_objects_dr24 WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 104.6792914282, -15.9886931317, 0.0005555555555555556))=1",
+  "objects": [
+   {
+    "oid": 1351101200015064,
+    "ra": 104.6792841,
+    "dec": -15.9886689,
+    "field": 1351,
+    "ccdid": 1,
+    "qid": 2,
+    "filtercode": "zg",
+    "ngoodobs": 64
+   },
+   {
+    "oid": 1351201200018589,
+    "ra": 104.6792951,
+    "dec": -15.9886875,
+    "field": 1351,
+    "ccdid": 1,
+    "qid": 2,
+    "filtercode": "zr",
+    "ngoodobs": 76
+   },
+   {
+    "oid": 309312200036727,
+    "ra": 104.6792971,
+    "dec": -15.9886857,
+    "field": 309,
+    "ccdid": 12,
+    "qid": 2,
+    "filtercode": "zi",
+    "ngoodobs": 19
+   },
+   {
+    "oid": 309112200017147,
+    "ra": 104.6792953,
+    "dec": -15.9886741,
+    "field": 309,
+    "ccdid": 12,
+    "qid": 2,
+    "filtercode": "zg",
+    "ngoodobs": 468
+   },
+   {
+    "oid": 309212200026064,
+    "ra": 104.6792886,
+    "dec": -15.9886795,
+    "field": 309,
+    "ccdid": 12,
+    "qid": 2,
+    "filtercode": "zr",
+    "ngoodobs": 494
+   }
+  ],
+  "light_curve_urls": [
+   "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?ID=1351101200015064&BAD_CATFLAGS_MASK=32768&FORMAT=csv",
+   "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?ID=1351201200018589&BAD_CATFLAGS_MASK=32768&FORMAT=csv",
+   "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?ID=309312200036727&BAD_CATFLAGS_MASK=32768&FORMAT=csv",
+   "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?ID=309112200017147&BAD_CATFLAGS_MASK=32768&FORMAT=csv",
+   "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?ID=309212200026064&BAD_CATFLAGS_MASK=32768&FORMAT=csv"
+  ]
+ },
+ "client": "generic-archive-client/1.0",
+ "ephemeris": {
+  "period": 9.253074611190891,
+  "t0_btjd": 2217.877134310138,
+  "t14_hours": 3.618511524769819,
+  "sigma_period": 9.891975605125225e-05,
+  "sigma_t0": 0.005895597147855369
+ },
+ "n_rows_returned": 817,
+ "n_good": 768,
+ "objects": [
+  {
+   "oid": 309112200017147,
+   "filter": "zg",
+   "field": 309,
+   "n": 251,
+   "median_mag": 14.0768385
+  },
+  {
+   "oid": 309212200026064,
+   "filter": "zr",
+   "field": 309,
+   "n": 463,
+   "median_mag": 13.8332567
+  },
+  {
+   "oid": 1351201200018589,
+   "filter": "zr",
+   "field": 1351,
+   "n": 54,
+   "median_mag": 13.8311677
+  }
+ ],
+ "error_scales": {
+  "309112200017147": 1.606993214907773,
+  "309212200026064": 1.2829515510804377,
+  "1351201200018589": 1.307702851242082
+ },
+ "time_span_btjd": [
+  1206.6370350196958,
+  3970.0216759410687
+ ],
+ "per_filter": {
+  "zg": {
+   "depth": 0.03431081705761618,
+   "formal_err": 0.014923176429773475,
+   "n_in": 1,
+   "n_out": 246,
+   "nights": 1,
+   "control_n": 185,
+   "control_median": -0.0003042750759283397,
+   "control_robust_sd": 0.008442741656528996,
+   "err": 0.014923176429773475,
+   "upper_3sigma": 0.07908034634693661
+  },
+  "zr": {
+   "depth": -0.006731768319987896,
+   "formal_err": 0.014912979821837976,
+   "n_in": 1,
+   "n_out": 507,
+   "nights": 1,
+   "control_n": 190,
+   "control_median": -0.003502296119103243,
+   "control_robust_sd": 0.007208749293559092,
+   "err": 0.014912979821837976,
+   "upper_3sigma": 0.03800717114552603
+  }
+ },
+ "combined": {
+  "depth": 0.013832928535222666,
+  "formal_err": 0.010546282063513551,
+  "n_in": 2,
+  "n_out": 753,
+  "nights": 2,
+  "control_n": 200,
+  "control_median": -0.0017994906814225997,
+  "control_robust_sd": 0.007245683704578214,
+  "err": 0.010546282063513551,
+  "upper_3sigma": 0.04547177472576332,
+  "reading_at_D": "inconclusive",
+  "reading_at_D_half": "inconclusive"
+ },
+ "phase_0p5": {
+  "depth": -0.0002039293532021258,
+  "formal_err": 0.005151919106784604,
+  "n_in": 9,
+  "n_out": 738,
+  "nights": 6
+ },
+ "in_eclipse_points": [
+  {
+   "btjd": 1588.6883048815653,
+   "filter": "zg",
+   "flux": 0.9645404380075278,
+   "err": 0.014875335552222311,
+   "dt_hours": 0.4858591777894006,
+   "ephemeris_sigma_hours": 0.21466849873682758
+  },
+  {
+   "btjd": 1449.82103129616,
+   "filter": "zr",
+   "flux": 1.0057221149748232,
+   "err": 0.014883142445202058,
+   "dt_hours": -1.221846843214486,
+   "ephemeris_sigma_hours": 0.2425873469010516
+  }
+ ],
+ "needed_depth": 0.013,
+ "seconds": 66.7
+}

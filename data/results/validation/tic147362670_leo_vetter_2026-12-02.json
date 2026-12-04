@@ -1,0 +1,743 @@
+{
+ "tic": 147362670,
+ "created_utc": "2026-12-02T16:50:02Z",
+ "script": "scripts/tic147362670_leo_vetter.py",
+ "script_sha256": "withheld; see PROVENANCE.md",
+ "leo_vetter_version": "1.2.0",
+ "thresholds": {
+  "MES": 6.2,
+  "N_transit": 3,
+  "SHP": 0.6,
+  "MS1": 0.2,
+  "MS2": 0.8,
+  "MS3": 0.8,
+  "chases": 0.78,
+  "DMM": 1.5,
+  "max_SES_to_MES": 0.8,
+  "AIC1": -60,
+  "AIC2": -30,
+  "SWEET": 15,
+  "ASYM": 8,
+  "CHI": 7.8,
+  "frac_gap": 0.5,
+  "V_shape": 1.5,
+  "size": 22,
+  "MS4": 0,
+  "MS5": -1,
+  "MS6": -1,
+  "offset": 15
+ },
+ "ephemeris": {
+  "period": 9.253074611190891,
+  "t0_btjd": 2217.877134310138,
+  "duration_hours": 3.618511524769819,
+  "source": "results/converged_bright_cloud/seed7/TIC147362670.json fit_prior medians"
+ },
+ "inputs": {
+  "tic": 147362670,
+  "period": 9.253074611190891,
+  "t0": 2217.877134310138,
+  "duration_hours": 3.618511524769819,
+  "search_duration": 0.13879243,
+  "mask": [
+   9.253074611190891,
+   2217.877134310138,
+   0.333101832
+  ],
+  "ra": 104.687114813472,
+  "dec": -15.9885627762437,
+  "qlp_sectors": [
+   6,
+   7,
+   33,
+   87
+  ],
+  "qlp_download_failures": 0,
+  "tesscut_sectors": [
+   109,
+   110
+  ],
+  "n_runA": 7605,
+  "n_runB_new": 6495,
+  "star": {
+   "rad": 0.932026,
+   "e_rad": 0.0567085,
+   "mass": 0.89,
+   "e_mass": 0.115956,
+   "Teff": 5219,
+   "e_Teff": null
+  },
+  "ephemeris_source": "results/converged_bright_cloud/seed7/TIC147362670.json fit_prior medians"
+ },
+ "star": {
+  "rad": 0.932026,
+  "e_rad": 0.0567085,
+  "mass": 0.89,
+  "e_mass": 0.115956,
+  "Teff": 5219,
+  "e_Teff": 150.0,
+  "logg": 4.448533951252334,
+  "rho": 1.0992739174505255,
+  "u1": 0.3891,
+  "u2": 0.2293
+ },
+ "runs": {
+  "A": {
+   "sectors": [
+    6,
+    7,
+    33,
+    87
+   ],
+   "n_points": 7605,
+   "failed_FA": false,
+   "failed_FP": false,
+   "passes": true,
+   "failed_tests": [],
+   "tests": [
+    {
+     "case": "FA",
+     "test": "weak",
+     "failed": false,
+     "message": "FA: signal too weak"
+    },
+    {
+     "case": "FA",
+     "test": "invalid_transits",
+     "failed": false,
+     "message": "FA: not enough valid transits"
+    },
+    {
+     "case": "FA",
+     "test": "bad_shape",
+     "failed": false,
+     "message": "FA: bad transit shape"
+    },
+    {
+     "case": "FA",
+     "test": "non_unique",
+     "failed": false,
+     "message": "FA: events not unique in phased light curve"
+    },
+    {
+     "case": "FA",
+     "test": "chases",
+     "failed": false,
+     "message": "FA: events not unique in local light curve"
+    },
+    {
+     "case": "FA",
+     "test": "dmm",
+     "failed": false,
+     "message": "FA: inconsistent transit depths"
+    },
+    {
+     "case": "FA",
+     "test": "single_event",
+     "failed": false,
+     "message": "FA: dominated by single event"
+    },
+    {
+     "case": "FA",
+     "test": "bad_fit",
+     "failed": false,
+     "message": "FA: bad transit model fit"
+    },
+    {
+     "case": "FA",
+     "test": "sinusoidal",
+     "failed": false,
+     "message": "FA: sinusoidal variations"
+    },
+    {
+     "case": "FA",
+     "test": "unphysical_duration",
+     "failed": false,
+     "message": "FA: unphysical transit orbit"
+    },
+    {
+     "case": "FA",
+     "test": "asymmetric",
+     "failed": false,
+     "message": "FA: asymmetric events"
+    },
+    {
+     "case": "FA",
+     "test": "chi",
+     "failed": false,
+     "message": "FA: inconsistent transit SNRs"
+    },
+    {
+     "case": "FA",
+     "test": "data_gapped",
+     "failed": false,
+     "message": "FA: too many transits near gaps"
+    },
+    {
+     "case": "FP",
+     "test": "odd_even",
+     "failed": false,
+     "message": "FP: odd-even transit differences"
+    },
+    {
+     "case": "FP",
+     "test": "vshaped",
+     "failed": false,
+     "message": "FP: V-shaped events"
+    },
+    {
+     "case": "FP",
+     "test": "large",
+     "failed": false,
+     "message": "FP: radius too large"
+    },
+    {
+     "case": "FP",
+     "test": "secondary",
+     "failed": false,
+     "message": "FP: significant secondary"
+    }
+   ],
+   "metrics": {
+    "tic": 147362670,
+    "planetno": 1,
+    "per": 9.253074611190891,
+    "epo": 2217.877134310138,
+    "dur": 0.1507713135320758,
+    "qtran": 0.0162941854321297,
+    "N_transit": 9,
+    "n_in": 121,
+    "n_before": 123,
+    "n_after": 117,
+    "zpt": 0.9999942462411447,
+    "dep": 0.00044558810879768984,
+    "sig_w": 0.0003219591789117817,
+    "sig_r": 6.770068095225856e-05,
+    "err": 3.695862554462892e-05,
+    "MES": 12.056403673876495,
+    "SHP": 0.19548620240477832,
+    "line_chisqr": 1.3769776024091105,
+    "line_aic": 155.8633793636371,
+    "trap_chisqr": 1.1083159372421987,
+    "trap_aic": 55.4291165150845,
+    "trap_per": 9.253038350762829,
+    "trap_per_err": 3.8193105157989065e-05,
+    "trap_epo": 2217.8717595079497,
+    "trap_epo_err": 0.0037052603194591693,
+    "trap_dep": 0.00042705993475811166,
+    "trap_dep_err": 4.0921356425059155e-05,
+    "trap_qtran": 0.017851972104300173,
+    "trap_qtran_err": 0.0017529520571034616,
+    "trap_qin": 0.1851696266157563,
+    "trap_qin_err": 0.06902279874189006,
+    "trap_zpt": 0.9999258832393685,
+    "trap_zpt_err": 1.8410110919962673e-05,
+    "trap_qtran_left": 0.018059541128048473,
+    "trap_qtran_err_left": 0.002009932750509079,
+    "trap_qtran_right": 0.017793021330115566,
+    "trap_qtran_err_right": 0.00287768422259344,
+    "transit_u1": 0.3891,
+    "transit_u2": 0.2293,
+    "transit_chisqr": 1.1064288260213964,
+    "transit_aic": 54.6094277347507,
+    "transit_per": 9.253045537848196,
+    "transit_per_err": 1.8668826830956727e-05,
+    "transit_epo": 2217.872457332992,
+    "transit_epo_err": 0.0023761586579013555,
+    "transit_RpRs": 0.019258396820218848,
+    "transit_RpRs_err": 0.006093639180487155,
+    "transit_aRs": 21.457116718103308,
+    "transit_aRs_err": 32.98728444199166,
+    "transit_b": 0.0772300454412278,
+    "transit_b_err": 19.78185969547386,
+    "transit_zpt": 0.9999215587033079,
+    "transit_zpt_err": 1.799015066164814e-05,
+    "sine_sig": 2.6842930490595993,
+    "sine_amp": 1.4386334180604976e-05,
+    "odd_dep": 0.0005169925379572282,
+    "odd_dep_err": 5.474373149130242e-05,
+    "even_dep": 0.0003792753737681398,
+    "even_dep_err": 5.011397494385131e-05,
+    "sig_dep": 1.8555805260587421,
+    "trap_odd_dep": 0.0005030379175167132,
+    "trap_odd_dep_err": 4.7534699085382176e-05,
+    "trap_even_dep": 0.0003560929983318917,
+    "trap_even_dep_err": 4.716490623235364e-05,
+    "trap_odd_epo": 2217.8689353239206,
+    "trap_odd_epo_err": 0.004198295424458845,
+    "trap_even_epo": 2217.8750228573494,
+    "trap_even_epo_err": 0.005853571041403974,
+    "trap_sig_dep": 2.194411608903078,
+    "trap_sig_epo": 0.8450834840221065,
+    "transit_odd_RpRs": 0.02071443774032028,
+    "transit_odd_RpRs_err": 0.0010147591508234356,
+    "transit_even_RpRs": 0.017827399536115618,
+    "transit_even_RpRs_err": 0.001163936207585456,
+    "transit_odd_epo": 2217.871544577541,
+    "transit_odd_epo_err": 0.0019750348540780267,
+    "transit_even_epo": 2217.8725809363646,
+    "transit_even_epo_err": 0.003552593119931787,
+    "transit_sig_dep": 1.8696286665307862,
+    "transit_sig_epo": 0.25496645105479165,
+    "N_gap_0.5": 1,
+    "N_gap_1.0": 1,
+    "N_gap_1.5": 1,
+    "N_gap_2.0": 1,
+    "CHI": 15.937969658291427,
+    "med_chases": 1.0,
+    "mean_chases": 0.7548429058407264,
+    "max_SES": 6.642112469326885,
+    "DMM": 1.101442491058429,
+    "new_N_transit": 7,
+    "new_MES": 11.854222254807334,
+    "FA1": 4.931810518935127,
+    "FA2": 2.4022585913183616,
+    "phs_pri": 0.00022237203522223572,
+    "phs_sec": 0.9538474877369704,
+    "phs_ter": 0.039999679761019515,
+    "phs_pos": 0.8298716440021678,
+    "sig_pri": 12.261817317954106,
+    "sig_sec": 3.5114654756111383,
+    "sig_ter": 2.8626644504255476,
+    "sig_pos": 2.881114057422861,
+    "dep_sec": 0.00012576879724723877,
+    "err_sec": 3.5816612215260316e-05,
+    "Fred": 1.3751365284647723,
+    "trap_dur": 0.1651849825178377,
+    "trap_dur_err": 0.01622013262575731,
+    "transit_dur": 0.1395605967402079,
+    "transit_dur_err": 0.29795502008131447,
+    "q": 0.016627214029822802,
+    "Rp": 1.9600292707812639,
+    "Rp_err": 0.6315440394650061,
+    "a": 0.08297099892993245,
+    "a_err": 0.003603365227166131,
+    "aRs": 19.142906639858843,
+    "aRs_err": 1.4310048593249138,
+    "Teq": 771.5123250402996,
+    "Teq_err": 36.37650237086768,
+    "Seff": 83.8766837814325,
+    "Seff_err": 15.819010467662574,
+    "albedo": 124.26488093147044,
+    "albedo_err": 88.21282995442441
+   },
+   "per_transit": [
+    {
+     "epoch": -79,
+     "SES": 2.7376278867271244,
+     "chases": 1.0,
+     "rubble": 1.0017991249393186,
+     "redchi2": 1.2966609286829087
+    },
+    {
+     "epoch": -78,
+     "SES": 4.44459297412798,
+     "chases": 1.0,
+     "rubble": 1.0017889826523525,
+     "redchi2": 0.8381509076698667
+    },
+    {
+     "epoch": -77,
+     "SES": 1.9429018621975729,
+     "chases": 0.3151418838642364,
+     "rubble": 0.5527058967320567,
+     "redchi2": 1.6934277409384115
+    },
+    {
+     "epoch": -76,
+     "SES": 3.290052647537033,
+     "chases": 1.0,
+     "rubble": 0.9672159728785653,
+     "redchi2": 1.31834477120888
+    },
+    {
+     "epoch": -1,
+     "SES": 5.873729406294,
+     "chases": 1.0,
+     "rubble": 1.0018121388079169,
+     "redchi2": 0.9081520366412563
+    },
+    {
+     "epoch": 0,
+     "SES": 3.7377457949286255,
+     "chases": 0.36677490810068686,
+     "rubble": 1.0018027691098588,
+     "redchi2": 0.9975895709068735
+    },
+    {
+     "epoch": 157,
+     "SES": 3.320765573551247,
+     "chases": 0.9428370115688094,
+     "rubble": 1.0018129172954517,
+     "redchi2": 0.9830442778140693
+    },
+    {
+     "epoch": 158,
+     "SES": 6.642112469326885,
+     "chases": 1.0,
+     "rubble": 1.0017995086725988,
+     "redchi2": 1.479217218538084
+    },
+    {
+     "epoch": 159,
+     "SES": 0.8862443235087877,
+     "chases": 0.1688323490328042,
+     "rubble": 0.4164501461889021,
+     "redchi2": 3.068276253285876
+    }
+   ],
+   "plot": "results/validation/tic147362670_leo_vetter_2026-12-02_A.png",
+   "log": "Estimating SES and MES time series...\nFitting linear, trapezoid, and transit models...\nRunning SWEET test...\nGetting odd-even metrics...\nChecking individual transit events...\nRunning modshift...\nEstimating derived parameters...\nDone!\n"
+  },
+  "B": {
+   "sectors": [
+    6,
+    7,
+    33,
+    87,
+    109,
+    110
+   ],
+   "n_points": 14100,
+   "failed_FA": true,
+   "failed_FP": false,
+   "passes": false,
+   "failed_tests": [
+    "FA: signal too weak",
+    "FA: not enough valid transits",
+    "FA: events not unique in phased light curve",
+    "FA: inconsistent transit SNRs"
+   ],
+   "tests": [
+    {
+     "case": "FA",
+     "test": "weak",
+     "failed": true,
+     "message": "FA: signal too weak"
+    },
+    {
+     "case": "FA",
+     "test": "invalid_transits",
+     "failed": true,
+     "message": "FA: not enough valid transits"
+    },
+    {
+     "case": "FA",
+     "test": "bad_shape",
+     "failed": false,
+     "message": "FA: bad transit shape"
+    },
+    {
+     "case": "FA",
+     "test": "non_unique",
+     "failed": true,
+     "message": "FA: events not unique in phased light curve"
+    },
+    {
+     "case": "FA",
+     "test": "chases",
+     "failed": false,
+     "message": "FA: events not unique in local light curve"
+    },
+    {
+     "case": "FA",
+     "test": "dmm",
+     "failed": false,
+     "message": "FA: inconsistent transit depths"
+    },
+    {
+     "case": "FA",
+     "test": "single_event",
+     "failed": false,
+     "message": "FA: dominated by single event"
+    },
+    {
+     "case": "FA",
+     "test": "bad_fit",
+     "failed": false,
+     "message": "FA: bad transit model fit"
+    },
+    {
+     "case": "FA",
+     "test": "sinusoidal",
+     "failed": false,
+     "message": "FA: sinusoidal variations"
+    },
+    {
+     "case": "FA",
+     "test": "unphysical_duration",
+     "failed": false,
+     "message": "FA: unphysical transit orbit"
+    },
+    {
+     "case": "FA",
+     "test": "asymmetric",
+     "failed": false,
+     "message": "FA: asymmetric events"
+    },
+    {
+     "case": "FA",
+     "test": "chi",
+     "failed": true,
+     "message": "FA: inconsistent transit SNRs"
+    },
+    {
+     "case": "FA",
+     "test": "data_gapped",
+     "failed": false,
+     "message": "FA: too many transits near gaps"
+    },
+    {
+     "case": "FP",
+     "test": "odd_even",
+     "failed": false,
+     "message": "FP: odd-even transit differences"
+    },
+    {
+     "case": "FP",
+     "test": "vshaped",
+     "failed": false,
+     "message": "FP: V-shaped events"
+    },
+    {
+     "case": "FP",
+     "test": "large",
+     "failed": false,
+     "message": "FP: radius too large"
+    },
+    {
+     "case": "FP",
+     "test": "secondary",
+     "failed": false,
+     "message": "FP: significant secondary"
+    }
+   ],
+   "metrics": {
+    "tic": 147362670,
+    "planetno": 1,
+    "per": 9.253074611190891,
+    "epo": 2217.877134310138,
+    "dur": 0.1507713135320758,
+    "qtran": 0.0162941854321297,
+    "N_transit": 14,
+    "n_in": 213,
+    "n_before": 190,
+    "n_after": 218,
+    "zpt": 0.9999712179672369,
+    "dep": 0.00040508398971161874,
+    "sig_w": 0.0026194990020858614,
+    "sig_r": 0.0006369302891546723,
+    "err": 0.000247370295036466,
+    "MES": 1.6375611697916417,
+    "SHP": 0.07350498564842102,
+    "line_chisqr": 1.4960523073313723,
+    "line_aic": 336.34635678335667,
+    "trap_chisqr": 1.2283801939904528,
+    "trap_aic": 176.70620857701772,
+    "trap_per": 9.253033687029948,
+    "trap_per_err": 1.3830766472512412e-05,
+    "trap_epo": 2217.87087772613,
+    "trap_epo_err": 0.002050257262104176,
+    "trap_dep": 0.000460720019496319,
+    "trap_dep_err": 3.449735156947442e-05,
+    "trap_qtran": 0.01577369279554902,
+    "trap_qtran_err": 0.0008292995769463589,
+    "trap_qin": 0.07896957031473398,
+    "trap_qin_err": 0.039228451352793785,
+    "trap_zpt": 0.99996055577916,
+    "trap_zpt_err": 1.6191132905743378e-05,
+    "trap_qtran_left": 0.015783915367550194,
+    "trap_qtran_err_left": 0.0015007407533655325,
+    "trap_qtran_right": 0.015772868543495855,
+    "trap_qtran_err_right": 0.0008966639149668155,
+    "transit_u1": 0.3891,
+    "transit_u2": 0.2293,
+    "transit_chisqr": 1.231022426743457,
+    "transit_aic": 178.48961240870415,
+    "transit_per": 9.25299837633224,
+    "transit_per_err": 1.4476948129649484e-05,
+    "transit_epo": 2217.8768743563433,
+    "transit_epo_err": 0.0023478337183871017,
+    "transit_RpRs": 0.0204858672993683,
+    "transit_RpRs_err": 0.00554132114764417,
+    "transit_aRs": 17.815084501210865,
+    "transit_aRs_err": 22.313569715209297,
+    "transit_b": 0.4637915321923452,
+    "transit_b_err": 2.1511563140637158,
+    "transit_zpt": 0.9999627203786698,
+    "transit_zpt_err": 1.6269351273005288e-05,
+    "sine_sig": 1.6352611198478262,
+    "sine_amp": 5.079347417158431e-05,
+    "odd_dep": 0.00037988012307710317,
+    "odd_dep_err": 0.00034940385207246714,
+    "even_dep": 0.0004304248654173337,
+    "even_dep_err": 0.00035026852548059354,
+    "sig_dep": 0.10216353801039506,
+    "trap_odd_dep": 0.0004336940137379952,
+    "trap_odd_dep_err": 4.285560912092444e-05,
+    "trap_even_dep": 0.0004867447492852839,
+    "trap_even_dep_err": 4.098893279181764e-05,
+    "trap_odd_epo": 2217.8708861859686,
+    "trap_odd_epo_err": 0.0026304958812886385,
+    "trap_even_epo": 2217.870875029165,
+    "trap_even_epo_err": 0.002365406855132313,
+    "trap_sig_dep": 0.8945899308902527,
+    "trap_sig_epo": 0.003153772048045335,
+    "transit_odd_RpRs": 0.019952111548462326,
+    "transit_odd_RpRs_err": 0.0009886925794680835,
+    "transit_even_RpRs": 0.02100984088313418,
+    "transit_even_RpRs_err": 0.0008775854302386122,
+    "transit_odd_epo": 2217.875455702917,
+    "transit_odd_epo_err": 0.004638104446688621,
+    "transit_even_epo": 2217.877209509093,
+    "transit_even_epo_err": 0.002186161656557274,
+    "transit_sig_dep": 0.8001012194267376,
+    "transit_sig_epo": 0.3420388483710412,
+    "N_gap_0.5": 2,
+    "N_gap_1.0": 3,
+    "N_gap_1.5": 3,
+    "N_gap_2.0": 3,
+    "CHI": 4.39702678070841,
+    "med_chases": 0.6088357436867252,
+    "mean_chases": 0.599803105286571,
+    "max_SES": 1.0172672258654611,
+    "DMM": 1.0689149053620268,
+    "new_N_transit": 10,
+    "new_MES": 1.5900263449113272,
+    "FA1": 4.931810518935127,
+    "FA2": 2.4022585913183616,
+    "phs_pri": 0.9980298432740661,
+    "phs_sec": 0.5297588380425563,
+    "phs_ter": 0.039679522413422375,
+    "phs_pos": 0.19361990579828736,
+    "sig_pri": 1.7172492671119528,
+    "sig_sec": 5.806430871264344,
+    "sig_ter": 0.3140587618599886,
+    "sig_pos": 0.4564667504459264,
+    "dep_sec": 0.0013513772325469686,
+    "err_sec": 0.00023273802142979923,
+    "Fred": 1.389009226393047,
+    "trap_dur": 0.1459545108060767,
+    "trap_dur_err": 0.0076735369252255705,
+    "transit_dur": 0.15039958630071917,
+    "transit_dur_err": 0.26197747252021175,
+    "q": 0.016627270579273122,
+    "Rp": 2.0849554570371707,
+    "Rp_err": 0.5780611279715516,
+    "a": 0.08297071700175375,
+    "a_err": 0.0036033529825581093,
+    "aRs": 19.142841593940705,
+    "aRs_err": 1.430999996803539,
+    "Teq": 771.5136358092536,
+    "Teq_err": 36.37656417163259,
+    "Seff": 83.87725379557062,
+    "Seff_err": 15.819117970789808,
+    "albedo": 1179.9964443685164,
+    "albedo_err": 692.7725166271626
+   },
+   "per_transit": [
+    {
+     "epoch": -79,
+     "SES": 0.304263986381165,
+     "chases": 1.0,
+     "rubble": 1.0017991249393186,
+     "redchi2": 1.421645994768131
+    },
+    {
+     "epoch": -78,
+     "SES": 0.5061752392948725,
+     "chases": 1.0,
+     "rubble": 1.0017889826523525,
+     "redchi2": 1.0198222031293016
+    },
+    {
+     "epoch": -77,
+     "SES": 0.2145597101478503,
+     "chases": 0.2926271608209591,
+     "rubble": 0.5527058967320567,
+     "redchi2": 1.4861541590258214
+    },
+    {
+     "epoch": -76,
+     "SES": 0.36960848371093963,
+     "chases": 1.0,
+     "rubble": 0.9672159728785653,
+     "redchi2": 1.409344213647405
+    },
+    {
+     "epoch": -1,
+     "SES": 0.6413222510570892,
+     "chases": 1.0,
+     "rubble": 1.0018121388079169,
+     "redchi2": 0.9056439898929829
+    },
+    {
+     "epoch": 0,
+     "SES": 0.39921281866738845,
+     "chases": 0.36677490810068686,
+     "rubble": 1.0018027691098588,
+     "redchi2": 0.9706529716333194
+    },
+    {
+     "epoch": 157,
+     "SES": 0.35076164402306637,
+     "chases": 0.8508965792727636,
+     "rubble": 1.0018129172954517,
+     "redchi2": 0.9379462317525673
+    },
+    {
+     "epoch": 158,
+     "SES": 0.730324280530337,
+     "chases": 1.0,
+     "rubble": 1.0017995086725988,
+     "redchi2": 1.5564905259786044
+    },
+    {
+     "epoch": 159,
+     "SES": 0.08274222595857038,
+     "chases": 0.1688323490328042,
+     "rubble": 0.4164501461889021,
+     "redchi2": 3.0310519636171565
+    },
+    {
+     "epoch": 228,
+     "SES": 0.10598026429263933,
+     "chases": 0.1682765682262378,
+     "rubble": 0.9903499162371557,
+     "redchi2": 1.669213373174382
+    },
+    {
+     "epoch": 229,
+     "SES": 1.0172672258654611,
+     "chases": 1.0,
+     "rubble": 1.0018640677707054,
+     "redchi2": 1.8260005282616543
+    },
+    {
+     "epoch": 230,
+     "SES": 0.17771357498590537,
+     "chases": 0.16724315955658586,
+     "rubble": 0.5412366360139085,
+     "redchi2": 1.610492374580679
+    },
+    {
+     "epoch": 231,
+     "SES": 0.44115911235071265,
+     "chases": 0.21816321785679693,
+     "rubble": 0.9442836389594514,
+     "redchi2": 0.7989372888970819
+    },
+    {
+     "epoch": 232,
+     "SES": 0.15983396483632964,
+     "chases": 0.16442953114516076,
+     "rubble": 0.5412311485751834,
+     "redchi2": 1.8132520118793083
+    }
+   ],
+   "plot": "results/validation/tic147362670_leo_vetter_2026-12-02_B.png",
+   "log": "Estimating SES and MES time series...\nFitting linear, trapezoid, and transit models...\nRunning SWEET test...\nGetting odd-even metrics...\nChecking individual transit events...\nRunning modshift...\nEstimating derived parameters...\nDone!\n"
+  }
+ },
+ "seconds": 3.2
+}

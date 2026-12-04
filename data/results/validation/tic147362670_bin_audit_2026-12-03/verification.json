@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "all_saved_preparations_reproduced": true,
+    "original_leo_reproduced": true,
+    "same_transit_epochs": true,
+    "corrected_pass": true,
+    "original_fails": true,
+    "no_missing_final_metrics": true,
+    "both_stages_current_script": true,
+    "csv_hashes_match": true,
+    "protected_files_unchanged": true,
+    "python_syntax": true
+  },
+  "existing_synthetic_tests": "10 passed in 9.94 seconds",
+  "figure_visually_inspected": true,
+  "files": {
+    "runC.csv": "0bb86eb58d780b1125722de9e91067c6890214f241766f15d203f8a4c22e87e8",
+    "runB2_new.csv": "87d6a418dab1dcfb9179dcc9ad6dc5d99ff6ed7dc946cb422217f8138b17b17c",
+    "sector110_local_images.npz": "db8309af430741c78ca15aa295d309220529113d1cd486495765aa3bcf25070c",
+    "audit.json": "withheld; see PROVENANCE.md",
+    "runA.csv": "9132fa9ba5ea353589db6c596250ffb8b23dfeb670be590af12862d4d5be16e3",
+    "original_mixed.csv": "918241525021705565219f3d08bd653893486cfcda0ee71100d6a6df9a71c21a",
+    "README.md": "withheld; see PROVENANCE.md",
+    "sector110_frame_audit.png": "79c52993f617719edd8a56468138e13f041b9fe087fe8b022c13ed2e3944c6c9",
+    "corrected_mixed.csv": "ea3fc7c5ad3b3391f0e9e3603addd473717083f9012f22b09c6559bebb74defe",
+    "runB_new.csv": "b9dc0bdf10e4a6eeaf5701304823a826e5c424d9445a4252c18af24dcc8e01d0",
+    "leo_recheck.json": "withheld; see PROVENANCE.md"
+  }
+}

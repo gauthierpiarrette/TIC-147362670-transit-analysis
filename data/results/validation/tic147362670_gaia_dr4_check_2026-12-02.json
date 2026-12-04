@@ -1,0 +1,803 @@
+{
+ "tic": 147362670,
+ "created_utc": "2026-12-02T17:47:49Z",
+ "script": "scripts/tic147362670_gaia_dr4_check.py",
+ "script_sha256": "d861bf52a8503dcf298e306e5f3e274e10f812aa60bab5b66573f42e5904fb7c",
+ "helpers": {
+  "script": "scripts/tic116156680_gaia_dr4_check.py",
+  "sha256": "9f5c04fc98da2243f68d548a6ed9e60ad934f9c8a360f1cddce647a7d74d4d7f"
+ },
+ "client": "generic-archive-client/1.0",
+ "esa_access": "logged in with the user's ESA account (credentials not recorded)",
+ "target_gaia_dr3": 2947768344538038912,
+ "period_days": 9.253074611190891,
+ "neighbours_not_excluded_by_leo_pixel": [
+  {
+   "source_id": 2947768340239109632,
+   "sep_arcsec": 16.26963931028735,
+   "d2_leo_pixel": 3.5518995503794293,
+   "g_mag": 17.75815,
+   "needed_depth": 0.5127639247737891
+  },
+  {
+   "source_id": 2947768340239109760,
+   "sep_arcsec": 22.083304073876565,
+   "d2_leo_pixel": 4.804019389567312,
+   "g_mag": 18.446323,
+   "needed_depth": 0.9664661841664561
+  },
+  {
+   "source_id": 2947768241458826496,
+   "sep_arcsec": 22.407465175797103,
+   "d2_leo_pixel": 6.38967168048069,
+   "g_mag": 18.198854,
+   "needed_depth": 0.7694830593953764
+  },
+  {
+   "source_id": 2947768340239105920,
+   "sep_arcsec": 24.95685705606312,
+   "d2_leo_pixel": 7.614192576282237,
+   "g_mag": 18.08181,
+   "needed_depth": 0.6908463430666577
+  },
+  {
+   "source_id": 2947768237159283072,
+   "sep_arcsec": 27.07814594396001,
+   "d2_leo_pixel": 4.797320311368472,
+   "g_mag": 13.802142,
+   "needed_depth": 0.01341263984272443
+  },
+  {
+   "source_id": 2947768275818563072,
+   "sep_arcsec": 28.58143757229058,
+   "d2_leo_pixel": 10.602380891985625,
+   "g_mag": 16.284641,
+   "needed_depth": 0.13198174406841667
+  },
+  {
+   "source_id": 2947768340239109888,
+   "sep_arcsec": 28.765636744469926,
+   "d2_leo_pixel": 5.251825214300662,
+   "g_mag": 17.846424,
+   "needed_depth": 0.5561949777738617
+  },
+  {
+   "source_id": 2947768443318315008,
+   "sep_arcsec": 37.435561874039124,
+   "d2_leo_pixel": 9.823169615811159,
+   "g_mag": 15.881615,
+   "needed_depth": 0.0910549296223712
+  },
+  {
+   "source_id": 2947768546397530240,
+   "sep_arcsec": 38.33077272721268,
+   "d2_leo_pixel": 10.415244514960614,
+   "g_mag": 18.470026,
+   "needed_depth": 0.9877973643400416
+  }
+ ],
+ "dr3_to_dr4_match": {
+  "status": "ok",
+  "rows": [
+   {
+    "source_id": 2947768344538038912,
+    "dr3_source_id": 2947768344538038912,
+    "angular_distance": 159.96317,
+    "magnitude_difference": 0.014237404,
+    "proper_motion_propagation": false,
+    "probable_match": false
+   },
+   {
+    "source_id": 2947768344542963584,
+    "dr3_source_id": 2947768340239105920,
+    "angular_distance": 0.12854476,
+    "magnitude_difference": 0.022268295,
+    "proper_motion_propagation": true,
+    "probable_match": true
+   },
+   {
+    "source_id": 2947768237159283072,
+    "dr3_source_id": 2947768237159283072,
+    "angular_distance": 0.019808268,
+    "magnitude_difference": 0.014609337,
+    "proper_motion_propagation": true,
+    "probable_match": true
+   },
+   {
+    "source_id": 2947768340239109888,
+    "dr3_source_id": 2947768340239109888,
+    "angular_distance": 0.283846,
+    "magnitude_difference": 0.0137729645,
+    "proper_motion_propagation": true,
+    "probable_match": true
+   },
+   {
+    "source_id": 2947768275818563072,
+    "dr3_source_id": 2947768275818563072,
+    "angular_distance": 0.01760731,
+    "magnitude_difference": 0.024549484,
+    "proper_motion_propagation": true,
+    "probable_match": true
+   },
+   {
+    "source_id": 2947768443318315008,
+    "dr3_source_id": 2947768443318315008,
+    "angular_distance": 0.032199495,
+    "magnitude_difference": 0.020017624,
+    "proper_motion_propagation": true,
+    "probable_match": true
+   },
+   {
+    "source_id": 2947768241458826496,
+    "dr3_source_id": 2947768241458826496,
+    "angular_distance": 0.020344254,
+    "magnitude_difference": 0.022485733,
+    "proper_motion_propagation": true,
+    "probable_match": true
+   },
+   {
+    "source_id": 2947768340239109632,
+    "dr3_source_id": 2947768340239109632,
+    "angular_distance": 0.06057353,
+    "magnitude_difference": 0.021118164,
+    "proper_motion_propagation": true,
+    "probable_match": true
+   },
+   {
+    "source_id": 2947768340239109760,
+    "dr3_source_id": 2947768340239109760,
+    "angular_distance": 0.05462197,
+    "magnitude_difference": 0.022636414,
+    "proper_motion_propagation": true,
+    "probable_match": true
+   },
+   {
+    "source_id": 2947768546397530240,
+    "dr3_source_id": 2947768546397530240,
+    "angular_distance": 0.22929774,
+    "magnitude_difference": 0.02238655,
+    "proper_motion_propagation": true,
+    "probable_match": true
+   }
+  ]
+ },
+ "flags": {
+  "status": "ok",
+  "rows": [
+   {
+    "source_id": 2947768546397530240,
+    "non_single_star": 0,
+    "phot_variable_flag": "NON_VARIABLE",
+    "has_epoch_photometry": true,
+    "has_epoch_rv": true,
+    "has_epoch_rvs": 1,
+    "has_rvs": 0,
+    "sea_env_flag": 0
+   },
+   {
+    "source_id": 2947768275818563072,
+    "non_single_star": 0,
+    "phot_variable_flag": "VARIABLE",
+    "has_epoch_photometry": true,
+    "has_epoch_rv": true,
+    "has_epoch_rvs": 1,
+    "has_rvs": 2,
+    "sea_env_flag": 0
+   },
+   {
+    "source_id": 2947768443318315008,
+    "non_single_star": 0,
+    "phot_variable_flag": "NON_VARIABLE",
+    "has_epoch_photometry": true,
+    "has_epoch_rv": true,
+    "has_epoch_rvs": 1,
+    "has_rvs": 3,
+    "sea_env_flag": 0
+   },
+   {
+    "source_id": 2947768340239109760,
+    "non_single_star": 0,
+    "phot_variable_flag": "NON_VARIABLE",
+    "has_epoch_photometry": true,
+    "has_epoch_rv": false,
+    "has_epoch_rvs": 0,
+    "has_rvs": 0,
+    "sea_env_flag": 0
+   },
+   {
+    "source_id": 2947768241458826496,
+    "non_single_star": 0,
+    "phot_variable_flag": "VARIABLE",
+    "has_epoch_photometry": true,
+    "has_epoch_rv": true,
+    "has_epoch_rvs": 1,
+    "has_rvs": 1,
+    "sea_env_flag": 0
+   },
+   {
+    "source_id": 2947768340239109632,
+    "non_single_star": 0,
+    "phot_variable_flag": "NON_VARIABLE",
+    "has_epoch_photometry": true,
+    "has_epoch_rv": true,
+    "has_epoch_rvs": 1,
+    "has_rvs": 1,
+    "sea_env_flag": 0
+   },
+   {
+    "source_id": 2947768340239109888,
+    "non_single_star": 0,
+    "phot_variable_flag": "NON_VARIABLE",
+    "has_epoch_photometry": true,
+    "has_epoch_rv": true,
+    "has_epoch_rvs": 1,
+    "has_rvs": 1,
+    "sea_env_flag": 0
+   },
+   {
+    "source_id": 2947768344538038912,
+    "non_single_star": 1,
+    "phot_variable_flag": "NON_VARIABLE",
+    "has_epoch_photometry": true,
+    "has_epoch_rv": true,
+    "has_epoch_rvs": 3,
+    "has_rvs": 3,
+    "sea_env_flag": 0
+   },
+   {
+    "source_id": 2947768237159283072,
+    "non_single_star": 0,
+    "phot_variable_flag": "VARIABLE",
+    "has_epoch_photometry": true,
+    "has_epoch_rv": true,
+    "has_epoch_rvs": 2,
+    "has_rvs": 3,
+    "sea_env_flag": 0
+   }
+  ]
+ },
+ "astrometry": {
+  "status": "ok",
+  "rows": [
+   {
+    "source_id": 2947768340239109760,
+    "ref_epoch": 2017.5,
+    "ra": 104.6867603672,
+    "dec": -15.9824377056,
+    "parallax": 0.2532089683,
+    "phot_g_mean_mag": 18.46896,
+    "ruwe": 1.0001788,
+    "ipd_frac_multi_peak": 0,
+    "ipd_gof_harmonic_amplitude": 0.0631632,
+    "astrometric_excess_noise": 0.0
+   },
+   {
+    "source_id": 2947768443318315008,
+    "ref_epoch": 2017.5,
+    "ra": 104.6766562629,
+    "dec": -15.9858967592,
+    "parallax": 0.7169971637,
+    "phot_g_mean_mag": 15.901632,
+    "ruwe": 1.0020154,
+    "ipd_frac_multi_peak": 0,
+    "ipd_gof_harmonic_amplitude": 0.098135106,
+    "astrometric_excess_noise": 0.015793322
+   },
+   {
+    "source_id": 2947768237159283072,
+    "ref_epoch": 2017.5,
+    "ra": 104.6792914282,
+    "dec": -15.9886931317,
+    "parallax": 0.4421073068,
+    "phot_g_mean_mag": 13.8167515,
+    "ruwe": 1.0361996,
+    "ipd_frac_multi_peak": 0,
+    "ipd_gof_harmonic_amplitude": 0.06069626,
+    "astrometric_excess_noise": 0.024946839
+   },
+   {
+    "source_id": 2947768546397530240,
+    "ref_epoch": 2017.5,
+    "ra": 104.6770665089,
+    "dec": -15.9840827025,
+    "parallax": 0.3957615611,
+    "phot_g_mean_mag": 18.492413,
+    "ruwe": 1.0121828,
+    "ipd_frac_multi_peak": 0,
+    "ipd_gof_harmonic_amplitude": 0.041104548,
+    "astrometric_excess_noise": 0.0
+   },
+   {
+    "source_id": 2947768340239109888,
+    "ref_epoch": 2017.5,
+    "ra": 104.6792941913,
+    "dec": -15.9858555056,
+    "parallax": 0.2046891703,
+    "phot_g_mean_mag": 17.860197,
+    "ruwe": 1.0871702,
+    "ipd_frac_multi_peak": 0,
+    "ipd_gof_harmonic_amplitude": 0.18746454,
+    "astrometric_excess_noise": 0.33524042
+   },
+   {
+    "source_id": 2947768344538038912,
+    "ref_epoch": 2017.5,
+    "ra": 104.6873334572,
+    "dec": -15.9890370787,
+    "parallax": null,
+    "phot_g_mean_mag": 9.994256,
+    "ruwe": null,
+    "ipd_frac_multi_peak": 0,
+    "ipd_gof_harmonic_amplitude": null,
+    "astrometric_excess_noise": null
+   },
+   {
+    "source_id": 2947768340239109632,
+    "ref_epoch": 2017.5,
+    "ra": 104.6870457978,
+    "dec": -15.9930813412,
+    "parallax": 0.1042869757,
+    "phot_g_mean_mag": 17.779268,
+    "ruwe": 1.0344594,
+    "ipd_frac_multi_peak": 0,
+    "ipd_gof_harmonic_amplitude": 0.013628809,
+    "astrometric_excess_noise": 0.14905109
+   },
+   {
+    "source_id": 2947768241458826496,
+    "ref_epoch": 2017.5,
+    "ra": 104.6874238368,
+    "dec": -15.9947818428,
+    "parallax": 0.5451190385,
+    "phot_g_mean_mag": 18.22134,
+    "ruwe": 1.0267185,
+    "ipd_frac_multi_peak": 0,
+    "ipd_gof_harmonic_amplitude": 0.013206414,
+    "astrometric_excess_noise": 0.0
+   },
+   {
+    "source_id": 2947768275818563072,
+    "ref_epoch": 2017.5,
+    "ra": 104.6930412483,
+    "dec": -15.9940909679,
+    "parallax": 0.4679232822,
+    "phot_g_mean_mag": 16.30919,
+    "ruwe": 1.0362986,
+    "ipd_frac_multi_peak": 0,
+    "ipd_gof_harmonic_amplitude": 0.009183951,
+    "astrometric_excess_noise": 0.09264052
+   }
+  ]
+ },
+ "target_rvs": {
+  "status": "ok",
+  "rows": [
+   {
+    "source_id": 2947768344538038912,
+    "radial_velocity_single": -0.32001233,
+    "radial_velocity_single_error": 0.12751612,
+    "rv_nb_transits": 65,
+    "rv_nb_stat_transits_robust": 65,
+    "rv_visibility_periods_used": 21,
+    "rv_time_duration": 1771.0914,
+    "rv_chisq_pvalue": 0.95814615,
+    "rv_renormalised_gof": -0.6277588,
+    "rv_uwe_robust": 0.8509246,
+    "rv_amplitude_robust": 2.0324786,
+    "rv_std_dev_robust": 0.39215308,
+    "rv_interquartile_range_robust": 0.5438852,
+    "rv_mean_of_errors_robust": 0.47093734,
+    "rv_assumed_sb2": false,
+    "fraction_double_lined": 0.0,
+    "has_systemic_rv": false,
+    "grvs_mag": 9.180249
+   }
+  ]
+ },
+ "non_single_star_tables": {
+  "nss_two_body_orbit": {
+   "status": "ok",
+   "rows": []
+  },
+  "nss_two_body_orbit_supp": {
+   "status": "ok",
+   "rows": []
+  },
+  "nss_acceleration_astro": {
+   "status": "ok",
+   "rows": [
+    {
+     "source_id": 2947768344538038912,
+     "solution_type": "JerkColour",
+     "significance": 7.9665923
+    }
+   ]
+  },
+  "nss_acceleration_astro_supp": {
+   "status": "ok",
+   "rows": []
+  },
+  "nss_non_linear_spectro": {
+   "status": "ok",
+   "rows": []
+  },
+  "nss_multiple_orbits": {
+   "status": "ok",
+   "rows": []
+  },
+  "nss_multiple_orbits_supp": {
+   "status": "ok",
+   "rows": []
+  },
+  "nss_vim_fl": {
+   "status": "ok",
+   "rows": []
+  },
+  "rvs_two_body_orbit": {
+   "status": "ok",
+   "rows": []
+  },
+  "nss_resolved_pair": {
+   "status": "ok",
+   "rows": []
+  }
+ },
+ "variability": {
+  "classifier": {
+   "status": "ok",
+   "rows": []
+  },
+  "eclipsing_binary": {
+   "status": "ok",
+   "rows": []
+  },
+  "planetary_transit": {
+   "status": "ok",
+   "rows": []
+  },
+  "exoplanet_candidates": {
+   "status": "ok",
+   "rows": []
+  },
+  "summary": {
+   "status": "ok",
+   "rows": [
+    {
+     "source_id": 2947768241458826496,
+     "std_dev_mag_g_fov": 0.012231669,
+     "mad_mag_g_fov": 0.011521746,
+     "iqr_mag_g_fov": 0.015997505,
+     "min_mag_g_fov": 18.192102,
+     "max_mag_g_fov": 18.260056,
+     "in_vari_planetary_transit": false
+    },
+    {
+     "source_id": 2947768237159283072,
+     "std_dev_mag_g_fov": 0.0018096787,
+     "mad_mag_g_fov": 0.0015664906,
+     "iqr_mag_g_fov": 0.0021433835,
+     "min_mag_g_fov": 13.812533,
+     "max_mag_g_fov": 13.827784,
+     "in_vari_planetary_transit": false
+    },
+    {
+     "source_id": 2947768275818563072,
+     "std_dev_mag_g_fov": 0.014306578,
+     "mad_mag_g_fov": 0.007309227,
+     "iqr_mag_g_fov": 0.009456656,
+     "min_mag_g_fov": 16.29723,
+     "max_mag_g_fov": 16.382776,
+     "in_vari_planetary_transit": false
+    }
+   ]
+  }
+ },
+ "near_target": {
+  "dr4_within_10arcsec": {
+   "status": "ok",
+   "rows": [
+    {
+     "source_id": 2947768344535814272,
+     "ra": 104.6892642727,
+     "dec": -15.9875892028,
+     "phot_g_mean_mag": 19.707523,
+     "ruwe": 0.96908045,
+     "sep_arcsec": 8.474562847655346
+    },
+    {
+     "source_id": 2947768344538038912,
+     "ra": 104.6873334572,
+     "dec": -15.9890370787,
+     "phot_g_mean_mag": 9.994256,
+     "ruwe": null,
+     "sep_arcsec": 0.0
+    }
+   ]
+  },
+  "dr3_within_10arcsec": {
+   "status": "ok",
+   "rows": [
+    {
+     "source_id": 2947768344535814272,
+     "ra": 104.689264626,
+     "dec": -15.987590299,
+     "phot_g_mean_mag": 19.678274
+    },
+    {
+     "source_id": 2947768344538038912,
+     "ra": 104.6873147946,
+     "dec": -15.9889964274,
+     "phot_g_mean_mag": 9.980019
+    }
+   ]
+  },
+  "new_dr4_sources_within_5arcsec": [],
+  "environment_sources": {
+   "status": "ok",
+   "rows": []
+  }
+ },
+ "within_5arcmin": {
+  "planetary_transit": {
+   "status": "ok",
+   "rows": []
+  },
+  "eclipsing_binary": {
+   "status": "ok",
+   "rows": [
+    {
+     "source_id": 2947771024602571648,
+     "frequency": 3.2716996729,
+     "derived_primary_ecl_depth": 0.19298017,
+     "phot_g_mean_mag": 19.046768
+    },
+    {
+     "source_id": 2947768099720870656,
+     "frequency": 2.5622153065,
+     "derived_primary_ecl_depth": 0.34869078,
+     "phot_g_mean_mag": 19.324642
+    },
+    {
+     "source_id": 2947768413262450432,
+     "frequency": 0.5306276815,
+     "derived_primary_ecl_depth": 0.44569147,
+     "phot_g_mean_mag": 18.153227
+    }
+   ]
+  },
+  "exoplanet_candidates": {
+   "status": "ok",
+   "rows": []
+  }
+ },
+ "epoch_data": {
+  "photometry": {
+   "status": "failed",
+   "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+   "attempts": 1
+  },
+  "rvs_single_target": {
+   "status": "failed",
+   "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+   "attempts": 1
+  }
+ },
+ "indicative_rv_bound": {
+  "k_disfavoured_1pct_kms": 1.0,
+  "k_disfavoured_5pct_kms": 0.75,
+  "noise_sensitivity_added_after_first_run": {
+   "K_1_kms": {
+    "noise_1_kms": 0.0,
+    "noise_2_kms": 0.0,
+    "noise_3_kms": 0.0,
+    "noise_4.4_kms": 0.0,
+    "noise_6.3_kms": 0.0
+   },
+   "K_0.75_kms": {
+    "noise_1_kms": 0.0,
+    "noise_2_kms": 0.0,
+    "noise_3_kms": 0.0,
+    "noise_4.4_kms": 0.0,
+    "noise_6.3_kms": 0.0
+   }
+  },
+  "grid": [
+   {
+    "k_kms": 2.0,
+    "frac_iqr_as_small": 0.0
+   },
+   {
+    "k_kms": 4.0,
+    "frac_iqr_as_small": 0.0
+   },
+   {
+    "k_kms": 6.0,
+    "frac_iqr_as_small": 0.0
+   },
+   {
+    "k_kms": 8.0,
+    "frac_iqr_as_small": 0.0
+   },
+   {
+    "k_kms": 10.0,
+    "frac_iqr_as_small": 0.0
+   },
+   {
+    "k_kms": 12.0,
+    "frac_iqr_as_small": 0.0
+   },
+   {
+    "k_kms": 15.0,
+    "frac_iqr_as_small": 0.0
+   },
+   {
+    "k_kms": 20.0,
+    "frac_iqr_as_small": 0.0
+   }
+  ],
+  "k_disfavoured_1pct_mass": {
+   "msun": 0.009185422898011143,
+   "mjup": 9.622649027956474
+  },
+  "k_disfavoured_5pct_mass": {
+   "msun": 0.006877272935218344,
+   "mjup": 7.2046311269347365
+  },
+  "k_for_0p08_msun_companion_kms": 8.28023215214793,
+  "k_for_13_mjup_companion_kms": 1.3477597989591863,
+  "note": "summary-statistics bound (noise ignored, random phases per visibility period, circular orbit, sin i = 1, host mass 0.89 Msun); not a fitted orbit"
+ },
+ "query_log": [
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT * FROM gaiadr4.dr3_neighbourhood WHERE dr3_source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 3.4
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT source_id, non_single_star, phot_variable_flag, has_epoch_photometry, has_epoch_rv, has_epoch_rvs, has_rvs, sea_env_flag FROM gaiadr4.all_source_flags WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 3.3
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT source_id, ref_epoch, ra, dec, parallax, phot_g_mean_mag, ruwe, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise FROM gaiadr4.gaia_source WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 4.4
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT source_id, radial_velocity_single, radial_velocity_single_error, rv_nb_transits, rv_nb_stat_transits_robust, rv_visibility_periods_used, rv_time_duration, rv_chisq_pvalue, rv_renormalised_gof, rv_uwe_robust, rv_amplitude_robust, rv_std_dev_robust, rv_interquartile_range_robust, rv_mean_of_errors_robust, rv_assumed_sb2, fraction_double_lined, has_systemic_rv, grvs_mag FROM gaiadr4.all_source_rvs WHERE source_id = 2947768344538038912",
+   "http": 200,
+   "seconds": 5.3
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT * FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 4.5
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT * FROM gaiadr4.nss_two_body_orbit_supp WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 7.2
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT * FROM gaiadr4.nss_acceleration_astro WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 5.8
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT * FROM gaiadr4.nss_acceleration_astro_supp WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 4.2
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT * FROM gaiadr4.nss_non_linear_spectro WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 5.1
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT * FROM gaiadr4.nss_multiple_orbits WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 4.5
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT * FROM gaiadr4.nss_multiple_orbits_supp WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 6.3
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT * FROM gaiadr4.nss_vim_fl WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 6.3
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT * FROM gaiadr4.rvs_two_body_orbit WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 6.4
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT source_id, source_id_secondary, solution_type, separation FROM gaiadr4.nss_resolved_pair WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240) OR source_id_secondary IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 5.0
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT source_id, classifier_best_class_name, classifier_best_class_prob FROM gaiadr4.vari_classifier_result WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 4.9
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT source_id, frequency, derived_primary_ecl_depth FROM gaiadr4.vari_eclipsing_binary WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 4.4
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT * FROM gaiadr4.vari_planetary_transit WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 4.0
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT * FROM gaiadr4.gaia_exoplanet_candidates WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 4.6
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT source_id, std_dev_mag_g_fov, mad_mag_g_fov, iqr_mag_g_fov, min_mag_g_fov, max_mag_g_fov, in_vari_planetary_transit FROM gaiadr4.vari_summary WHERE source_id IN (2947768344538038912,2947768340239109632,2947768340239109760,2947768241458826496,2947768340239105920,2947768237159283072,2947768275818563072,2947768340239109888,2947768443318315008,2947768546397530240)",
+   "http": 200,
+   "seconds": 43.1
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT source_id, ra, dec, phot_g_mean_mag, ruwe FROM gaiadr4.gaia_source WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 104.6873334572, -15.9890370787, 0.002777777777777778))=1",
+   "http": 200,
+   "seconds": 5.1
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT source_id, ra, dec, phot_g_mean_mag FROM gaiadr3.gaia_source WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 104.6873334572, -15.9890370787, 0.002777777777777778))=1",
+   "http": 200,
+   "seconds": 5.9
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT source_id, parent_source_id, phot_g_mean_mag, distance_to_parent_source FROM gaiadr4.gaia_source_environment WHERE parent_source_id = 2947768344538038912 OR CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 104.6873334572, -15.9890370787, 0.002777777777777778))=1",
+   "http": 200,
+   "seconds": 5.7
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT v.*, g.phot_g_mean_mag FROM gaiadr4.vari_planetary_transit AS v JOIN gaiadr4.gaia_source AS g ON v.source_id = g.source_id WHERE CONTAINS(POINT('ICRS', g.ra, g.dec), CIRCLE('ICRS', 104.6873334572, -15.9890370787, 0.08333333333333333))=1",
+   "http": 200,
+   "seconds": 9.3
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT v.source_id, v.frequency, v.derived_primary_ecl_depth, g.phot_g_mean_mag FROM gaiadr4.vari_eclipsing_binary AS v JOIN gaiadr4.gaia_source AS g ON v.source_id = g.source_id WHERE CONTAINS(POINT('ICRS', g.ra, g.dec), CIRCLE('ICRS', 104.6873334572, -15.9890370787, 0.08333333333333333))=1",
+   "http": 200,
+   "seconds": 5.7
+  },
+  {
+   "server": "ESA (logged in)",
+   "query": "SELECT e.*, g.phot_g_mean_mag FROM gaiadr4.gaia_exoplanet_candidates AS e JOIN gaiadr4.gaia_source AS g ON e.source_id = g.source_id WHERE CONTAINS(POINT('ICRS', g.ra, g.dec), CIRCLE('ICRS', 104.6873334572, -15.9890370787, 0.08333333333333333))=1",
+   "http": 200,
+   "seconds": 6.6
+  }
+ ],
+ "seconds": 197.9
+}

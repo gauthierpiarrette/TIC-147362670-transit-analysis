@@ -1,0 +1,47 @@
+{
+  "retrieved_utc": "2026-12-03T22:55:20.179893+00:00",
+  "files": [
+    {
+      "path": "qlp33.npz",
+      "sha256": "6ba17b36cce2994af50540a5b5e7dd30fe65532c276873dd11bbaff9db255b17",
+      "source": "Saved QLP arrays used for figure reproduction",
+      "byte_identical_to_saved_input": true
+    },
+    {
+      "path": "qlp6.npz",
+      "sha256": "fd9698e5de4f28a7eb2dbcaeeea5a1367ca23ba735b975215ea46727648d7647",
+      "source": "Saved QLP arrays used for figure reproduction",
+      "byte_identical_to_saved_input": true
+    },
+    {
+      "path": "qlp7.npz",
+      "sha256": "3a1a88c2fd518e39028052425dc7a91b11d3bf49a2fc8ceef4f18a8266c6955b",
+      "source": "Saved QLP arrays used for figure reproduction",
+      "byte_identical_to_saved_input": true
+    },
+    {
+      "path": "qlp87.npz",
+      "sha256": "92a28cda9ce2f1a5e02a73535b1997eba04ebac2ba110bc1e403d050003b2370",
+      "source": "Saved QLP arrays used for figure reproduction",
+      "byte_identical_to_saved_input": true
+    },
+    {
+      "path": "spoc6.fits",
+      "sha256": "6877177881c2f573068be9b8400a6725c929c0ac491be2238de3dee27fb25022",
+      "uri": "mast:HLSP/tess-spoc/s0006/target/0000/0001/4736/2670/hlsp_tess-spoc_tess_phot_0000000147362670-s0006_tess_v1_lc.fits",
+      "byte_identical_to_original_download": true
+    },
+    {
+      "path": "spoc7.fits",
+      "sha256": "c9ab7e1a00fd0bd57c51199546bdbededc54e9c17b922fa7d2901a14b2693028",
+      "uri": "mast:HLSP/tess-spoc/s0007/target/0000/0001/4736/2670/hlsp_tess-spoc_tess_phot_0000000147362670-s0007_tess_v1_lc.fits",
+      "byte_identical_to_original_download": true
+    },
+    {
+      "path": "spoc33.fits",
+      "sha256": "b2d2cbb9dd3231fa1bf21e4af0d5d4c238de464285b390423b1184f1f2c30aa7",
+      "uri": "mast:HLSP/tess-spoc/s0033/target/0000/0001/4736/2670/hlsp_tess-spoc_tess_phot_0000000147362670-s0033_tess_v1_lc.fits",
+      "byte_identical_to_original_download": true
+    }
+  ]
+}

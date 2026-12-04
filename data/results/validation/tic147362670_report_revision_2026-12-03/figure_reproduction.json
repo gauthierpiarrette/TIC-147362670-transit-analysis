@@ -1,0 +1,72 @@
+{
+  "i": {
+    "n_points": 7606,
+    "reproduced_signal": {
+      "period": 9.253122859941927,
+      "t0": 1477.6371795551295,
+      "snr": 10.67056715111341,
+      "sde": 9.137433706434438,
+      "depth_ppm": 314.270625475447,
+      "duration_h": 3.469810828425361,
+      "rank_among_distinct_peaks": 1,
+      "n_events": 9,
+      "mes": 10.754241692308112,
+      "max_ses": 5.898893017100998,
+      "passes": true
+    }
+  },
+  "ii": {
+    "n_points": 14153,
+    "reproduced_signal": {
+      "period": 9.252908980071684,
+      "t0": 1477.643203532262,
+      "snr": 13.719160780199177,
+      "sde": 10.596968742446885,
+      "depth_ppm": 389.2109807207342,
+      "duration_h": 2.6023581213190212,
+      "rank_among_distinct_peaks": 1,
+      "n_events": 14,
+      "mes": 13.798802361544524,
+      "max_ses": 7.252198950282514,
+      "passes": true
+    }
+  },
+  "iii": {
+    "n_points": 15225,
+    "reproduced_signal": {
+      "period": 9.253006256324216,
+      "t0": 1477.635492417911,
+      "snr": 14.927729825969125,
+      "sde": 7.840857032064907,
+      "depth_ppm": 486.86418125508123,
+      "duration_h": 2.6023581213190212,
+      "rank_among_distinct_peaks": 2,
+      "n_events": 14,
+      "mes": 15.010619245789567,
+      "max_ses": 8.149153856942075,
+      "passes": true
+    }
+  },
+  "secondary": {
+    "snr": 4.805775414223624,
+    "phase": 0.3829133576550479,
+    "duration_h": 3.618511524769819,
+    "depth_ppm": 122.88378646618803,
+    "err_ppm": 25.570022706947487,
+    "n_events": 16,
+    "max_ses_over_mes": 0.7244416760146355
+  },
+  "inputs_sha256": {
+    "qlp7.npz": "3a1a88c2fd518e39028052425dc7a91b11d3bf49a2fc8ceef4f18a8266c6955b",
+    "qlp6.npz": "fd9698e5de4f28a7eb2dbcaeeea5a1367ca23ba735b975215ea46727648d7647",
+    "qlp33.npz": "6ba17b36cce2994af50540a5b5e7dd30fe65532c276873dd11bbaff9db255b17",
+    "qlp87.npz": "92a28cda9ce2f1a5e02a73535b1997eba04ebac2ba110bc1e403d050003b2370",
+    "results/validation/tic147362670_timing_2026-12-03/photometry/sector110.csv": "eef037087a120bff989c84533f069881acec6b6dab298f42f56b45da58e2e7cd",
+    "results/validation/tic147362670_timing_2026-12-03/photometry/sector33.csv": "698392956e2a0bc6b41784df9f6fe47278b2fd5f5538316cede8ac0e80d56a18",
+    "results/validation/tic147362670_timing_2026-12-03/photometry/sector109.csv": "691a8fa75cdbf2cea374de161d35d9f7efb37e39035395ead8a8ceab34fc3f6e",
+    "results/validation/tic147362670_timing_2026-12-03/photometry/sector6.csv": "046f89471e34fa0334d603f91dcc999cc6057987794647ab185eafed891568bc",
+    "results/validation/tic147362670_timing_2026-12-03/photometry/sector87.csv": "ff6397bb9cf2f3bf9591b125546913cb5be1a17235feb912469c45abf5de76f9",
+    "results/validation/tic147362670_timing_2026-12-03/photometry/sector7.csv": "39813811209638f586d3bae9a5dc2473e2f63dc22a10c5bc9334bc39a6a44dc7"
+  },
+  "scope": "Three real periodograms and secondary scan reproduced. The 400 saved controls are unchanged."
+}

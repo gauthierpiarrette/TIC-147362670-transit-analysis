@@ -1,0 +1,190 @@
+{
+ "created_utc": "2026-12-03T14:59:41Z",
+ "label": "exploratory, not blind; same photons as QLP",
+ "plan": "results/validation/tic147362670_consistency_checks_plan_2026-12-03.md",
+ "script": "scripts/tic147362670_consistency_tess_spoc.py",
+ "script_sha256": "withheld; see PROVENANCE.md",
+ "ephemeris": {
+  "P": 9.253074611190891,
+  "T0": 2217.877134310138,
+  "T14_h": 3.618511524769819,
+  "source": "results/converged_bright_cloud/seed7/TIC147362670.json fit_prior medians"
+ },
+ "settings": {
+  "core": 0.35,
+  "baseline": [
+   0.75,
+   3.0
+  ],
+  "n_shifts": 40,
+  "min_separation_durations": 5.0
+ },
+ "tess_spoc_files": [
+  {
+   "sector": 6,
+   "uri": "mast:HLSP/tess-spoc/s0006/target/0000/0001/4736/2670/hlsp_tess-spoc_tess_phot_0000000147362670-s0006_tess_v1_lc.fits",
+   "sha256": "6877177881c2f573068be9b8400a6725c929c0ac491be2238de3dee27fb25022",
+   "n_rows": 1045,
+   "crowdsap": 0.94528437,
+   "flfrcsap": 0.91613412,
+   "exposure_s": 1800.0330109076458
+  },
+  {
+   "sector": 7,
+   "uri": "mast:HLSP/tess-spoc/s0007/target/0000/0001/4736/2670/hlsp_tess-spoc_tess_phot_0000000147362670-s0007_tess_v1_lc.fits",
+   "sha256": "c9ab7e1a00fd0bd57c51199546bdbededc54e9c17b922fa7d2901a14b2693028",
+   "n_rows": 1174,
+   "crowdsap": 0.95315331,
+   "flfrcsap": 0.91520607,
+   "exposure_s": 1799.9716903053923
+  },
+  {
+   "sector": 33,
+   "uri": "mast:HLSP/tess-spoc/s0033/target/0000/0001/4736/2670/hlsp_tess-spoc_tess_phot_0000000147362670-s0033_tess_v1_lc.fits",
+   "sha256": "b2d2cbb9dd3231fa1bf21e4af0d5d4c238de464285b390423b1184f1f2c30aa7",
+   "n_rows": 3721,
+   "crowdsap": 0.94337088,
+   "flfrcsap": 0.92754781,
+   "exposure_s": 600.0067727523856
+  }
+ ],
+ "qlp_sectors": [
+  6,
+  7,
+  33
+ ],
+ "qlp_download_failures": 0,
+ "tess_spoc_pdcsap": {
+  "depth_ppm": 440.5991807859546,
+  "sigma_ppm": 56.50434074546786,
+  "n_events": 7,
+  "n_controls": 40,
+  "control_median_ppm": -5.623061850902464,
+  "controls_at_or_above": 0,
+  "events": [
+   {
+    "epoch": -79,
+    "depth_ppm": 509.1341661648263,
+    "n_core": 5
+   },
+   {
+    "epoch": -78,
+    "depth_ppm": 612.3675317369016,
+    "n_core": 5
+   },
+   {
+    "epoch": -77,
+    "depth_ppm": 477.36360193229024,
+    "n_core": 5
+   },
+   {
+    "epoch": -76,
+    "depth_ppm": 207.9993582121187,
+    "n_core": 5
+   },
+   {
+    "epoch": -1,
+    "depth_ppm": 509.91752449039603,
+    "n_core": 15
+   },
+   {
+    "epoch": 0,
+    "depth_ppm": 351.3749004561214,
+    "n_core": 15
+   },
+   {
+    "epoch": 1,
+    "depth_ppm": 445.3647667152852,
+    "n_core": 16
+   }
+  ]
+ },
+ "tess_spoc_sap": {
+  "depth_ppm": 442.78752768372675,
+  "sigma_ppm": 70.04176799630751,
+  "n_events": 7,
+  "n_controls": 40,
+  "control_median_ppm": 3.416034702109577,
+  "controls_at_or_above": 0,
+  "events": [
+   {
+    "epoch": -79,
+    "depth_ppm": 436.078786661831,
+    "n_core": 5
+   },
+   {
+    "epoch": -78,
+    "depth_ppm": 608.9681653122847,
+    "n_core": 5
+   },
+   {
+    "epoch": -77,
+    "depth_ppm": 502.67220585273884,
+    "n_core": 5
+   },
+   {
+    "epoch": -76,
+    "depth_ppm": 333.371602235899,
+    "n_core": 5
+   },
+   {
+    "epoch": -1,
+    "depth_ppm": 496.1552426181237,
+    "n_core": 15
+   },
+   {
+    "epoch": 0,
+    "depth_ppm": 307.66588359636415,
+    "n_core": 15
+   },
+   {
+    "epoch": 1,
+    "depth_ppm": 485.07538334967984,
+    "n_core": 16
+   }
+  ]
+ },
+ "qlp": {
+  "depth_ppm": 415.58074987736006,
+  "sigma_ppm": 59.12696221166578,
+  "n_events": 6,
+  "n_controls": 40,
+  "control_median_ppm": -3.350295341241963,
+  "controls_at_or_above": 0,
+  "events": [
+   {
+    "epoch": -79,
+    "depth_ppm": 452.18238421478316,
+    "n_core": 5
+   },
+   {
+    "epoch": -78,
+    "depth_ppm": 602.6047979460714,
+    "n_core": 5
+   },
+   {
+    "epoch": -77,
+    "depth_ppm": 415.1295967997015,
+    "n_core": 5
+   },
+   {
+    "epoch": -76,
+    "depth_ppm": 271.0352795225024,
+    "n_core": 5
+   },
+   {
+    "epoch": -1,
+    "depth_ppm": 541.7023262204613,
+    "n_core": 15
+   },
+   {
+    "epoch": 0,
+    "depth_ppm": 263.24948720971946,
+    "n_core": 15
+   }
+  ]
+ },
+ "reading": "seen",
+ "pdcsap_sigma_above_zero": 7.797616518891861,
+ "qlp_minus_pdcsap_sigma": -0.3059059822127725
+}

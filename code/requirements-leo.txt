@@ -1,0 +1,15 @@
+# Separate environment in which LEO-Vetter was run (Python 3.13.14). Main packages only, taken from the full listing
+# of that environment in data/results/validation/scratch_provenance_2026-12-02/leo_env_pip_freeze.txt.
+leo_vetter==1.2.0
+astropy==8.0.3
+astroquery==0.4.12
+batman-package==2.5.3
+lmfit==1.3.4
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+spiceypy==8.4.0
+tess-point==0.9.5.post1
+# transit-diffImage 0.1 is not installed from a package index. It was installed from a clone of
+# https://github.com/stevepur/transit-diffImage.git at commit 2b13199132ce67f437b8cd9bb4eb128bd78e0d81.

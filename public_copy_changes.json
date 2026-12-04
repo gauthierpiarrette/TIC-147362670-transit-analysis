@@ -1,0 +1,856 @@
+{
+  "scope": "Selected historical files only. New release documentation and tools are not in this historical comparison.",
+  "files": [
+    {
+      "path": "report/Piarrette_TIC147362670_report_v1.0.pdf",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "handling"
+      ]
+    },
+    {
+      "path": "report/report.md",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "report/fig1_new_sectors.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "report/fig2_periodograms_scrambles_secondary.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "report/fig3_gaia_neighbour.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "report/transit_windows.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/pyproject.toml",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/__init__.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/catalogs.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/cli.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/fpp.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/lightcurve.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/pipeline.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/pixels.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/search.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/sheet.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/stress.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/targets.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/transitfit.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/src/newstars/vetting.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_gaia_dr4_check.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_gaia_neighbour_figure.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_gaia_quality_timing.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_gaia_robustness.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_image_calibration.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_observing_windows.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_report_pdf.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_timing_diagnostics.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_timing_plan.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_timing_refit.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_ztf_neighbour.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_consistency_gaia_timing.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_consistency_gaia_timing_saved.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_consistency_tess_spoc.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_consistency_timing_mode.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic116156680_gaia_dr4_check.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic116156680_timing_refit.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/gaia_dr4_epoch_checks.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/patient_gaia.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/converged_stage.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/shifted.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/new_sectors_test.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/scripts/tic147362670_requested_checks.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "name"
+      ]
+    },
+    {
+      "path": "code/scripts/tic116156680_controls.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "name"
+      ]
+    },
+    {
+      "path": "code/scripts/tic147362670_leo_pixel.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "name"
+      ]
+    },
+    {
+      "path": "code/scripts/tic147362670_leo_vetter.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "name"
+      ]
+    },
+    {
+      "path": "code/scripts/tic147362670_bin_audit.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "name"
+      ]
+    },
+    {
+      "path": "code/scripts/tic147362670_leo_inputs.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "name"
+      ]
+    },
+    {
+      "path": "code/scripts/tic147362670_leo_vetter_more.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "name"
+      ]
+    },
+    {
+      "path": "code/scripts/tic147362670_report_figures.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "name"
+      ]
+    },
+    {
+      "path": "code/tests/test_tic147_timing.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/tests/test_timing_refit.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/skills/vet-candidate/scripts/archive_io.py",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "code/skills/vet-candidate/scripts/archive_status.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "other-target"
+      ]
+    },
+    {
+      "path": "code/skills/vet-candidate/scripts/first_look.py",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "other-target"
+      ]
+    },
+    {
+      "path": "data/results/validation/TIC147362670_new_sectors_2026-12-02.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/TIC147362670_new_sectors_2026-12-02.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/TIC147362670_s111_prediction_2026-12-02.CORRECTION.md",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_gaia_dr4_check_2026-12-02.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_gaia_quality_timing_2026-12-02.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_gaia_robustness_2026-12-02.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_image_calibration_2026-12-02.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_image_calibration_2026-12-02.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_leo_pixel_2026-12-02.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_leo_vetter_2026-12-02.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_leo_vetter_2026-12-02_A.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_leo_vetter_2026-12-02_B.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_leo_vetter_more_2026-12-02.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_leo_vetter_more_2026-12-02_B2.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_leo_vetter_more_2026-12-02_C.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_ztf_neighbour_2026-12-02.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_ztf_neighbour_2026-12-02.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_consistency_gaia_timing_saved_epochs_2026-12-03.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_consistency_tess_spoc_2026-12-03.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_consistency_timing_mode_2026-12-03.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_requested_checks_2026-12-02.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "name"
+      ]
+    },
+    {
+      "path": "data/results/validation/tic147362670_requested_checks_2026-12-02.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": [
+        "name"
+      ]
+    },
+    {
+      "path": "data/results/validation/tic147362670_leo_pixel_2026-12-02.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "paths"
+      ]
+    },
+    {
+      "path": "data/results/validation/bright_new_sectors_prediction_2026-12-02.REDACTED.md",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "other-target"
+      ]
+    },
+    {
+      "path": "data/results/validation/TIC147362670_s111_prediction_2026-12-02.REDACTED.md",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "name"
+      ]
+    },
+    {
+      "path": "data/results/validation/tic147362670_consistency_checks_plan_2026-12-03.md",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "handling"
+      ]
+    },
+    {
+      "path": "data/results/validation/tic147362670_bin_audit_2026-12-03/leo_recheck.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_bin_audit_2026-12-03/verification.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_bin_audit_2026-12-03/runA.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_bin_audit_2026-12-03/runB_new.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_bin_audit_2026-12-03/runB2_new.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_bin_audit_2026-12-03/runC.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_bin_audit_2026-12-03/original_mixed.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_bin_audit_2026-12-03/corrected_mixed.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_bin_audit_2026-12-03/sector110_frame_audit.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_bin_audit_2026-12-03/sector110_local_images.npz",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_bin_audit_2026-12-03/README.md",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "handling"
+      ]
+    },
+    {
+      "path": "data/results/validation/tic147362670_bin_audit_2026-12-03/audit.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "handling",
+        "name",
+        "paths"
+      ]
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/README.md",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/analysis_plan.md",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/aperture_diagnostics.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/aperture_mode_contributions.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/aperture_optimizer_check.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/aperture_timing_diagnostic.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/artifact_manifest.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/bootstrap_30_200.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/bootstrap_30_200.npz",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/bootstrap_90_200.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/bootstrap_90_200.npz",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/chain_137_12000.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/chain_137_12000.npz",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/chain_71_12000.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/chain_71_12000.npz",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/extraction.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/future_transits.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/future_transits.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/gaia_key_timing_check.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/joint_samples.npz",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/photometry/sector109.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/photometry/sector110.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/photometry/sector33.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/photometry/sector6.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/photometry/sector7.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/photometry/sector87.csv",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/sampler_diagnostics.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/timing_refit.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/timing_refit.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_timing_2026-12-03/timing_review.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_report_consistency_update_2026-12-03/input_verification.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_report_consistency_update_2026-12-03/gaia_figure_reproduction.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_report_consistency_update_2026-12-03/gaia_plot_arrays.npz",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_report_consistency_update_2026-12-03/timing_reproduction.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_report_revision_2026-12-03/figure_reproduction.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_report_revision_2026-12-03/plot_arrays.npz",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/tic147362670_report_revision_2026-12-03/original_gaia_all_epochs.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/scratch_provenance_2026-12-02/README.md",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "name",
+        "other-target"
+      ]
+    },
+    {
+      "path": "data/results/validation/scratch_provenance_2026-12-02/leo_env_pip_freeze.txt",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/scratch_provenance_2026-12-02/leo_env_python_version.txt",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/scratch_provenance_2026-12-02/leo_inputs_tic147362670/meta.json",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/scratch_provenance_2026-12-02/pre_run_hashes/gaia_epoch_sha_before_run.txt",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/scratch_provenance_2026-12-02/pre_run_hashes/gaia_quality_timing_sha.txt",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/scratch_provenance_2026-12-02/pre_run_hashes/gaia_robustness_sha_before_run.txt",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/scratch_provenance_2026-12-02/pre_run_hashes/image_calibration_sha_before_run.txt",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/scratch_provenance_2026-12-02/pre_run_hashes/ztf_rules_sha_before_run.txt",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/scratch_provenance_2026-12-02/pre_run_hashes/leo147_more_pixel_sha_before_run.txt",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "name"
+      ]
+    },
+    {
+      "path": "data/results/validation/scratch_provenance_2026-12-03/consistency_sha_before_run.txt",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/validation/gaia_dr4_epoch_checks_2026-12-02.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "other-star-results"
+      ]
+    },
+    {
+      "path": "data/results/validation/gaia_dr4_epoch_checks_2026-12-02.png",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "other-star-results"
+      ]
+    },
+    {
+      "path": "data/results/converged_bright_cloud/seed7/TIC147362670.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "probability"
+      ]
+    },
+    {
+      "path": "data/results/converged_bright_cloud/seed7/TIC147362670.row.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "probability"
+      ]
+    },
+    {
+      "path": "data/results/converged_bright_cloud/seed1/TIC147362670.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "probability"
+      ]
+    },
+    {
+      "path": "data/results/converged_bright_cloud/seed1/TIC147362670.row.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "probability"
+      ]
+    },
+    {
+      "path": "data/results/converged_bright_cloud/seed2/TIC147362670.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "probability"
+      ]
+    },
+    {
+      "path": "data/results/converged_bright_cloud/seed2/TIC147362670.row.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "probability"
+      ]
+    },
+    {
+      "path": "data/results/bright_km100/stress/TIC147362670.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "probability"
+      ]
+    },
+    {
+      "path": "data/results/bright_km100/vet/TIC147362670_archive_status_2026-12-02.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/bright_km100/vet/TIC147362670_archive_status.log",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/bright_km100/vet/TIC147362670_first_look_2026-12-02.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/bright_km100/vet/TIC147362670_first_look_2026-12-02.png",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/bright_km100/vet/TIC147362670_first_look.log",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    },
+    {
+      "path": "data/results/bright_km100/candidates.json",
+      "status": "public_copy_changed",
+      "original_packaging_categories": [
+        "other-target",
+        "probability"
+      ]
+    },
+    {
+      "path": "LICENSE",
+      "status": "identical_to_original",
+      "original_packaging_categories": []
+    }
+  ]
+}

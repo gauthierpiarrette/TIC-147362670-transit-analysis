@@ -1,0 +1,51 @@
+{
+  "scope": "Aggregate counts of the search in which the signal on TIC 147362670 was found. Context only: this is not a rerun of the search and not a false-alarm calibration. No other star is identified.",
+  "search": "Search of bright K and M dwarfs in QLP light curves by the author's newstars package (run folder results/bright_km100 of the working project; candidate list last written 2 December 2026).",
+  "sample_definition": "TESS Input Catalog dwarfs with 7.5 < Tmag < 10.5, distance < 100 pc and 2500 K < Teff < 5300 K, single, with a catalog radius and mass, not already hosting a cataloged planet, TOI, CTOI or eclipsing binary, with at least 2 sectors of data.",
+  "counts": {
+    "stars_searched": {
+      "value": 16557,
+      "meaning": "Stars of the sample whose light curves were searched.",
+      "source": "targets.log (last line); first line of CANDIDATES.md"
+    },
+    "signals_passing_light_curve_tests": {
+      "value": 180,
+      "meaning": "Signals that passed the light-curve tests of the search. One entry each in the candidate list.",
+      "source": "CANDIDATES.md; number of entries of candidates.json"
+    },
+    "new_after_second_look": {
+      "value": 126,
+      "meaning": "Of those, signals that survived the second look and matched nothing in the catalogs checked (status 'new').",
+      "source": "CANDIDATES.md; entries of candidates.json with status 'new'"
+    },
+    "stress_tested": {
+      "value": 115,
+      "meaning": "Of those, signals that had been through the project's stress test when the list was last written. The others had not been tested.",
+      "source": "CANDIDATES.md; 'new' entries of candidates.json that carry a stress record"
+    },
+    "labeled_survives": {
+      "value": 6,
+      "meaning": "Of those, signals that the stress test labels SURVIVES. TIC 147362670 is one of them. The label is the outcome of a software test with 3,500-step fits. It is not a probability and not a validation.",
+      "source": "CANDIDATES.md; stress verdicts in candidates.json"
+    }
+  },
+  "limitations": "The selection rules and several tests were defined after data had been inspected. The false-alarm rate of this search is not calibrated, so these counts do not give the chance that any one signal is real. The other signals are unreleased and are not described here.",
+  "provenance": [
+    {
+      "source": "results/bright_km100/CANDIDATES.md",
+      "sha256": "a6bf64fb259e238cd6bf6407487a11c026e5764924dc62af8569430bf804595d",
+      "file_time_local": "2026-12-02 17:06:45"
+    },
+    {
+      "source": "results/bright_km100/targets.log",
+      "sha256": "bf1830376ec7cf132e4a1452d8cb097ac04134de9c89b7fe1060b5e848d5a3c0",
+      "file_time_local": "2026-12-01 17:18:47"
+    },
+    {
+      "source": "results/bright_km100/candidates.json (180 entries; this record holds one)",
+      "sha256": "withheld; see PROVENANCE.md",
+      "file_time_local": "2026-12-02 17:06:45"
+    }
+  ],
+  "prepared": "2026-12-03, from the three source files above; the counts were read from the two text files and recounted from the candidate list."
+}

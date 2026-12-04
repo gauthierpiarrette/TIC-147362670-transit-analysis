@@ -1,0 +1,28 @@
+{
+  "original": {
+    "settings": {
+      "aperture": "flux_r1p5"
+    },
+    "theta": [
+      -56.99733497537161,
+      -23.121832459608644,
+      1.2038095401604023,
+      0.49989900000000004
+    ],
+    "n_events": 16,
+    "ephemeris": [
+      2217.8795681943693,
+      9.252806997389275,
+      0.05015873084001676
+    ]
+  },
+  "original_log_probability": -2095.6505286489664,
+  "new_theta": [
+    -56.99733497537161,
+    -23.121832459608644,
+    1.2038095401604023,
+    0.49989900000000004
+  ],
+  "new_log_probability": -2095.6505286489664,
+  "note": "Additional start at the primary solution, same data, model, bounds and objective."
+}

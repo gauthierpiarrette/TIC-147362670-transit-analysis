@@ -1,0 +1,86 @@
+LICENSES FOR THIS RECORD (TIC 147362670)
+
+ORIGINAL REPORT, DOCUMENTATION, FIGURES AND DERIVED DATA
+Copyright 2026 Gauthier Piarrette.
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+This covers report/, the documentation files at the top level, the figures
+drawn by the scripts of this record, and the numbers the scripts derived
+(fits, depths, control statistics, timing samples, aperture photometry
+measured by the author from public TESS images, and the counts in
+data/survey_context.json).
+
+ORIGINAL CODE
+The Python code under code/ and tools/ is licensed under MIT; see LICENSE.
+The MIT license applies to code, not to the report or to data.
+No third-party code is included. The Python packages the code imports are
+not redistributed and keep their own licenses (among them LEO-Vetter,
+transit-diffImage, TRICERATOPS, batman, emcee, astropy, numpy and scipy).
+
+THIRD-PARTY DATA KEEP THEIR OWN TERMS
+The following content was produced by others. It is included as evidence,
+with its origin, and is not relicensed as CC BY 4.0 or MIT by being here.
+Preserve the credits and identifiers in any reuse.
+
+TESS images (NASA TESS mission, calibrated full-frame images served by
+MAST TESScut). Pixel values of 214 frames, 15 x 15 pixels, with the names
+of the archive files, are in
+  data/results/validation/tic147362670_bin_audit_2026-12-03/sector110_local_images.npz
+MAST data-use terms: https://archive.stsci.edu/publishing/data-use
+
+QLP light curves (MIT Quick-Look Pipeline, a MAST high-level science
+product). A binned and detrended copy of the QLP light curve of sectors
+6, 7, 33 and 87 is in runA.csv, original_mixed.csv and corrected_mixed.csv
+of data/results/validation/tic147362670_bin_audit_2026-12-03/.
+https://archive.stsci.edu/hlsp/qlp
+https://doi.org/10.17909/t9-r086-e880
+
+TESS-SPOC light curves (a MAST high-level science product). No light-curve
+file is included; only depths measured from them and the identifiers and
+hashes of the files read.
+https://archive.stsci.edu/hlsp/tess-spoc
+https://doi.org/10.17909/t9-wpz1-8s54
+
+Gaia DR3 and DR4 (ESA, processed by DPAC). Catalogue rows of the target
+and its neighbours and a small number of individual epoch measurements are
+copied into several JSON files under data/results/ (the fit records, the
+candidate entry, the archive-status file and the files whose names contain
+"gaia") and into gaia_plot_arrays.npz. As in the author's earlier record
+(doi:10.5281/zenodo.24666130), copied Gaia values keep ESA's terms and are
+not covered by the licenses of this record. ESA states: "Gaia data are
+distributed under the CC BY-NC 3.0 IGO license" (Gaia Data License page,
+read 3 December 2026). That page names no data release; no statement
+specific to Gaia DR4 (released 2 December 2026) was found, so the same
+terms are assumed for the DR4 values. Commercial use needs ESA's
+authorisation (ESA space science archives, Terms and Conditions). Credit:
+ESA, Gaia DPAC.
+https://www.cosmos.esa.int/web/gaia-users/license
+https://www.cosmos.esa.int/web/esdc/terms-and-conditions
+https://gaia.aip.de/metadata/gaiadr3/gaia_source/
+https://gaia.aip.de/cms/credit/
+
+Catalogue services. The answers of ExoFOP, SIMBAD, VizieR (including the
+AAVSO VSX table), the NASA Exoplanet Archive and MAST are stored as
+received in
+  data/results/bright_km100/vet/TIC147362670_archive_status_2026-12-02.json
+Rows of the AAVSO VSX table and of SIMBAD for objects near the target
+(names, types, separations, magnitudes) are also copied into the "novelty"
+block of
+  data/results/bright_km100/candidates.json
+All of these keep the terms and requested acknowledgments of those services.
+
+ZTF (public data release served by IRSA). Summary numbers and two
+individual measurements are in
+  data/results/validation/tic147362670_ztf_neighbour_2026-12-02.json and .png
+
+LEO-Vetter. The four files tic147362670_leo_vetter*_A.png, _B.png, _B2.png
+and _C.png are summary plots drawn by the LEO-Vetter package (Kunimoto et
+al. 2025, AJ 170, 280, doi:10.3847/1538-3881/ae070a) from the author's
+input light curves. The package itself is not included.
+
+These statements apply to this record. They do not change the licensing of
+files elsewhere.
+
+RECOVERED ORIGINAL INPUTS
+The four data/archive/qlp*.npz files are parsed QLP light curves. The three data/archive/spoc*.fits files are original TESS-SPOC products. Their service identifiers and historical matching hashes are in archive_manifest.json. The QLP and TESS-SPOC terms and credits above apply to these files as well.
